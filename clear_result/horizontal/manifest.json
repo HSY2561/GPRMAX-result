@@ -1,0 +1,132 @@
+{
+  "group": "horizontal",
+  "lines": 21,
+  "chain": [
+    "trace-mean removal (eq.4)",
+    "subtract mean trace (eq.5)",
+    "zero-phase Butterworth 0.25-2.60 GHz order 4",
+    "adaptive-threshold wavelet denoise"
+  ],
+  "dt_s": 1.9258332015464704e-11,
+  "fs_hz": 51925576898.19588,
+  "band_hz": [
+    250000000.0,
+    2600000000.0
+  ],
+  "wavelet": "db4",
+  "wavelet_level": 3,
+  "wavelet_strength": 3.0,
+  "trace_selection": "odd traces 1..601 -> 301 common-offset traces",
+  "clip_percentile": 99.5,
+  "clip_Ex": 7.421366702010172,
+  "clip_magnitude": 11.65687316961373,
+  "signed_display": "zero mid-gray, positive black, negative white",
+  "magnitude_display": "zero white, strong black",
+  "sources": [
+    {
+      "name": "line_001",
+      "path": "C:\\gprmax_latest\\results\\line_001_components.npz",
+      "sha256": "24b5919bdd75a8f9a7d921f02bf9d80bb482f8205656b284f955576da07ed2e4"
+    },
+    {
+      "name": "line_002",
+      "path": "C:\\gprmax_latest\\results\\line_002_components.npz",
+      "sha256": "5e7a2dca328753ae3a772aaeb7514a297c7f2b622f60e98f5bfdc55f068d3e2b"
+    },
+    {
+      "name": "line_003",
+      "path": "C:\\gprmax_latest\\results\\line_003_components.npz",
+      "sha256": "25e29b4e3d574a16a6cd9cd9c1772fb4c61acdedd5e1ea5b2657bb19c8e876d1"
+    },
+    {
+      "name": "line_004",
+      "path": "C:\\gprmax_latest\\results\\line_004_components.npz",
+      "sha256": "46ea814310d90cdd9ec96fbe865b18497e8fbc02f1f34ef66ea757e499f55d74"
+    },
+    {
+      "name": "line_005",
+      "path": "C:\\gprmax_latest\\results\\line_005_components.npz",
+      "sha256": "ae44f7b98f5ab68b184128e95e745a8809a0b64deb56eaad3fa9ac55b5ed41fe"
+    },
+    {
+      "name": "line_006",
+      "path": "C:\\gprmax_latest\\results\\line_006_components.npz",
+      "sha256": "25ed9e344dd9f48f2cdf6b6975fa554d46298870e32d67d0ffe9be3b12e9206e"
+    },
+    {
+      "name": "line_007",
+      "path": "C:\\gprmax_latest\\results\\line_007_components.npz",
+      "sha256": "d99f7e5a0bc6970dfbfbe644d42e8e93e0a45ffc79da567beeebdb778b42cdd8"
+    },
+    {
+      "name": "line_008",
+      "path": "C:\\gprmax_latest\\results\\line_008_components.npz",
+      "sha256": "93510b8e07b643bf44359ef599c3d4341fb31b0cbd9e341b17a3c106ba4460d8"
+    },
+    {
+      "name": "line_009",
+      "path": "C:\\gprmax_latest\\results\\line_009_components.npz",
+      "sha256": "7711b96fb53b58e952d9c6595dedd27aed7365fbfb449d7a3135146954102b3b"
+    },
+    {
+      "name": "line_010",
+      "path": "C:\\gprmax_latest\\results\\line_010_components.npz",
+      "sha256": "dd6a784b773dd74daf9e222a58994f15f6982800f1e5d5ee31cff9c44e5d3899"
+    },
+    {
+      "name": "line_011",
+      "path": "C:\\gprmax_latest\\results\\line_011_components.npz",
+      "sha256": "9a2881bec4e822d0deb2c182c6b135158ad1ae7d5026ee4604e42f323fa0b4af"
+    },
+    {
+      "name": "line_012",
+      "path": "C:\\gprmax_latest\\results\\line_012_components.npz",
+      "sha256": "b93528fc03d0cd78beef79e4a085ffd70c83397098e6d4eb844f42dcda82bc9d"
+    },
+    {
+      "name": "line_013",
+      "path": "C:\\gprmax_latest\\results\\line_013_components.npz",
+      "sha256": "1a15fc8ecec0b25dc7775627e324ddbb054ccd4aec1d4f797b388807a6af6272"
+    },
+    {
+      "name": "line_014",
+      "path": "C:\\gprmax_latest\\results\\line_014_components.npz",
+      "sha256": "e84ae29bedb22a42b1aa5907f8a09887395076d32e40c38ca384b7ccf91f3348"
+    },
+    {
+      "name": "line_015",
+      "path": "C:\\gprmax_latest\\results\\line_015_components.npz",
+      "sha256": "373ac3017aefb839b7f666c8b535e6630cd1eed7d370e34c6c0a0d890d000d54"
+    },
+    {
+      "name": "line_016",
+      "path": "C:\\gprmax_latest\\results\\line_016_components.npz",
+      "sha256": "7927b39207a6897c8c08c12c19963d9415e97925135d74270594bde267c76e31"
+    },
+    {
+      "name": "line_017",
+      "path": "C:\\gprmax_latest\\results\\line_017_components.npz",
+      "sha256": "5fe8a65d932b1323b30cea5c9826b3af28412aa0d929d194c24ca92e25d33600"
+    },
+    {
+      "name": "line_018",
+      "path": "C:\\gprmax_latest\\results\\line_018_components.npz",
+      "sha256": "c408a69a8e1f354c5942854d81c90a7250cc770d064c06ed7f1646803876d8ea"
+    },
+    {
+      "name": "line_019",
+      "path": "C:\\gprmax_latest\\results\\line_019_components.npz",
+      "sha256": "dec9fe5b4482dbeb2f66ed8630e1b51f7be7580763f4e393e74df23a01bca4d0"
+    },
+    {
+      "name": "line_020",
+      "path": "C:\\gprmax_latest\\results\\line_020_components.npz",
+      "sha256": "17af47a5a5afd4ed93908da368523c9971e610668b42eaeed18936fc26487355"
+    },
+    {
+      "name": "line_021",
+      "path": "C:\\gprmax_latest\\results\\line_021_components.npz",
+      "sha256": "b225a905891ffb8f6d0289f278d3301216f90b01c33da5df8f10e788d3d9717b"
+    }
+  ]
+}

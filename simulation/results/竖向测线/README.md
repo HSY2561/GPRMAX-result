@@ -1,4 +1,6 @@
-# 竖向测线 — 最新灰度 B-scan
+# 竖向测线 — 灰度 B-scan（历史结果）
+
+> **最新结果已迁移**：按论文式(4)/(5) 补齐「减去平均道」并重跑后的 30 条清晰化 B-scan 位于 [clear_result/vertical](../../../clear_result/vertical/)，方法与画廊见 [clear_result/README.md](../../../clear_result/README.md)。本目录旧图保留供对照。
 
 30/30 条已完成，测线长2m，线间距50mm，道间距名义5mm，X局部坐标1.25–2.70m。正演参数保持10ns、2.5GHz Ricker、X极化源、Tx/Rx z=0.58m、名义间距46mm、10mm计算网格。模型板厚0.45m。
 

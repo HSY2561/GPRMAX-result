@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>GPR 清晰化图像 · 51 条测线</title><style>
+:root{color-scheme:dark}body{margin:0;padding:28px;background:#14161a;color:#e8eaed;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+h1{font-size:22px;margin:0 0 6px}h2{font-size:17px;margin:28px 0 12px;border-bottom:1px solid #33383f;padding-bottom:8px}
+h2 small{font-weight:400;color:#9aa4b2;font-size:12px;margin-left:10px}
+p.lead{color:#9aa4b2;font-size:13px;line-height:1.7;max-width:1000px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:#1d2127;border:1px solid #2e343d;border-radius:8px;padding:10px}
+.cap{font-size:13px;font-weight:600;margin-bottom:6px;color:#cfd6e0}
+.sub{font-size:11px;color:#8b95a3;margin:2px 0 8px}
+img{width:100%;display:block;background:#808080;border-radius:3px;image-rendering:auto}
+code{background:#262b33;padding:1px 5px;border-radius:3px;color:#8fd3ff}
+</style></head><body>
+<h1>GPR B-scan 清晰化结果 · 51 条测线</h1>
+<p class="lead">流程：逐道去均（论文式 4）→ <b>减去平均道 / 背景去除（论文式 5，此前缺失）</b> → 四阶零相位 Butterworth 0.25–2.60 GHz → 自适应阈值小波降噪（db4, 3 层, 局部 Bayes 阈值）。
+时间轴按 10 mm 三维 CFL 重建（dt≈19.2583 ps）。水平线取奇数道 301 条（realized 50 mm 偏移、10 mm 道距）以消除交替竖条纹；竖向线保留全部 401 道。
+每组内共用 99.5 分位裁剪，跨线振幅可比。signed Ex 零值中灰、正黑负白；合成模值零白强黑。</p>
+<h2>水平 21 线 · Horizontal <small>301 道共同 50 mm 偏移 · 21 条</small></h2><div class="grid"><div class="card"><div class="cap">line_001</div>
+          <img loading="lazy" src="horizontal/line_001_clear_Ex.png" alt="line_001 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_001_clear_magnitude.png" alt="line_001 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_002</div>
+          <img loading="lazy" src="horizontal/line_002_clear_Ex.png" alt="line_002 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_002_clear_magnitude.png" alt="line_002 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_003</div>
+          <img loading="lazy" src="horizontal/line_003_clear_Ex.png" alt="line_003 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_003_clear_magnitude.png" alt="line_003 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_004</div>
+          <img loading="lazy" src="horizontal/line_004_clear_Ex.png" alt="line_004 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_004_clear_magnitude.png" alt="line_004 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_005</div>
+          <img loading="lazy" src="horizontal/line_005_clear_Ex.png" alt="line_005 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_005_clear_magnitude.png" alt="line_005 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_006</div>
+          <img loading="lazy" src="horizontal/line_006_clear_Ex.png" alt="line_006 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_006_clear_magnitude.png" alt="line_006 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_007</div>
+          <img loading="lazy" src="horizontal/line_007_clear_Ex.png" alt="line_007 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_007_clear_magnitude.png" alt="line_007 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_008</div>
+          <img loading="lazy" src="horizontal/line_008_clear_Ex.png" alt="line_008 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_008_clear_magnitude.png" alt="line_008 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_009</div>
+          <img loading="lazy" src="horizontal/line_009_clear_Ex.png" alt="line_009 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_009_clear_magnitude.png" alt="line_009 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_010</div>
+          <img loading="lazy" src="horizontal/line_010_clear_Ex.png" alt="line_010 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_010_clear_magnitude.png" alt="line_010 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_011</div>
+          <img loading="lazy" src="horizontal/line_011_clear_Ex.png" alt="line_011 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_011_clear_magnitude.png" alt="line_011 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_012</div>
+          <img loading="lazy" src="horizontal/line_012_clear_Ex.png" alt="line_012 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_012_clear_magnitude.png" alt="line_012 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_013</div>
+          <img loading="lazy" src="horizontal/line_013_clear_Ex.png" alt="line_013 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_013_clear_magnitude.png" alt="line_013 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_014</div>
+          <img loading="lazy" src="horizontal/line_014_clear_Ex.png" alt="line_014 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_014_clear_magnitude.png" alt="line_014 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_015</div>
+          <img loading="lazy" src="horizontal/line_015_clear_Ex.png" alt="line_015 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_015_clear_magnitude.png" alt="line_015 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_016</div>
+          <img loading="lazy" src="horizontal/line_016_clear_Ex.png" alt="line_016 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_016_clear_magnitude.png" alt="line_016 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_017</div>
+          <img loading="lazy" src="horizontal/line_017_clear_Ex.png" alt="line_017 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_017_clear_magnitude.png" alt="line_017 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_018</div>
+          <img loading="lazy" src="horizontal/line_018_clear_Ex.png" alt="line_018 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_018_clear_magnitude.png" alt="line_018 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_019</div>
+          <img loading="lazy" src="horizontal/line_019_clear_Ex.png" alt="line_019 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_019_clear_magnitude.png" alt="line_019 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_020</div>
+          <img loading="lazy" src="horizontal/line_020_clear_Ex.png" alt="line_020 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_020_clear_magnitude.png" alt="line_020 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_021</div>
+          <img loading="lazy" src="horizontal/line_021_clear_Ex.png" alt="line_021 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="horizontal/line_021_clear_magnitude.png" alt="line_021 magnitude">
+          <div class="sub">三分量合成模值</div></div></div><h2>竖向 30 线 · Vertical <small>401 原始道 · 30 条</small></h2><div class="grid"><div class="card"><div class="cap">line_01</div>
+          <img loading="lazy" src="vertical/line_01_clear_Ex.png" alt="line_01 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_01_clear_magnitude.png" alt="line_01 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_02</div>
+          <img loading="lazy" src="vertical/line_02_clear_Ex.png" alt="line_02 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_02_clear_magnitude.png" alt="line_02 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_03</div>
+          <img loading="lazy" src="vertical/line_03_clear_Ex.png" alt="line_03 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_03_clear_magnitude.png" alt="line_03 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_04</div>
+          <img loading="lazy" src="vertical/line_04_clear_Ex.png" alt="line_04 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_04_clear_magnitude.png" alt="line_04 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_05</div>
+          <img loading="lazy" src="vertical/line_05_clear_Ex.png" alt="line_05 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_05_clear_magnitude.png" alt="line_05 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_06</div>
+          <img loading="lazy" src="vertical/line_06_clear_Ex.png" alt="line_06 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_06_clear_magnitude.png" alt="line_06 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_07</div>
+          <img loading="lazy" src="vertical/line_07_clear_Ex.png" alt="line_07 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_07_clear_magnitude.png" alt="line_07 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_08</div>
+          <img loading="lazy" src="vertical/line_08_clear_Ex.png" alt="line_08 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_08_clear_magnitude.png" alt="line_08 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_09</div>
+          <img loading="lazy" src="vertical/line_09_clear_Ex.png" alt="line_09 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_09_clear_magnitude.png" alt="line_09 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_10</div>
+          <img loading="lazy" src="vertical/line_10_clear_Ex.png" alt="line_10 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_10_clear_magnitude.png" alt="line_10 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_11</div>
+          <img loading="lazy" src="vertical/line_11_clear_Ex.png" alt="line_11 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_11_clear_magnitude.png" alt="line_11 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_12</div>
+          <img loading="lazy" src="vertical/line_12_clear_Ex.png" alt="line_12 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_12_clear_magnitude.png" alt="line_12 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_13</div>
+          <img loading="lazy" src="vertical/line_13_clear_Ex.png" alt="line_13 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_13_clear_magnitude.png" alt="line_13 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_14</div>
+          <img loading="lazy" src="vertical/line_14_clear_Ex.png" alt="line_14 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_14_clear_magnitude.png" alt="line_14 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_15</div>
+          <img loading="lazy" src="vertical/line_15_clear_Ex.png" alt="line_15 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_15_clear_magnitude.png" alt="line_15 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_16</div>
+          <img loading="lazy" src="vertical/line_16_clear_Ex.png" alt="line_16 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_16_clear_magnitude.png" alt="line_16 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_17</div>
+          <img loading="lazy" src="vertical/line_17_clear_Ex.png" alt="line_17 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_17_clear_magnitude.png" alt="line_17 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_18</div>
+          <img loading="lazy" src="vertical/line_18_clear_Ex.png" alt="line_18 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_18_clear_magnitude.png" alt="line_18 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_19</div>
+          <img loading="lazy" src="vertical/line_19_clear_Ex.png" alt="line_19 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_19_clear_magnitude.png" alt="line_19 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_20</div>
+          <img loading="lazy" src="vertical/line_20_clear_Ex.png" alt="line_20 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_20_clear_magnitude.png" alt="line_20 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_21</div>
+          <img loading="lazy" src="vertical/line_21_clear_Ex.png" alt="line_21 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_21_clear_magnitude.png" alt="line_21 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_22</div>
+          <img loading="lazy" src="vertical/line_22_clear_Ex.png" alt="line_22 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_22_clear_magnitude.png" alt="line_22 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_23</div>
+          <img loading="lazy" src="vertical/line_23_clear_Ex.png" alt="line_23 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_23_clear_magnitude.png" alt="line_23 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_24</div>
+          <img loading="lazy" src="vertical/line_24_clear_Ex.png" alt="line_24 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_24_clear_magnitude.png" alt="line_24 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_25</div>
+          <img loading="lazy" src="vertical/line_25_clear_Ex.png" alt="line_25 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_25_clear_magnitude.png" alt="line_25 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_26</div>
+          <img loading="lazy" src="vertical/line_26_clear_Ex.png" alt="line_26 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_26_clear_magnitude.png" alt="line_26 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_27</div>
+          <img loading="lazy" src="vertical/line_27_clear_Ex.png" alt="line_27 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_27_clear_magnitude.png" alt="line_27 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_28</div>
+          <img loading="lazy" src="vertical/line_28_clear_Ex.png" alt="line_28 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_28_clear_magnitude.png" alt="line_28 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_29</div>
+          <img loading="lazy" src="vertical/line_29_clear_Ex.png" alt="line_29 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_29_clear_magnitude.png" alt="line_29 magnitude">
+          <div class="sub">三分量合成模值</div></div><div class="card"><div class="cap">line_30</div>
+          <img loading="lazy" src="vertical/line_30_clear_Ex.png" alt="line_30 signed Ex">
+          <div class="sub">signed Ex 清晰化</div>
+          <img loading="lazy" src="vertical/line_30_clear_magnitude.png" alt="line_30 magnitude">
+          <div class="sub">三分量合成模值</div></div></div>
+</body></html>

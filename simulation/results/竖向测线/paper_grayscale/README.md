@@ -1,5 +1,7 @@
 # Grayscale Radargrams — 30 竖向测线
 
+> **Previous output.** The current cleared B-scans are in [clear_result/vertical](../../../../clear_result/vertical/) ([method and gallery](../../../../clear_result/README.md)); they add the missing mean-trace / background-removal step (eq. 5) and adaptive-threshold wavelet denoising. This older set is kept for reference.
+
 从 gprMax Ex/Ey/Ez 数值数据直接绘图，未对旧 JPG 去色。每条对比图依次为几何、未处理合成模值、Ex、Ey、Ez、处理后合成模值；无材料图例。时间纵轴、距离横轴，所有子图等宽对齐。
 
 Ex/Ey/Ez 保留正负相位，零值为中灰、负值白、正值黑。合成模值均非负（零白、强幅值黑），不能视为带极性的实测电压。Ex/Ey/Ez 是同一次 X 极化源的三个接收分量，不是三种源极化的独立正演。

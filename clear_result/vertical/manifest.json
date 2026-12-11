@@ -1,0 +1,177 @@
+{
+  "group": "vertical",
+  "lines": 30,
+  "chain": [
+    "trace-mean removal (eq.4)",
+    "subtract mean trace (eq.5)",
+    "zero-phase Butterworth 0.25-2.60 GHz order 4",
+    "adaptive-threshold wavelet denoise"
+  ],
+  "dt_s": 1.9258332015464704e-11,
+  "fs_hz": 51925576898.19588,
+  "band_hz": [
+    250000000.0,
+    2600000000.0
+  ],
+  "wavelet": "db4",
+  "wavelet_level": 3,
+  "wavelet_strength": 3.0,
+  "trace_selection": "all 401 original traces",
+  "clip_percentile": 99.5,
+  "clip_Ex": 12.84999255680537,
+  "clip_magnitude": 12.937560095105908,
+  "signed_display": "zero mid-gray, positive black, negative white",
+  "magnitude_display": "zero white, strong black",
+  "sources": [
+    {
+      "name": "line_01",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_01_components.npz",
+      "sha256": "318a60453e87dfede014c0570c5e3016d3d2d9a19d5b771eda155a1759fdd694"
+    },
+    {
+      "name": "line_02",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_02_components.npz",
+      "sha256": "e22eff02e5b85261a45416fd87ae76faee45be78ec5049a1b375bee7c9a8d324"
+    },
+    {
+      "name": "line_03",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_03_components.npz",
+      "sha256": "d0feff1e348169f95d6fc235dde7f2bb982ce8efa5f1a151b1e844b368bc59f6"
+    },
+    {
+      "name": "line_04",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_04_components.npz",
+      "sha256": "140b14b39bea84fe684a2ab96e774d20a56ae7bb6db222b4e9a600ba33d28a7e"
+    },
+    {
+      "name": "line_05",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_05_components.npz",
+      "sha256": "46f0d8efc48548486c12ceb3c89ac4630886d3b31104a5c0b92df2aa4d968064"
+    },
+    {
+      "name": "line_06",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_06_components.npz",
+      "sha256": "4debcda10ac4a611c4bfb578882b1ab8524bfd76b745176cd0286406b803de2a"
+    },
+    {
+      "name": "line_07",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_07_components.npz",
+      "sha256": "3087fda436a6755a0f0c60e11db17b2bdc165eb0eabfaa6515454519e2c5e1c5"
+    },
+    {
+      "name": "line_08",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_08_components.npz",
+      "sha256": "bf134a48b4a18ffca0be92ed62c7b92fa01657a1586765eb65ad538e11a5d398"
+    },
+    {
+      "name": "line_09",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_09_components.npz",
+      "sha256": "fc8df77554800cfa09d0662d83b5ad8b799a8de390cc600ce194efcce79f132e"
+    },
+    {
+      "name": "line_10",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_10_components.npz",
+      "sha256": "8383d303ebcfe9c6af837e2bd75d44a107196f20e882dbdec2b98687d283c688"
+    },
+    {
+      "name": "line_11",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_11_components.npz",
+      "sha256": "c6442ac416eff9386d38befd569bcc7a0952d898e1f8aa2bc3355586a4389ab2"
+    },
+    {
+      "name": "line_12",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_12_components.npz",
+      "sha256": "7fe888eb49d903f3582247024196daf33a46fe169b345f48f38f4d579cb740fd"
+    },
+    {
+      "name": "line_13",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_13_components.npz",
+      "sha256": "f267743f8b9feb87572dcc1d18f04057bccee74af012b849b8f13892239ffbff"
+    },
+    {
+      "name": "line_14",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_14_components.npz",
+      "sha256": "907b2e65ab002b08ceac12428db106f4f6a2645bd12d1f3053f5a3c390166af3"
+    },
+    {
+      "name": "line_15",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_15_components.npz",
+      "sha256": "206c35e29234158dfba0d8c6358bce9fb7eb16e8ec752d05e8df82c4e09be112"
+    },
+    {
+      "name": "line_16",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_16_components.npz",
+      "sha256": "ac5e3daed499b6a3ac142a1305c84056aba3d9ce4f77d8c4c560950455ec622e"
+    },
+    {
+      "name": "line_17",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_17_components.npz",
+      "sha256": "9a3352628ce94c55bc688778d81a946d6e57ba6abc4df6e8e4f483e65be23030"
+    },
+    {
+      "name": "line_18",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_18_components.npz",
+      "sha256": "0ff32d6da6f0a2cf43a42952502a7f01e5b7279327440926bdb6e1f3b7c1da30"
+    },
+    {
+      "name": "line_19",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_19_components.npz",
+      "sha256": "c2f2960349bb5128b6445222e11991c33dc569dff094dbe69e8808141432f188"
+    },
+    {
+      "name": "line_20",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_20_components.npz",
+      "sha256": "c7ec4e2da0084904332f2ae36b491ecb38062d5d1ba96b461da2c0fa8481d7f7"
+    },
+    {
+      "name": "line_21",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_21_components.npz",
+      "sha256": "dc235546a4ff9b98b007149ae27dea94b9ddce25267ee6758e5b26f2a8563cad"
+    },
+    {
+      "name": "line_22",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_22_components.npz",
+      "sha256": "01bc8e2b6beb6586d8c7ce0652b8cd6b0b14f6f4c9c4748f3b7f0a2d71fc769b"
+    },
+    {
+      "name": "line_23",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_23_components.npz",
+      "sha256": "ce097eba1efcf91adf49af7809446a650688b2c7e24f356c3e18698d367a1e50"
+    },
+    {
+      "name": "line_24",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_24_components.npz",
+      "sha256": "8b6af4b69580848cfe6f9974ecbbd322ded175659996c94e9ac0ae21711996c0"
+    },
+    {
+      "name": "line_25",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_25_components.npz",
+      "sha256": "69618e50356440f42a7e4790cb1c218b6d688ad2c69385150188649a786ea807"
+    },
+    {
+      "name": "line_26",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_26_components.npz",
+      "sha256": "c26870d0488ffb751104a2ea650a916ce8721e2a9c933eea94b561052953aa19"
+    },
+    {
+      "name": "line_27",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_27_components.npz",
+      "sha256": "254f654fa12d4946695410620f696ff3f13ce29657d9ac8ceee02a9e980b33d3"
+    },
+    {
+      "name": "line_28",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_28_components.npz",
+      "sha256": "0f44b8c21ea4551f9eca168e542edbd7595569feaa91a30d93a201009c53a5e3"
+    },
+    {
+      "name": "line_29",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_29_components.npz",
+      "sha256": "3dc5b19128bdd198453b77b454914d2c196bb69cc1a2cb0f39101f2dc9f37660"
+    },
+    {
+      "name": "line_30",
+      "path": "C:\\Users\\user\\WorkBuddy\\2026-12-11-16-44-10\\GPRMAX-result-main\\simulation\\results\\竖向测线\\radar_profiles\\line_30_components.npz",
+      "sha256": "bfcb16496fc5df41247d205422a3a680d360afe4a0e0ec520afd3df5098604a0"
+    }
+  ]
+}

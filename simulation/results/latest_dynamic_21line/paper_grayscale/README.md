@@ -1,5 +1,7 @@
 # Color model sections and grayscale B-scans for 21 horizontal lines
 
+> **Previous output.** The current cleared B-scans are in [clear_result/horizontal](../../../../../clear_result/horizontal/) ([method and gallery](../../../../../clear_result/README.md)). This older set lacks the mean-trace / background-removal step (eq. 5 of the paper) and is kept for reference.
+
 [Open the comparisons](preview_gallery.md) or use [the line index](figure_index.csv) to find a specific line. Source fields come from the gprMax files named `line_###_components.npz`.
 
 | File stem in each line folder | Contents |
