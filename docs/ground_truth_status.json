@@ -1,0 +1,14 @@
+{
+  "simulation_geometry": {
+    "available": true,
+    "source": "model/paraview/foam_defects_metadata.json",
+    "description": "Synthetic foam/void object labels include cell, shape, size and center coordinates."
+  },
+  "measured_void_ground_truth": {
+    "available": false,
+    "coordinate_m": null,
+    "size_m": null,
+    "depth_m": null,
+    "note": "No independently surveyed measured-void ground-truth table was found in the local files. The synthetic model labels must not be presented as measured ground truth."
+  }
+}

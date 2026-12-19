@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "random_seed": null,
+  "per_scene": {},
+  "deterministic": true,
+  "policy": "No random-number generator or seed-setting directive was found in the local gprMax input files and run scripts.",
+  "interpretation": "The published scenes are deterministic geometry/scanning runs. A null seed means no seed was used or recorded; it is not a hidden seed."
+}

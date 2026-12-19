@@ -1,0 +1,21 @@
+#title: Dongzhi-Nan latest dynamic housing line 018 chunk 495
+#domain: 3.300 2.300 0.800
+#dx_dy_dz: 0.010 0.010 0.010
+#time_window: 10e-9
+
+#waveform: ricker 1 2.5e9 radar_pulse
+#material: 2.5 0.01 1 0 antenna_housing
+
+#python:
+trace_index = 495 + current_model_run - 1
+tx_x = 3.100 - trace_index * 0.005
+rx_x = tx_x - 0.046
+housing_x1 = max(0.050, tx_x - 0.050)
+housing_x2 = min(3.150, tx_x + 0.050)
+housing_y1 = max(0.050, 1.800 - 0.050)
+housing_y2 = min(2.250, 1.800 + 0.050)
+print(f"#hertzian_dipole: x {tx_x:.3f} 1.800 0.580 radar_pulse")
+print(f"#rx: {rx_x:.3f} 1.800 0.580")
+print(f"#geometry_objects_read: 0.100 0.100 0.100 C:/Users/user/Documents/Codex/2026-11-10/jian/work/github_GPRMAX-result_readonly/simulation/geometry_latest_10mm/geometry.h5 materials y")
+print(f"#box: {housing_x1:.3f} {housing_y1:.3f} 0.550 {housing_x2:.3f} {housing_y2:.3f} 0.570 antenna_housing n")
+#end_python:

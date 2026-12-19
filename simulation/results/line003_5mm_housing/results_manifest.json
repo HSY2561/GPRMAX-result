@@ -1,0 +1,29 @@
+{
+  "line_no": 3,
+  "traces": 601,
+  "trace_spacing_m": 0.005,
+  "scan_length_m": 3.0,
+  "y_m": 0.3,
+  "time_window_ns": 10.0,
+  "components": [
+    "Ex",
+    "Ey",
+    "Ez",
+    "Esynthetic"
+  ],
+  "synthetic_definition": "sqrt(Ex^2 + Ey^2 + Ez^2)",
+  "housing": {
+    "footprint_m": [
+      0.1,
+      0.1
+    ],
+    "scan_union_m": [
+      3.1,
+      0.1
+    ],
+    "thickness_m": 0.01,
+    "epsilon_r": 2.5,
+    "sigma_s_per_m": 0.01
+  },
+  "raw_trace_policy": "delete input*.h5 after successful merge"
+}

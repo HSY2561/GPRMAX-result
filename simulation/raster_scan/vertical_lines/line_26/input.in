@@ -1,0 +1,19 @@
+#title: Dongzhi-Nan vertical line 26 | latest model | Y direction
+#domain: 3.300 2.300 0.700
+#dx_dy_dz: 0.010 0.010 0.010
+#time_window: 10e-9
+#waveform: ricker 1 2.5e9 radar_pulse
+#material: 2.5 0.01 1 0 antenna_housing
+#python:
+line_x = 2.600
+y_tx = 0.100 + (current_model_run - 1) * 0.005
+y_rx = y_tx + 0.046
+print(f"#hertzian_dipole: x {line_x:.3f} {y_tx:.3f} 0.580 radar_pulse")
+print(f"#rx: {line_x:.3f} {y_rx:.3f} 0.580")
+hx1 = max(0.050, line_x - 0.050)
+hx2 = min(3.150, line_x + 0.050)
+hy1 = max(0.050, y_tx - 0.050)
+hy2 = min(2.150, y_tx + 0.050)
+print("#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_latest_10mm/geometry.h5 materials y")
+print(f"#box: {hx1:.3f} {hy1:.3f} 0.550 {hx2:.3f} {hy2:.3f} 0.560 antenna_housing n")
+#end_python:

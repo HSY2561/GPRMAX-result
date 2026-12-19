@@ -1,0 +1,35 @@
+{
+  "name": "Dongzhi-Nan line 003 5mm scan with 100mm antenna housing",
+  "line_no": 3,
+  "y_m": 0.3,
+  "trace_count": 601,
+  "scan_length_m": 3.0,
+  "trace_spacing_m": 0.005,
+  "tx_rx_nominal_m": 0.046,
+  "grid_m": 0.005,
+  "time_window_s": 1e-08,
+  "polarization": "x source; Ex Ey Ez outputs",
+  "housing": {
+    "footprint_m": [
+      0.1,
+      0.1
+    ],
+    "scan_union_x_m": [
+      0.05,
+      3.15
+    ],
+    "y_m": [
+      0.25,
+      0.35
+    ],
+    "z_m": [
+      0.505,
+      0.515
+    ],
+    "material": "antenna_housing",
+    "relative_permittivity": 2.5,
+    "conductivity_s_per_m": 0.01,
+    "thickness_m": 0.01
+  },
+  "synthetic_definition": "sqrt(Ex^2 + Ey^2 + Ez^2)"
+}

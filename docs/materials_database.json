@@ -1,0 +1,47 @@
+{
+  "schema": "gprMax-material-database",
+  "schema_version": 1,
+  "units": {
+    "relative_permittivity": "dimensionless",
+    "electric_conductivity_s_per_m": "S/m"
+  },
+  "materials": {
+    "concrete": {
+      "simulation_name": "concrete",
+      "relative_permittivity": 6.0,
+      "electric_conductivity_s_per_m": 0.01,
+      "simulated": true,
+      "source": "simulation/geometry_10mm/materials.json"
+    },
+    "steel_rebar": {
+      "simulation_name": "steel",
+      "relative_permittivity": 1.0,
+      "electric_conductivity_s_per_m": 1000000.0,
+      "simulated": true,
+      "source": "simulation/geometry_10mm/materials.json"
+    },
+    "foam": {
+      "simulation_name": "eps",
+      "relative_permittivity": 1.05,
+      "electric_conductivity_s_per_m": 0.0,
+      "simulated": true,
+      "interpretation": "EPS/foam surrogate used for the foam defects and plates",
+      "source": "simulation/geometry_10mm/materials.json"
+    },
+    "air": {
+      "simulation_name": "air",
+      "relative_permittivity": 1.0,
+      "electric_conductivity_s_per_m": 0.0,
+      "simulated": true,
+      "source": "simulation/geometry_10mm/materials.json"
+    },
+    "water": {
+      "simulation_name": null,
+      "relative_permittivity": null,
+      "electric_conductivity_s_per_m": null,
+      "simulated": false,
+      "status": "not specified in the local gprMax inputs",
+      "note": "A water value must be supplied for a water-filled void scenario; no value is invented here."
+    }
+  }
+}

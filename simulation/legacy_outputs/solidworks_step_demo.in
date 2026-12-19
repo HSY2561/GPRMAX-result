@@ -1,0 +1,13 @@
+#title: SolidWorks STEP import demo
+#domain: 0.060 0.100 0.060
+#dx_dy_dz: 0.002 0.002 0.002
+#time_window: 1e-9
+
+#waveform: ricker 1 2e9 demo_pulse
+#hertzian_dipole: z 0.006 0.006 0.006 demo_pulse
+#rx: 0.012 0.006 0.006
+
+#geometry_objects_read: 0.015 0.015 0.015 C:\Users\user\Documents\Codex\2026-11-10\jian\outputs\solidworks_step_demo_import\geometry.h5 materials
+#geometry_view: 0 0 0 0.060 0.100 0.060 0.002 0.002 0.002 solidworks_step_demo_view n
+
+

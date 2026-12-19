@@ -1,0 +1,140 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.44
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+
+=== Electromagnetic modelling software based on the Finite-Difference Time-Domain (FDTD) method 
+
+    www.gprmax.org   __  __
+     __ _ _ __  _ __|  \/  | __ ___  __
+    / _` | '_ \| '__| |\/| |/ _` \ \/ /
+   | (_| | |_) | |  | |  | | (_| |>  <
+    \__, | .__/|_|  |_|  |_|\__,_/_/\_\\
+    |___/|_|
+                     v4.0.1 (Caol Ila)
+
+ Copyright (C) 2015-2026: The University of Edinburgh, United Kingdom
+
+ gprMax is free software: you can redistribute it and/or modify it under the
+  terms of the GNU General Public License as published by the Free Software
+  Foundation, either version 3 of the License, or (at your option) any later
+  version.
+ gprMax is distributed in the hope that it will be useful, but WITHOUT ANY
+  WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+  A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+ You should have received a copy of the GNU General Public License along with
+  gprMax.  If not, see www.gnu.org/licenses.
+
+HeShuyi | unknown unknown | unknown x unknown (14 cores, 20 cores with Hyper-Threading) | 31.7 GiB | Windows 11 (64-bit)
+|--->OpenMP: 14 threads
+|--->CUDA:
+     |--->Device 0: NVIDIA GeForce RTX 5060 | 8.0 GiB
+#python blocks are deprecated and will be removed in the next release of gprMax. Please convert your model to use our Python API instead.
+
+Constants/variables used/available for Python scripting: {c: 299792458.0, current_model_run: 1, e0: 8.8541878188e-12, hx1: 1.3, hx2: 1.4000000000000001, hy1: 0.05, hy2: 0.15000000000000002, inputfile: C:\Users\user\Documents\Codex\2026-11-10\jian\work\github_GPRMAX-result_readonly\simulation\raster_scan\vertical_lines\line_01\input.in, line_x: 1.35, m0: 1.25663706127e-06, number_model_runs: 1, y_rx: 0.14600000000000002, y_tx: 0.1, z0: 376.7303134118051}
+
+Model title: Dongzhi-Nan vertical line 01 | latest model | Y direction
+Spatial discretisation: 0.01 x 0.01 x 0.01m
+Domain size: 3.3 x 2.3 x 0.7m (330 x 230 x 70 = 5.313e+06 cells)
+Mode: 3D
+Time step (at CFL limit): 1.92583e-11 secs
+Time window: 1e-08 secs (521 iterations)
+Waveform radar_pulse of type ricker with maximum amplitude scaling 1, frequency 2.5e+09Hz created.
+Hertzian dipole with polarity x at 1.35m, 0.1m, 0.58m, using waveform radar_pulse created.
+Receiver at 1.35m, 0.15m, 0.58m with output component(s) Ex, Ey, Ez, Hx, Hy, Hz created.
+Material antenna_housing with eps_r=2.5, sigma=0.01 S/m; mu_r=1, sigma*=0 Ohm/m created.
+Geometry objects from file (voxels only) simulation\geometry_latest_10mm\geometry.h5 inserted at 0.1m, 0.1m, 0.1m, with material database materials. Interface averaging is enabled.
+Box from 1.3m, 0.05m, 0.55m, to 1.4m, 0.15m, 0.56m of material(s) antenna_housing created, dielectric smoothing is off.
+
+--- Model 1/1, input file: simulation\raster_scan\vertical_lines\line_01\input.in 
+
+
+Memory required (estimated): ~389.7 MB [main_grid] + ~65.0 MB overhead = 454.7 MB
+
+PML boundaries [main_grid]: {formulation: HORIPML, order: 1, thickness (cells): 10}
+
+
+Building PML boundaries [main_grid]:   0%|               | 0/6 [00:00<?, ?it/s]
+Building PML boundaries [main_grid]: 100%|������������| 6/6 [00:00<00:00, 974.32it/s]
+
+Building Yee cells [main_grid]:   0%|                    | 0/2 [00:00<?, ?it/s]
+Building Yee cells [main_grid]:  50%|������������      | 1/2 [00:00<00:00,  1.91it/s]
+Building Yee cells [main_grid]: 100%|������������������������| 2/2 [00:00<00:00,  2.67it/s]
+Building Yee cells [main_grid]: 100%|������������������������| 2/2 [00:00<00:00,  2.52it/s]
+
+Materials [main_grid]:
+    |                                                    |                     |        | sigma  |      | sigma*  | Dielectric 
+ ID | Name                                               | Type                | eps_r  | [S/m]  | mu_r | [Ohm/m] | smoothable 
+----+----------------------------------------------------+---------------------+--------+--------+------+---------+------------
+  0 | pec                                                | builtin             | 1      | inf    | 1    | 0       | False      
+  1 | pmc                                                | builtin             | 1      | 0      | 1    | inf     | False      
+  2 | free_space                                         | builtin             | 1      | 0      | 1    | 0       | True       
+  3 | antenna_housing                                    |                     | 2.5    | 0.01   | 1    | 0       | True       
+  4 | material_000_concrete{materials}                   | imported            | 6      | 0.01   | 1    | 0       | True       
+  5 | material_001_air{materials}                        | imported            | 1      | 0      | 1    | 0       | True       
+  6 | material_002_steel{materials}                      | imported            | 1      | 1e+06  | 1    | 0       | True       
+  7 | material_003_eps{materials}                        | imported            | 1.05   | 0      | 1    | 0       | True       
+  8 | free_space+free_space+free_space+material_000_conc | dielectric-smoothed | 2.25   | 0.0025 | 1    | 0       | True       
+  9 | free_space+free_space+material_000_concrete{materi | dielectric-smoothed | 3.5    | 0.005  | 1    | 0       | True       
+ 10 | free_space+free_space+material_000_concrete{materi | dielectric-smoothed | 2.25   | 0.0025 | 1    | 0       | True       
+ 11 | free_space+free_space+material_001_air{materials}+ | dielectric-smoothed | 1      | 0      | 1    | 0       | True       
+ 12 | free_space+free_space+free_space+material_001_air{ | dielectric-smoothed | 1      | 0      | 1    | 0       | True       
+ 13 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 3.5    | 0.005  | 1    | 0       | True       
+ 14 | material_000_concrete{materials}+material_001_air{ | dielectric-smoothed | 2.25   | 0.0025 | 1    | 0       | True       
+ 15 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 4.75   | 250000 | 1    | 0       | True       
+ 16 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 3.5    | 500000 | 1    | 0       | True       
+ 17 | material_000_concrete{materials}+material_002_stee | dielectric-smoothed | 2.25   | 750000 | 1    | 0       | True       
+ 18 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 4.7625 | 0.0075 | 1    | 0       | True       
+ 19 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 3.525  | 0.005  | 1    | 0       | True       
+ 20 | material_000_concrete{materials}+material_002_stee | dielectric-smoothed | 2.2625 | 500000 | 1    | 0       | True       
+ 21 | material_002_steel{materials}+material_002_steel{m | dielectric-smoothed | 1.025  | 500000 | 1    | 0       | True       
+ 22 | material_000_concrete{materials}+material_000_conc | dielectric-smoothed | 3.5125 | 250000 | 1    | 0       | True       
+ 23 | material_000_concrete{materials}+material_003_eps{ | dielectric-smoothed | 2.2875 | 0.0025 | 1    | 0       | True       
+ 24 | material_000_concrete{materials}+material_002_stee | dielectric-smoothed | 2.275  | 250000 | 1    | 0       | True       
+ 25 | Hmag_free_space+free_space+material_000_concrete{m | dielectric-smoothed | 3.5    | 0.005  | 1    | 0       | True       
+ 26 | Hmag_free_space+free_space+material_001_air{materi | dielectric-smoothed | 1      | 0      | 1    | 0       | True       
+ 27 | Hmag_material_000_concrete{materials}+material_000 | dielectric-smoothed | 3.5    | 500000 | 1    | 0       | True       
+ 28 | Hmag_material_000_concrete{materials}+material_000 | dielectric-smoothed | 3.525  | 0.005  | 1    | 0       | True       
+ 29 | Hmag_material_000_concrete{materials}+material_000 | dielectric-smoothed | 3.5    | 0.005  | 1    | 0       | True       
+ 30 | Hmag_material_002_steel{materials}+material_002_st | dielectric-smoothed | 1.025  | 500000 | 1    | 0       | True       
+
+
+Insufficient spatial resolution in [main_grid]. Material 'material_002_steel{materials}' has phase wavelength sampled by 0.00375 cells, below the minimum 3 at 7.10093e+09 Hz. Refine the active spatial steps or reduce the excitation bandwidth. Reducing dt alone does not resolve the material wavelength.
+[main_grid] Continuing with an under-resolved mesh because allow_underresolved=True. Numerical results may be inaccurate; stability checks and output-validity limits remain enabled.
+Spatial-resolution analysis [main_grid]: minimum 0.00375 cells per phase wavelength in 'material_002_steel{materials}', at 7.10093e+09 Hz.
+[main_grid] continuum phase velocity 266476 m/s, wavelength 3.75269e-05 m at that limiting frequency.
+[main_grid] minimum 1/e amplitude attenuation length: 0.000597 cells in 'material_002_steel{materials}' at 7.10093e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling.
+Lossless numerical dispersion estimate [main_grid]: grid-axis phase-velocity error -8.35% in 'material_003_eps{materials}' at 7.10093e+09 Hz. Propagation axis: x. This is a homogeneous bulk estimate, not an interface or stability guarantee.
+Numerical dispersion analysis [main_grid]: lossy, dispersive or anisotropic materials: numerical phase-error estimate unavailable.
+Output directory: C:\Users\user\Documents\Codex\2026-11-10\jian\work\github_GPRMAX-result_readonly\simulation\raster_scan\vertical_lines\line_01
+
+
+
+
+Model 1/1 solving on HeShuyi with CUDA backend using Device 0: NVIDIA GeForce RTX 5060
+
+|--->:   0%|                                           | 0/521 [00:00<?, ?it/s]
+|--->:  16%|������������                           | 83/521 [00:00<00:00, 768.16it/s]
+|--->:  31%|��������������������                      | 160/521 [00:00<00:01, 312.52it/s]
+|--->:  39%|��������������������������                   | 205/521 [00:00<00:01, 276.22it/s]
+|--->:  46%|������������������������������                 | 240/521 [00:00<00:01, 253.64it/s]
+|--->:  52%|����������������������������������               | 269/521 [00:00<00:01, 240.80it/s]
+|--->:  57%|������������������������������������              | 295/521 [00:01<00:00, 232.61it/s]
+|--->:  61%|����������������������������������������            | 320/521 [00:01<00:00, 232.14it/s]
+|--->:  66%|��������������������������������������������          | 344/521 [00:01<00:00, 221.50it/s]
+|--->:  70%|����������������������������������������������         | 367/521 [00:01<00:00, 219.09it/s]
+|--->:  75%|������������������������������������������������        | 390/521 [00:01<00:00, 218.31it/s]
+|--->:  79%|����������������������������������������������������      | 412/521 [00:01<00:00, 214.64it/s]
+|--->:  83%|������������������������������������������������������     | 434/521 [00:01<00:00, 211.61it/s]
+|--->:  88%|��������������������������������������������������������    | 457/521 [00:01<00:00, 211.50it/s]
+|--->:  92%|������������������������������������������������������������  | 481/521 [00:01<00:00, 213.96it/s]
+|--->:  97%|�������������������������������������������������������������� | 504/521 [00:02<00:00, 213.33it/s]
+|--->: 100%|����������������������������������������������������������������| 521/521 [00:02<00:00, 240.39it/s]
+
+Written output file: input.h5
+
+Memory used (estimated): ~541.1 MB host + ~1.5 GB device
+Time taken: 2.4511 seconds
+
+=== Simulation completed in 3.8664 seconds =====================================
+

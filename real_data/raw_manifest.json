@@ -1,0 +1,5189 @@
+{
+  "generated_utc": "2026-12-18T13:13:54.254766+00:00",
+  "files": [
+    {
+      "relative_path": "real_data/raw/malags/2D_0001.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0001.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0001.mrk",
+      "category": "malags",
+      "size_bytes": 31,
+      "sha256": "0e1182e8a8a92a80c146d1e2fcf34af0e8239ff06bec48f37cedb1d78e484516"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0001.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f9f912c101fe0f3ac15aeaf70ac749dfc8b7e27d1680d5889c747066947399d5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0001.rd3",
+      "category": "malags",
+      "size_bytes": 280176,
+      "sha256": "821d8e13842561b28176dedfc0202373f1045dc0b0e4ee13241f341ba467e965"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0002.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0002.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0002.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0002.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1b963d360840c075d024d1ff413e5e58825beafeb3351c0d4576c8b17b0beb1e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0002.rd3",
+      "category": "malags",
+      "size_bytes": 283920,
+      "sha256": "aa7792f545451d71cef40ef6bbcce9a500b26e5b39f1bb2c71de0b8a6e6b7047"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0003.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0003.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0003.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0003.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "9a2ba4c9e673d0e97387fe39572aa5c89d34650f956cbc24f6ef0cdc6bf9eff2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0003.rd3",
+      "category": "malags",
+      "size_bytes": 275808,
+      "sha256": "3a548b4cae7c71739130700972dab1f1959a25fc2445e45618421a23d0e062cd"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0004.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0004.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0004.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0004.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "47d38135e476f50bd24787da88b323ffbd3e03337ee5fc4c8c8407e55b7d2285"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0004.rd3",
+      "category": "malags",
+      "size_bytes": 276432,
+      "sha256": "4a87d2e8926f7a63920bc053294c4e018b3e77c72b83440566e486180271aac0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0005.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0005.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0005.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0005.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "248fbb4e87d403860e929012bad7a87d3f5731828d9ee419b804233843c933ad"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0005.rd3",
+      "category": "malags",
+      "size_bytes": 270816,
+      "sha256": "3a8b9882d94fe60ffb187fc3b266e0823a5ce55fc527f69c22951193bc775108"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0006.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0006.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0006.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0006.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "98889fc10f5d70861cec12b414d10a89360161f55290902cc70c6a22eb9a9690"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0006.rd3",
+      "category": "malags",
+      "size_bytes": 277056,
+      "sha256": "7f76c1161386acf01e30ac0610a275b12e450a02462a064199547bc21aadd25d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0007.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0007.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0007.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0007.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3b7fbea5af7e145d34b24614fa25ff2f17364702b549d0e3e3a05990c1beeb96"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0007.rd3",
+      "category": "malags",
+      "size_bytes": 274560,
+      "sha256": "6cf86256f062a659a29dce3e7a2e8b11c0c40ee95832b1ed545c0457a3147cc1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0008.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0008.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0008.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0008.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3b7fbea5af7e145d34b24614fa25ff2f17364702b549d0e3e3a05990c1beeb96"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0008.rd3",
+      "category": "malags",
+      "size_bytes": 274560,
+      "sha256": "f434364c955a0b5aa840085228e632c46eb6d29cca574c0dd892438db1b92015"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0009.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0009.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0009.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0009.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "5cdd2462d9cfc45fa6f6178aac4d13eebcc18c0bb94b60739d73ac13b0fb5ded"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0009.rd3",
+      "category": "malags",
+      "size_bytes": 273312,
+      "sha256": "fed4b88ad4d55e1d984c1faa2e8619f73ed72496fa86dcb719b745b632a6d326"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0010.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0010.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0010.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0010.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "453fc2262fc6bc3dc3617c02469013a59f6ad605bced7519fbf9428d0cc20422"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0010.rd3",
+      "category": "malags",
+      "size_bytes": 227136,
+      "sha256": "ecbc1101a6addbbdb5aca9cf638c68c0146d93d1806fd443438771389deb740a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0011.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0011.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0011.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0011.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "bf5c3bee0de866a413c285701a09f8cc626fa7e4eaa1f35f4dfe9c202a649f27"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0011.rd3",
+      "category": "malags",
+      "size_bytes": 263952,
+      "sha256": "23e9045b5b7959f98483e75a56dda254336967b73a31a0431e5f671938c8acfc"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0012.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0012.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0012.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0012.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "483b71def2f66d697144725962cb017281dae2ef17d25bdb97f2591622aa6528"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0012.rd3",
+      "category": "malags",
+      "size_bytes": 268944,
+      "sha256": "48be096bcc8a5a2e08d14d8e43fc9bb178854702fbb779a5f62de76314813a01"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0013.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0013.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0013.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0013.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1e2582decc96b289eaa276a7e83719360e8b6174651254f1fe5d3fedd19f7f45"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0013.rd3",
+      "category": "malags",
+      "size_bytes": 235872,
+      "sha256": "82e32adf47e483b9ab38683ff497a1fcd80ccefca271dfb81d8ba6b82dc08afd"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0014.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0014.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0014.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0014.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "40337319f9c2485a019e3c6023bac7ac9cf2dbb5648ddb0b62776cb8fcec1e0a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0014.rd3",
+      "category": "malags",
+      "size_bytes": 263328,
+      "sha256": "a07a2462aa415bb13104ec53e2acf5040b9021cbbffe69bdcd7edff8e22a1095"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0015.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0015.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0015.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0015.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2ab64eea2df7c7edf945edc68e01fab33a5432993087c7b11b52df069033f4c3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0015.rd3",
+      "category": "malags",
+      "size_bytes": 84864,
+      "sha256": "f4715448e6b6725997b8be10030296594d5de47e712d71ad60b28715a357ce00"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0016.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0016.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0016.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0016.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1a6a516ebe2bff9485ee35f1b1321806fd899768feb999eb8ca9718e163c2ef1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0016.rd3",
+      "category": "malags",
+      "size_bytes": 293904,
+      "sha256": "44e4aa41ce3b0d269eb4358871d8d329e0996fe9dcdf5e100e38f7aed18562ce"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0017.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0017.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0017.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0017.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "a679c0a4687f526bda4df150cbb1f48713b0237e1b01e7e703e757ca5c29d952"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0017.rd3",
+      "category": "malags",
+      "size_bytes": 278304,
+      "sha256": "be01e221e2f26728ac91f740e6c9820b127eefac8dc4c1ac30b8611d656efcc8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0018.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0018.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0018.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0018.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "ec67d790f31665cd76e9a6b7fad2120ffb023d40f5b6c8f05bfa8387bc430dcb"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0018.rd3",
+      "category": "malags",
+      "size_bytes": 288912,
+      "sha256": "a8a4875f51c879c1ca52914a07e73583e9e2e2272a41fecc1a49ec997526be00"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0019.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0019.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0019.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0019.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f3d3e4ded422884ad9da14cec9a9fe950cddc5e26e0c3c85e5cacc57aba0364f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0019.rd3",
+      "category": "malags",
+      "size_bytes": 257088,
+      "sha256": "47b5457ff63e90ef65ce5147096d8882ed0de24fe99b0fd5eb3f797587eb3cad"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0020.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0020.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0020.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0020.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "98889fc10f5d70861cec12b414d10a89360161f55290902cc70c6a22eb9a9690"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0020.rd3",
+      "category": "malags",
+      "size_bytes": 277056,
+      "sha256": "587dc43498c78375135c0b2c301b42895adb1e3f6521309642526787541e0908"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0021.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0021.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0021.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0021.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1a72cb8b1c8a5dea5c6b1d3019a4585340f4b5a33467b86065fa5e1212bbd88f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0021.rd3",
+      "category": "malags",
+      "size_bytes": 280800,
+      "sha256": "84184c96e2f387d722382e3e08b877f887d989dcb20d1881524091a60909e7fd"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0022.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0022.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0022.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0022.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "218e4e59eda1221eb9fe7618d709193735b05ffb45028a6bffa88b14483a5e6f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0022.rd3",
+      "category": "malags",
+      "size_bytes": 297648,
+      "sha256": "ec31cc8e86e5f54709941d302de1ff5ae6f9ffc48c7faf014a13d26af665f37a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0023.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0023.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0023.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0023.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b4d2ef9ae8a5535fe9c7488361e0e6de09f487809e3bbe085999123948161c01"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0023.rd3",
+      "category": "malags",
+      "size_bytes": 310128,
+      "sha256": "c2cfc2eddad630a25401de6c270af823f53e560105eed17430f79717c070136d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0024.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0024.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0024.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0024.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "e518bed92d3aa6c792cda7fa316ebb35f01a065e63a3750c5913f557f5855daa"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0024.rd3",
+      "category": "malags",
+      "size_bytes": 292656,
+      "sha256": "36f1ddbc070d57ceb70617d87c07caee75b0e1eb0f0298ce98b472aea71fd377"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0025.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0025.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0025.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0025.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "305ee0223f254f3e9d256067058054be4d0de4d0a5209ae5bf861c5ba29bc3a0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0025.rd3",
+      "category": "malags",
+      "size_bytes": 291408,
+      "sha256": "e1bda4cc7712416263c7bd6b98712aff0d432028008f5ab082bdc80915a8af36"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0026.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0026.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0026.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0026.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "acd5977dcf4a4d9464915c774ccdad12afb1156775850ead3cfb6c741e121215"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0026.rd3",
+      "category": "malags",
+      "size_bytes": 298896,
+      "sha256": "0232cd5214bdaa33a8d3cae07f067f15b7a6f76891b58c38980b266723b61e8f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0027.add",
+      "category": "malags",
+      "size_bytes": 386,
+      "sha256": "71353835f54d0f7c3a10ec9c01b164790f02060413908315bafc14fc75f8fd5f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0027.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0027.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0027.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1a6a516ebe2bff9485ee35f1b1321806fd899768feb999eb8ca9718e163c2ef1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0027.rd3",
+      "category": "malags",
+      "size_bytes": 293904,
+      "sha256": "4ef1da221c14d9833fdfb90a3131219d25cb84258755f6f824fc125ea9649c57"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0028.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0028.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0028.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0028.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "305ee0223f254f3e9d256067058054be4d0de4d0a5209ae5bf861c5ba29bc3a0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0028.rd3",
+      "category": "malags",
+      "size_bytes": 291408,
+      "sha256": "17c313ab21c7bf8bf8019271982b47c43dca7c93b6d6fb7e61a064e65963bf41"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0029.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0029.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0029.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0029.rad",
+      "category": "malags",
+      "size_bytes": 840,
+      "sha256": "ff3ed8074971b2f91bac57a7fd93d15466e52bc6c24f07cbf3141c3718c5611b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0029.rd3",
+      "category": "malags",
+      "size_bytes": 624,
+      "sha256": "3eaca38314aaaeb21dec0b80a12afa9757bf6a825ad70b8c1ccb23106a77c324"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0030.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0030.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0030.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0030.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1f671eeb4894a798c24f42d4e17647918f3d40e241a88b7f4d38c50e9a67957b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0030.rd3",
+      "category": "malags",
+      "size_bytes": 75504,
+      "sha256": "1613d17e3efa365dbdc4b56925599fd68444aa82cf9a4e1322959fef53e0c76f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0031.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0031.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0031.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0031.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "031160c31599d0d6b3539f3af2eb623a7e0e08a8adeb6f2acb1749490c86a540"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0031.rd3",
+      "category": "malags",
+      "size_bytes": 82992,
+      "sha256": "6c357f5097c668b3034d58ea8d2a898b55a827030a5a2d2001a89c69d594de0d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0032.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0032.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0032.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0032.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2fed590a39e38d20f7f9ff26b17d9a3cc71cd7a123e651e3014379a01ecc224b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0032.rd3",
+      "category": "malags",
+      "size_bytes": 86112,
+      "sha256": "5aa42ed30f6c858b93ecc9a7871a16286cf94802a63b652bfdd90598dbbb8b59"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0033.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0033.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0033.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0033.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "119dd17d41dcd2249f3379f47ecca75622f31664aca79342a0a4124cc8fbcc9e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0033.rd3",
+      "category": "malags",
+      "size_bytes": 109200,
+      "sha256": "283f5d3634f4905fe3dc6b43a6a7a7348a30c63c5c86d56467cfc25e77db7bc2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0034.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0034.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0034.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0034.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "77fe673f264f734bc9801b0c7c6c7d31dc9c683ed2996e14b2c6bc11ed3b209e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0034.rd3",
+      "category": "malags",
+      "size_bytes": 117936,
+      "sha256": "846cd4c1de8bda17aaedad48e47b409e98048b62e5d7e3828ba313bf6fb2f379"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0035.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0035.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0035.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0035.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "8f61cea98322faa39144db4ea21ac628e4a1bad37beeaf3d846f51c3b02ed9d7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0035.rd3",
+      "category": "malags",
+      "size_bytes": 114192,
+      "sha256": "7b8ef0878130cfee3bdfe5420c7fda3336e1ea8575cd3fbd05a3d23388b351e4"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0036.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0036.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0036.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0036.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "eb1297534e7358e4c0d85c71f8278803a2bf0ace549d4c2165bf78d4a619b928"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0036.rd3",
+      "category": "malags",
+      "size_bytes": 112320,
+      "sha256": "79b8be32ef5540854967895be04f3229c481898b660f00ba64706a3ebe3236f9"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0037.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0037.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0037.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0037.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "119dd17d41dcd2249f3379f47ecca75622f31664aca79342a0a4124cc8fbcc9e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0037.rd3",
+      "category": "malags",
+      "size_bytes": 109200,
+      "sha256": "b6c509e14e61399e4d010e8ee85129adc6fd99208e8dd54b2b26612299df8b03"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0038.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0038.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0038.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0038.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1f671eeb4894a798c24f42d4e17647918f3d40e241a88b7f4d38c50e9a67957b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0038.rd3",
+      "category": "malags",
+      "size_bytes": 75504,
+      "sha256": "2d8f2eb40aa4c6bdf0316fa1a5068fa0ed5d36ead9aca7adcc7204a23ac458e2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0039.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0039.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0039.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0039.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1f671eeb4894a798c24f42d4e17647918f3d40e241a88b7f4d38c50e9a67957b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0039.rd3",
+      "category": "malags",
+      "size_bytes": 75504,
+      "sha256": "9a1a5b682b1de90118151a74550b4a71788441a43c65d307fd9cc8b8e0b7611e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0040.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0040.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0040.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0040.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1f671eeb4894a798c24f42d4e17647918f3d40e241a88b7f4d38c50e9a67957b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0040.rd3",
+      "category": "malags",
+      "size_bytes": 75504,
+      "sha256": "988c0877a22e9d0be4f2a5448be4c880bed039ee4f2cb2e233e33a78b015d8c0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0041.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0041.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0041.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0041.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "30cc966f179af9d8e8c22e297212dd1a48c14e69a7d8b1d4fa59a80835945c9d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0041.rd3",
+      "category": "malags",
+      "size_bytes": 82368,
+      "sha256": "2d02c67623a2f13cda721dc01f362d55cf2a7b1113509dc91ae5306b805496e2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0042.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0042.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0042.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0042.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "031160c31599d0d6b3539f3af2eb623a7e0e08a8adeb6f2acb1749490c86a540"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0042.rd3",
+      "category": "malags",
+      "size_bytes": 82992,
+      "sha256": "64a12d1aa7370dd7cd55705b5e634ad0aa5685f884a032451d2482e91844ede6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0043.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0043.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0043.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0043.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "24af1c3f75c819d6f950489cd6aaee74472bca9c9b0901d9b32eb08e720220e1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0043.rd3",
+      "category": "malags",
+      "size_bytes": 78624,
+      "sha256": "61ec4ec3ac3a40a4b4490d74699020af44ee6ec3e7d0146a968e698225585138"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0044.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0044.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0044.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0044.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "26188415642138d718dc7ca02d4610419bcebbb422f16a925ab6eb9ba624fbf0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0044.rd3",
+      "category": "malags",
+      "size_bytes": 89232,
+      "sha256": "ef0054371c36f860a4787d8224ac83ad124327662b78050757afd3605b8be3e8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0045.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0045.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0045.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0045.rad",
+      "category": "malags",
+      "size_bytes": 841,
+      "sha256": "b45198d432ee015ce3d096a1cf23f761e9caa5e2010ba5f28776fc6d67fc03c5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0045.rd3",
+      "category": "malags",
+      "size_bytes": 60528,
+      "sha256": "d6e285045abf774f981091606d1b0b2d22cf404353dc7605b78fc07774fcb015"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0046.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0046.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0046.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0046.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "7c7e1dc222269b69339ba578e0c52e2d1cd6e1ef9b0d94b8e8c31bfa5e205fc1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0046.rd3",
+      "category": "malags",
+      "size_bytes": 74256,
+      "sha256": "d9a050fa663dda534f8a6c5b220f5b1c95f2ee2b80794424402f925c1f5d97d9"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0047.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0047.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0047.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0047.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "cef2b86abfc501967dfd33344dbe3df0107fd629a0873057a4c2b9b001b31a60"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0047.rd3",
+      "category": "malags",
+      "size_bytes": 106704,
+      "sha256": "4bedf136e7ee6a6c9ffc8a83087050d01be648584cde31136c200740e8a51bbf"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0048.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0048.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0048.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0048.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "328cf476b0d441a4791337f25a5075a6589714c1a153ff39ef5819af288f2a71"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0048.rd3",
+      "category": "malags",
+      "size_bytes": 88608,
+      "sha256": "955c44f74ed27055dfdbf1357baf8823aec95c6d34d3a599630f7455b4d8eb9b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0049.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0049.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0049.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0049.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2e37125ed8751fae20061d1f5462777de849cb1e032f7fda96327b242de177c6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0049.rd3",
+      "category": "malags",
+      "size_bytes": 94848,
+      "sha256": "d8d9b6ee0eff850505fad4c5badb517ae67ae82cdfb514eb633b0f56251afe28"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0050.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0050.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0050.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0050.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "9aa7ceacde7d9525e8fe257a1f7623f2b1322c1c4ce8d0a32d60e2c9d000c54f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0050.rd3",
+      "category": "malags",
+      "size_bytes": 113568,
+      "sha256": "2552ec7a540516917a49d246780ccfabdbe6b01afb986db82c627346bd00cc68"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0051.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0051.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0051.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0051.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "576ca757e7d192034e7b21658d3edfe55f96ec36381a46acd0df28ee4c344e95"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0051.rd3",
+      "category": "malags",
+      "size_bytes": 108576,
+      "sha256": "dda491d9da435846e290a4e22d7e9b3629a064329b446ec96bd52d2efbfeae74"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0052.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0052.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0052.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0052.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "77fe673f264f734bc9801b0c7c6c7d31dc9c683ed2996e14b2c6bc11ed3b209e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0052.rd3",
+      "category": "malags",
+      "size_bytes": 117936,
+      "sha256": "46b911cda435e25c4bbb9fb6eb263a2ec91d3096bb55b2a14d24c1097284677b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0053.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0053.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0053.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0053.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3e04e49078cc19548f194f1e0228d99ce662b2e40c7ff2591c20239cc5d3a956"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0053.rd3",
+      "category": "malags",
+      "size_bytes": 110448,
+      "sha256": "0e513a58bcbf22b423b1d14b8b796d502caddb1f1ce717b2da258df6d7dfe51a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0054.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0054.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0054.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0054.rad",
+      "category": "malags",
+      "size_bytes": 840,
+      "sha256": "ff3ed8074971b2f91bac57a7fd93d15466e52bc6c24f07cbf3141c3718c5611b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0054.rd3",
+      "category": "malags",
+      "size_bytes": 624,
+      "sha256": "70a7aa632eafd55075c12c3d28085239c07693a1a420f26911ccaf11aefa2b0c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0055.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0055.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0055.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0055.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "173eee184192fb82cb780ad3915ef291cbff39addefa8f52ebe89d27ceb777c9"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0055.rd3",
+      "category": "malags",
+      "size_bytes": 115440,
+      "sha256": "0f89022b5705af33ddc99b8907e177e0c2ce01308ad674f92889427cabdc1d5b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0056.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0056.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0056.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0056.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "18a49b6d153733401e2a0838f3834aef0e60f24edc34d8049eb8dfe254d4318d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0056.rd3",
+      "category": "malags",
+      "size_bytes": 111696,
+      "sha256": "ea723963f3ac7093af4972ac7413254cfbd4d036f608268f0bb93298b9b555dd"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0057.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0057.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0057.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0057.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "535c4c41f0f344d64baa6ea77898c04cd64c279c3096c49902b6f41a692a9ba6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0057.rd3",
+      "category": "malags",
+      "size_bytes": 92976,
+      "sha256": "c2452b00c6a5ecc0b215790cfb4d6ed8c4a1757c1546c457c343408a71c983d6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0058.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0058.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0058.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0058.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "50e9b92f5762c5d2d8c6fcc0bafaa7df80fdb396605ee59939c71d2693cdc6ef"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0058.rd3",
+      "category": "malags",
+      "size_bytes": 116688,
+      "sha256": "0822b5d6a738f570de8d719c14bd559a2e95e82e7f3f9c4da82bfb79053d82c7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0059.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0059.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0059.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0059.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "35ba665e3422b4443b51d9162275386152413c949cd1e0a806b960a1d6b24a47"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0059.rd3",
+      "category": "malags",
+      "size_bytes": 117312,
+      "sha256": "b31bff9e79b22127f6da3a2c9c7d30c9acb422ca5a0219de80a7842df470ec30"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0060.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0060.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0060.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0060.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "03e4cb533fcf9de251f783d5dfb98910077c4919db5ca1bf438f34292f0f46e5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0060.rd3",
+      "category": "malags",
+      "size_bytes": 105456,
+      "sha256": "75ffe10127aae98a9d65c5bf12fc100ece26bfe46a0c225b07b547c5c7a63878"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0061.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0061.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0061.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0061.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "cef2b86abfc501967dfd33344dbe3df0107fd629a0873057a4c2b9b001b31a60"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0061.rd3",
+      "category": "malags",
+      "size_bytes": 106704,
+      "sha256": "4fa6292d37aa61834a468d11d6a244c2357da709804ba3baffde1200b66958fe"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0062.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0062.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0062.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0062.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "c977035ce6b9585ed0a5ffb1e29c00de8fb1f6c93a58e89ab9e89fe76c27df9f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0062.rd3",
+      "category": "malags",
+      "size_bytes": 114816,
+      "sha256": "ddeeb98efe704222833afd3c601d302065f324e8fedc4be5719a8d5bf279403c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0063.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0063.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0063.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0063.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "504f807fcd9f026f065b347acf9dae0e7cbb6a9b79db637dd7cf87d2ac78b675"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0063.rd3",
+      "category": "malags",
+      "size_bytes": 107328,
+      "sha256": "acf8b3de34c8b35ddce698fc0c852110f7f2a90f931c0d8d2d1ad1595635ce40"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0064.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0064.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0064.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0064.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "8f61cea98322faa39144db4ea21ac628e4a1bad37beeaf3d846f51c3b02ed9d7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0064.rd3",
+      "category": "malags",
+      "size_bytes": 114192,
+      "sha256": "756bae196f51f6e08f4ce1e8631609785cc71487c7de5a8040039a74573e0798"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0065.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0065.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0065.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0065.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "60eaf4e49c2781d5feb6b3d29c0127e6405ec6842868748122eb55e22dafc074"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0065.rd3",
+      "category": "malags",
+      "size_bytes": 99840,
+      "sha256": "2234dbc90e1b79e153d2aa461d1bf05a6e6d9329a5dfcaab54505b5edaa03c53"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0066.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0066.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0066.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0066.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "510750ab33e6228e1f621b622f73ddb1c6bb985f6985e52fd3f06876bab4a69e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0066.rd3",
+      "category": "malags",
+      "size_bytes": 103584,
+      "sha256": "7e0c1b93d8e7002a9327fb7326ce64f2059a20e55dcd9330a9781228cbde7887"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0067.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0067.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0067.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0067.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "119dd17d41dcd2249f3379f47ecca75622f31664aca79342a0a4124cc8fbcc9e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0067.rd3",
+      "category": "malags",
+      "size_bytes": 109200,
+      "sha256": "e29ce91a3952339c8f800a33427262194154112469351695fa7453c33f7e7af7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0068.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0068.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0068.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0068.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3e04e49078cc19548f194f1e0228d99ce662b2e40c7ff2591c20239cc5d3a956"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0068.rd3",
+      "category": "malags",
+      "size_bytes": 110448,
+      "sha256": "b6f29fddb3e5a28a3f4b932e756adbb3349287ff2bb5348d0c1d8a1eb9c2c008"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0069.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0069.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0069.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0069.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "45a82014a884c84f65277a83d3233beae0b0f5ff8dff656c8012b08eef96f31d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0069.rd3",
+      "category": "malags",
+      "size_bytes": 116064,
+      "sha256": "25791ac1ba438c552a73934377dbe100ad31e5fff38b03cba1ea724ad64675a6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0070.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0070.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0070.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0070.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "c8e27810dfc403fbc5ffe408a4068aeadcffcf96821509890f3f061bd2a87e58"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0070.rd3",
+      "category": "malags",
+      "size_bytes": 84240,
+      "sha256": "4d70bb28a02e5ae43626022ea415e756a085868fdea4b5a803986e42e3eca953"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0071.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0071.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0071.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0071.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "31b2837f51f16ce8c23b64aef11db7aa62d20537711a99d08fdf14450249711c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0071.rd3",
+      "category": "malags",
+      "size_bytes": 81120,
+      "sha256": "6d7f93e0439a85ba5551fbd4cd2e9cd15880222cd42bca0e02787503f731ae35"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0072.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0072.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0072.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0072.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b51649c739c87410dc77361e9104aa26cb96abdd5ce17bb95531afb3fdef6ffb"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0072.rd3",
+      "category": "malags",
+      "size_bytes": 102336,
+      "sha256": "b95a8d35c97484ddd5ea9d4a218c638087cee31a2769728581ffe1723e0a9a70"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0073.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0073.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0073.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0073.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "cef2b86abfc501967dfd33344dbe3df0107fd629a0873057a4c2b9b001b31a60"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0073.rd3",
+      "category": "malags",
+      "size_bytes": 106704,
+      "sha256": "3fb774f56575035148b8053245b81023cafb03c6930ffd153399c39878e3cc13"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0074.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0074.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0074.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0074.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f5cd0663f528cfa29f7da1198a47f7a6c18d4b113718151791eae4136b9b3451"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0074.rd3",
+      "category": "malags",
+      "size_bytes": 124176,
+      "sha256": "df4c29d75ca58572d55268feb0e777b27061a239b380a7c3ecb8548c6c6804bb"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0075.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0075.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0075.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0075.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f837cefb36606f6f7e16e3918b733c3662bade4c0f9bc0d9bae8f043ec96f500"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0075.rd3",
+      "category": "malags",
+      "size_bytes": 112944,
+      "sha256": "942bedaa61bba8ef0416482379a13c22a8962fc4fc3834d20a94065c764bbf1c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0076.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0076.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0076.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0076.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "d34c2373b5e2d6e2ccdd196218f626aec1b47c6bdf13dc4c8bcf229fde410952"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0076.rd3",
+      "category": "malags",
+      "size_bytes": 121056,
+      "sha256": "ccb63a03e76634db5e1843c342db7b5c44a6895620490da4e061ff4eb4e19162"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0077.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0077.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0077.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0077.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f5cd0663f528cfa29f7da1198a47f7a6c18d4b113718151791eae4136b9b3451"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0077.rd3",
+      "category": "malags",
+      "size_bytes": 124176,
+      "sha256": "42b5fadb4ac2bcd5801da7a5154432e1d673267734e640d5f83d1788acf0a847"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0078.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0078.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0078.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0078.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "48057bdd83d55d7dad43919c89b83c15c84709065331e7ac13c520ab8b66a8c7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0078.rd3",
+      "category": "malags",
+      "size_bytes": 98592,
+      "sha256": "9bb8579ada06b500cbe6b0bede04dab4ff02fd8bf9f31de95b70b8d3125c9870"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0079.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0079.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0079.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0079.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "504f807fcd9f026f065b347acf9dae0e7cbb6a9b79db637dd7cf87d2ac78b675"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0079.rd3",
+      "category": "malags",
+      "size_bytes": 107328,
+      "sha256": "dc4c0d865c1fefe7af7944bcddb64d8c86f0409f69c3f9364de413d01204a9ac"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0080.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0080.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0080.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0080.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "03e4cb533fcf9de251f783d5dfb98910077c4919db5ca1bf438f34292f0f46e5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0080.rd3",
+      "category": "malags",
+      "size_bytes": 105456,
+      "sha256": "0830001389bfa9f947ca9880f04877ef7d0be02175e4f5007221394277b56981"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0081.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0081.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0081.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0081.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f837cefb36606f6f7e16e3918b733c3662bade4c0f9bc0d9bae8f043ec96f500"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0081.rd3",
+      "category": "malags",
+      "size_bytes": 112944,
+      "sha256": "8602324c33dccaef012fb057b27c4929aec43604c616a4d15d147883dbe13d81"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0082.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0082.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0082.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0082.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "03e4cb533fcf9de251f783d5dfb98910077c4919db5ca1bf438f34292f0f46e5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0082.rd3",
+      "category": "malags",
+      "size_bytes": 105456,
+      "sha256": "a8b78378216f2a6867f936f2012b48a80ae21219f358ad9faceb2e37c9932e39"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0083.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0083.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0083.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0083.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f5cd0663f528cfa29f7da1198a47f7a6c18d4b113718151791eae4136b9b3451"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0083.rd3",
+      "category": "malags",
+      "size_bytes": 124176,
+      "sha256": "1db79e317ea86707f4a258088534d230137ae8f2379d1c06ad52f95612faa0cd"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0084.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0084.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0084.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0084.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f5cd0663f528cfa29f7da1198a47f7a6c18d4b113718151791eae4136b9b3451"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0084.rd3",
+      "category": "malags",
+      "size_bytes": 124176,
+      "sha256": "803c5b3d62c952d9aec20153af6f0279f805fddd7579e9ec943840305679402d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0085.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0085.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0085.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0085.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "0404f875e46ee44b0415120219e2cc8a9466b76933fdae6c4db835c543a87696"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0085.rd3",
+      "category": "malags",
+      "size_bytes": 128544,
+      "sha256": "dbd7fc2b144211848ba42ecbc72bd05ac1931a34d61bca78dc0c2802f5154d11"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0086.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0086.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0086.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0086.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "9aa7ceacde7d9525e8fe257a1f7623f2b1322c1c4ce8d0a32d60e2c9d000c54f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0086.rd3",
+      "category": "malags",
+      "size_bytes": 113568,
+      "sha256": "43fe191359d280c94aa2997feb2442100562507003a9b396e2e9bbe0d379c548"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0087.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0087.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0087.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0087.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "42a9d4cb08fb9716b9f033a4443e97c0bd157f94c3fa5ef6a653d9882baf9d45"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0087.rd3",
+      "category": "malags",
+      "size_bytes": 111072,
+      "sha256": "091318f94589adb066cf4852eb18f7e2d4bbfe4e8ca91779d38027490fa4f8a8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0088.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0088.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0088.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0088.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "18a49b6d153733401e2a0838f3834aef0e60f24edc34d8049eb8dfe254d4318d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0088.rd3",
+      "category": "malags",
+      "size_bytes": 111696,
+      "sha256": "b0e4ad3c42fd48743eb2d4a8ca70af23c2099e49e6b16c61df473fe9a794e684"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0089.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0089.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0089.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0089.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3e04e49078cc19548f194f1e0228d99ce662b2e40c7ff2591c20239cc5d3a956"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0089.rd3",
+      "category": "malags",
+      "size_bytes": 110448,
+      "sha256": "2a511ab34e50f34313265ddddbbc8758267e5c54cee3a6f2ae2fe8f7019aac3f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0090.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0090.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0090.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0090.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "9ffbbbe44468a62b19297330a1c9abf0a60a420de1e54eca79749ad6e7be2fd8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0090.rd3",
+      "category": "malags",
+      "size_bytes": 73632,
+      "sha256": "240d90e04c24efa1a8b973e8cf44a61fe540d2390b0b23fac2a9d5e4fbf8390b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0091.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0091.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0091.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0091.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "59fea2a97d534937b463fac92a2efdb6fd32c21312967c758db32b480d17ee4c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0091.rd3",
+      "category": "malags",
+      "size_bytes": 106080,
+      "sha256": "60339eecb2dbf12565597e42f3b48b0493edefaebbef3d66628e623335e05820"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0092.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0092.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0092.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0092.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "8f61cea98322faa39144db4ea21ac628e4a1bad37beeaf3d846f51c3b02ed9d7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0092.rd3",
+      "category": "malags",
+      "size_bytes": 114192,
+      "sha256": "14ff7584da27ad968269f539a9ed05e7988c0606ca7a38c6914a1dc01b3a6d17"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0093.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0093.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0093.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0093.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "50e9b92f5762c5d2d8c6fcc0bafaa7df80fdb396605ee59939c71d2693cdc6ef"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0093.rd3",
+      "category": "malags",
+      "size_bytes": 116688,
+      "sha256": "332abadc7159de23caadd125d4db7eae8a5b1e6fdbf96238f7858a505e86ade2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0094.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0094.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0094.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0094.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "510750ab33e6228e1f621b622f73ddb1c6bb985f6985e52fd3f06876bab4a69e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0094.rd3",
+      "category": "malags",
+      "size_bytes": 103584,
+      "sha256": "856febe96bac23b02234bcec2c4fb94c91fc70f8405c67f8c0a073479c686a97"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0095.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0095.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0095.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0095.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b8d012d5b43f980792d4af8e2ef103eed846fcc01331cb3ac39c8a5ad76982be"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0095.rd3",
+      "category": "malags",
+      "size_bytes": 101088,
+      "sha256": "c659783f7abad31f397c4a344c2f3751fd05f05087514e57afcc480c6a851db3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0096.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0096.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0096.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0096.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "cef2b86abfc501967dfd33344dbe3df0107fd629a0873057a4c2b9b001b31a60"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0096.rd3",
+      "category": "malags",
+      "size_bytes": 106704,
+      "sha256": "b73aa9919392435b2b145a5139970bc95fb0bb78b7cc040d9bc76f257d605e3c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0097.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0097.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0097.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0097.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "45a82014a884c84f65277a83d3233beae0b0f5ff8dff656c8012b08eef96f31d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0097.rd3",
+      "category": "malags",
+      "size_bytes": 116064,
+      "sha256": "b32c52140da8083f3d94dbc57d5a3d6fbb0a5f56707a356976027c51b5868a81"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0098.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0098.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0098.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0098.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "42a9d4cb08fb9716b9f033a4443e97c0bd157f94c3fa5ef6a653d9882baf9d45"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0098.rd3",
+      "category": "malags",
+      "size_bytes": 111072,
+      "sha256": "1358b07f8b30edabf781f307784dded4c0ab21b7e0bc76c6c355a493d41efdaf"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0099.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0099.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0099.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0099.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "d76c2455d61e9c53e1f784448037ec7d0edbf70579737aa29d2e45562bb1de17"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0099.rd3",
+      "category": "malags",
+      "size_bytes": 100464,
+      "sha256": "dfbf551685b94b96ce79560593f7e7f2527dd3b02851b9df14ab916880dde32d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0100.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0100.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0100.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0100.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b8d012d5b43f980792d4af8e2ef103eed846fcc01331cb3ac39c8a5ad76982be"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0100.rd3",
+      "category": "malags",
+      "size_bytes": 101088,
+      "sha256": "ca54085f1d350640675308a3db26948e35276e9b9d58548201ca2087278d7704"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0101.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0101.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0101.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0101.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "03e4cb533fcf9de251f783d5dfb98910077c4919db5ca1bf438f34292f0f46e5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0101.rd3",
+      "category": "malags",
+      "size_bytes": 105456,
+      "sha256": "ed335c1962e9f35da14626139144ab14961c2de1c27ca486da6a74d5cf076764"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0102.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0102.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0102.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0102.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1e2582decc96b289eaa276a7e83719360e8b6174651254f1fe5d3fedd19f7f45"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0102.rd3",
+      "category": "malags",
+      "size_bytes": 235872,
+      "sha256": "87b5ed322220413a9c0176461ceea70500f8d24f467523c4ea406208224692e3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0103.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0103.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0103.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0103.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2295bc233680330e3a3f20865b6a0a5a692801543cb5e7a889f6dde218faea72"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0103.rd3",
+      "category": "malags",
+      "size_bytes": 231504,
+      "sha256": "459d94903beb94734916da9154b5b386f4afbec1d8b09c4c33eb991396c5b96c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0104.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0104.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0104.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0104.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "e2d91629a5c866cfd18d603879b2f0654d9656365220b839230a5fbe296afa45"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0104.rd3",
+      "category": "malags",
+      "size_bytes": 237744,
+      "sha256": "7a110de45c28e1aa7d55ead25d8e07ece7aa269ec2fe12feb2a1eebe1f62a9ef"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0105.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0105.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0105.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0105.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "e5f819005e25658eb32945256d10431682223fa63f9dedd549b595c2545a64a6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0105.rd3",
+      "category": "malags",
+      "size_bytes": 176592,
+      "sha256": "a223d3a521a7bbec270aabde361c959e144c71e65c2293e09843dbf975d17819"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0106.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0106.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0106.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0106.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2d2fe325ac406c5c31bb1723f77e7f90710b6c8d4d2f34c81b43d485c6643240"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0106.rd3",
+      "category": "malags",
+      "size_bytes": 249600,
+      "sha256": "d27dfe5c8b32f5cde5f783df5b4d4155d310ab9526908db56f78e0411adea7e9"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0107.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0107.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0107.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0107.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1eb6e786487d46e122ece4daa182557da0d7d3a111637d3bb4c190c2ca96469c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0107.rd3",
+      "category": "malags",
+      "size_bytes": 262080,
+      "sha256": "cdadb1289a6a96a2dc9d1f56c0d29e7a24f00288e6c11fde4fdc145a02f22bf7"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0108.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0108.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0108.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0108.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "4988caf2306af3e1b2097bc29b85a3cde91b77db7481cca3491189a46dc2e877"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0108.rd3",
+      "category": "malags",
+      "size_bytes": 242736,
+      "sha256": "07c5c482fb5bf3d74cf55cb7c5ac438b54964ac5e277d17964c0ce8bedb0253f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0109.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0109.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0109.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0109.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "f3d3e4ded422884ad9da14cec9a9fe950cddc5e26e0c3c85e5cacc57aba0364f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0109.rd3",
+      "category": "malags",
+      "size_bytes": 257088,
+      "sha256": "4d693c51d8c5ed4559f681a1f1cad7a4614bb3ba6ca55f6542e1575fccba09fa"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0110.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0110.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0110.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0110.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2c7a7703c763e8808c55f14c43e739101d03fca09d99b7c8028da0b519a323bf"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0110.rd3",
+      "category": "malags",
+      "size_bytes": 219648,
+      "sha256": "b65c702f3e7cf1e1d3eca89b86a7c4ae673c450f09f6d07d1a3e3249980e8249"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0111.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0111.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0111.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0111.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "c4267105a9f01368c4d967dd57234bf236c081394eea0f691540669217250938"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0111.rd3",
+      "category": "malags",
+      "size_bytes": 243984,
+      "sha256": "98502fda2b74cf5d3ac0009085762357a9312dbc38285a182f567fecddebe76b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0112.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0112.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0112.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0112.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b012dd2bb273ca46b3ea3255f37eb48bf79e9839813db484af951fe3e68148d3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0112.rd3",
+      "category": "malags",
+      "size_bytes": 246480,
+      "sha256": "c0a68a540bb878fb2402abb5f6c526b6476e52a92b117051c88c087ebebce308"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0113.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0113.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0113.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0113.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "e526c5c08caf5e9fee077fed890c89a30da92d3fef4f31ca96601b1430e22e8b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0113.rd3",
+      "category": "malags",
+      "size_bytes": 237120,
+      "sha256": "68a0fbcbcee7d736da2187264e205a3363295f4501906fbb784558f7b2ce68fb"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0114.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0114.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0114.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0114.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "951091ee361a178363cf11c255956f02a19c35af11ecccd132a7416a506f829f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0114.rd3",
+      "category": "malags",
+      "size_bytes": 247728,
+      "sha256": "2331a906efa2c193de79a0b285cc5c4d2fd96d0866af278a0384db6689bbbae9"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0115.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0115.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0115.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0115.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "ce3bde57eb30e2e724363ef10d56d6d8242a9a0f7490d867a808b2b1715d9743"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0115.rd3",
+      "category": "malags",
+      "size_bytes": 243360,
+      "sha256": "6cf77edda24e9e17602d4f9152318cb62d80b2ef8d81137f756e009f8d7e1744"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0116.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0116.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0116.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0116.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "6decd9b0ee822e591deeca7b88bb812ba8a8954b5946d3eaa1d0489e2e5f17e3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0116.rd3",
+      "category": "malags",
+      "size_bytes": 298272,
+      "sha256": "7d960c05fcc75c8033b5ee3a0c4f0e227595687f758760ebbb0ffeb2bee7a542"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0117.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0117.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0117.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0117.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "897f7f346ba6ed04e55030fe63e2e30b65a5cb79c534fcfc56036225b23b950f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0117.rd3",
+      "category": "malags",
+      "size_bytes": 285792,
+      "sha256": "006b4530a69234cfb500a2f881380d36d084cfe07ece16523f42c86dc752645a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0118.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0118.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0118.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0118.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "becc1ec7dba7a3660229ac45002933422a1cc2d422bcfcfcb9e616353d2f53c5"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0118.rd3",
+      "category": "malags",
+      "size_bytes": 272688,
+      "sha256": "0261976259f696e3ffaa362a603ac8b42c6f6056b5d887fb4a6731b8597bd896"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0119.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0119.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0119.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0119.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "34f2d06fcc52ce259254b5901bd0ee585aa09c707124cc0a46837a68bc1d245a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0119.rd3",
+      "category": "malags",
+      "size_bytes": 289536,
+      "sha256": "0a1de9801aab844343a332e347b0d3007406cede698c23ea5612776cc9868e72"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0120.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0120.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0120.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0120.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "0b107ef48923adbadfb0acb0782f7e6bc814c197cf5acd48f736c2cf022e7112"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0120.rd3",
+      "category": "malags",
+      "size_bytes": 277680,
+      "sha256": "9e720f7ca3cd55d3f192668ecc802925985fc10dd63100907ddeb679ad08ebfb"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0121.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0121.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0121.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0121.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "89ebcd7e4b33887deba12a4b99d8b5d61223d0e5ca1e0707980b6795ebbaf944"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0121.rd3",
+      "category": "malags",
+      "size_bytes": 290784,
+      "sha256": "63a68c2629eef4167e77dc95bc775e9190bdb374cdbb0f5794e34d3a9ec98eff"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0122.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0122.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0122.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0122.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "1a72cb8b1c8a5dea5c6b1d3019a4585340f4b5a33467b86065fa5e1212bbd88f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0122.rd3",
+      "category": "malags",
+      "size_bytes": 280800,
+      "sha256": "0e93de1c4471fb4ffa7e685336045b05c34c074cbc8c4dfcf0c607b5a2715e81"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0123.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0123.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0123.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0123.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "ebf2a3597acc8f038d36e6103e3300b942ff3326983c8935e2fd7dcb8aa86e7d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0123.rd3",
+      "category": "malags",
+      "size_bytes": 284544,
+      "sha256": "7bd97d12a526e03edf03403de88cd62b3848b063ab87a5b31852351932ab0528"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0124.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0124.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0124.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0124.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "a12565a030422b08b3f87cf03eecbf8ad9c10d2bf4df1c2ea14a1b07ef9fb738"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0124.rd3",
+      "category": "malags",
+      "size_bytes": 292032,
+      "sha256": "de62dccaec65ce4d904633ea8e46ea24ed4a3e9fdbe2210d925ad94711b37bc8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0125.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0125.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0125.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0125.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3a69bb2607e86ee1d0dc9ce3e6b00312be3ac26e8699e40b1b1f1e0df6e2aa3a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0125.rd3",
+      "category": "malags",
+      "size_bytes": 287040,
+      "sha256": "6b3fa1f60dd92c81e07c3fe12336bf835df3bb087be160edc8be12e54aae5714"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0126.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0126.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0126.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0126.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "4b9f53cb7c53970880a81ffd8e3d90fbdf5e9314fa6939bee10cae70aa280e16"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0126.rd3",
+      "category": "malags",
+      "size_bytes": 104832,
+      "sha256": "1f5ccc759b9cc98b2caadf30b50ef5d68976f0b5cd012baa9ba517105fdf104f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0127.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0127.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0127.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0127.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "9aa7ceacde7d9525e8fe257a1f7623f2b1322c1c4ce8d0a32d60e2c9d000c54f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0127.rd3",
+      "category": "malags",
+      "size_bytes": 113568,
+      "sha256": "7731a5ea949bc4b4959861c2ecec63c5c7012a08e34932bad605cec332698fe4"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0128.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0128.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0128.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0128.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "4b9f53cb7c53970880a81ffd8e3d90fbdf5e9314fa6939bee10cae70aa280e16"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0128.rd3",
+      "category": "malags",
+      "size_bytes": 104832,
+      "sha256": "e96ebc0aa31c9108d6c9e633a80c2601340e0413146050272685e340ec599339"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0129.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0129.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0129.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0129.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "504f807fcd9f026f065b347acf9dae0e7cbb6a9b79db637dd7cf87d2ac78b675"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0129.rd3",
+      "category": "malags",
+      "size_bytes": 107328,
+      "sha256": "82c821a622b905e7c91b27bfc77e40a4dc6bab66d18fc952e304c92921c7106b"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0130.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0130.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0130.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0130.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "869cd30e40bd6fa8731eb5685888b3753adae92470e53fcac2e2f227eb6ce93c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0130.rd3",
+      "category": "malags",
+      "size_bytes": 126048,
+      "sha256": "b62f86a32043bf56f0d85a65d98640df17105b4a9d6b87f3af73a0f2d75cf62d"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0131.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0131.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0131.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0131.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "0814fcc2529d6ead4d07b76b8346799afc75cc4c160b709a2b9cb5c1e659cf99"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0131.rd3",
+      "category": "malags",
+      "size_bytes": 131040,
+      "sha256": "01d648f71cfc4a27bfcb0e6af81fa1d0e10d0cd0944d7485eb1ba9b229deb47f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0132.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0132.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0132.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0132.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "869cd30e40bd6fa8731eb5685888b3753adae92470e53fcac2e2f227eb6ce93c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0132.rd3",
+      "category": "malags",
+      "size_bytes": 126048,
+      "sha256": "6520b176e6261519bbb56d09134b12c7e165381bbb87d9663c18de259c5cfe42"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0133.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0133.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0133.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0133.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "6c1a34deee4ca5c522af45c5cb26d0c4f5cd8a219966f15c9d9b3361b6d96a5e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0133.rd3",
+      "category": "malags",
+      "size_bytes": 137280,
+      "sha256": "59b644ec005310a3ed47cd7fe8acaf1e6b49cad8d4a3c33b7af3ee674e8dc073"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0134.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0134.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0134.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0134.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "faba5b60e4b7d8aa3199b1649d1f021dda40fbd1ddddece89c98164c0809f361"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0134.rd3",
+      "category": "malags",
+      "size_bytes": 79248,
+      "sha256": "303c411d50c61851d8cbe2d00b94da6db3ece7d44e1a11b892953ecc4ea56980"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0135.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0135.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0135.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0135.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "4017950d865d1c601bf28cc7f9d63f5e93a8874a5299f78d79c96dc295ce8f7c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0135.rd3",
+      "category": "malags",
+      "size_bytes": 87984,
+      "sha256": "d1e1bf2cda3569b09e1d606f1fcd11a0368f29febafd2cb795e4ad071f34b75a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136.rad",
+      "category": "malags",
+      "size_bytes": 840,
+      "sha256": "b37a9fcd1afb695b7769e656f90536d3bfc119ef166dec220cea2f4de4b21787"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136.rd3",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136_001.png",
+      "category": "malags",
+      "size_bytes": 18830,
+      "sha256": "22b7a7219521e9aef2be618415335e5f969cb0c03f697151a6027f554b5c2a12"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136_002.png",
+      "category": "malags",
+      "size_bytes": 18746,
+      "sha256": "3913bfdb024aaec72150f512aef9a4e265d43feeb861cab2b627aedef9905394"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0136_003.png",
+      "category": "malags",
+      "size_bytes": 18723,
+      "sha256": "157d33c4517750438dcd3b378f4c6ddffffcad6c3d8d9ca9223e6635cf11dc76"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0137.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0137.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0137.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0137.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "fe0d996e7fe679f0b6738cb4d91453c5cefbefdbf836540a23a721e28821c64a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0137.rd3",
+      "category": "malags",
+      "size_bytes": 96720,
+      "sha256": "8a0e1abe339040d2f07b65c694c0cf7fd22c48b95a1e654e9c053d32f518c65e"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0138.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0138.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0138.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0138.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "28182265d99df6f402ed40b43f83aa31a1973dffb1f5fd9a34d508c2f2d4b792"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0138.rd3",
+      "category": "malags",
+      "size_bytes": 97344,
+      "sha256": "3ef81e15c69b637a4f89f3a5c8e1181c645535355c10dd236ae54798f462d0e4"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0139.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0139.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0139.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0139.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "3b76054cee673019c758dfa3fa8e4f7a2b360d14fc211b244f0e9605f9c9c984"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0139.rd3",
+      "category": "malags",
+      "size_bytes": 91104,
+      "sha256": "02027b9c1d9a3c8f5a98390f0887dca3d14e764825b8d0d155acd4dfa8671570"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0140.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0140.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0140.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0140.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "6d60437ba9a1891be8362310516f4c15c43add2781d353b329113fbec9202ef6"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0140.rd3",
+      "category": "malags",
+      "size_bytes": 163488,
+      "sha256": "f0d78916ee93bcb5a3a92e3030fafab89eefa3d08c999b3099106bb8c9984766"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0141.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0141.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0141.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0141.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "0f704b7e1f35a4e1b7694526826c219a99d101ecb07b840e0654f5c0dc77e035"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0141.rd3",
+      "category": "malags",
+      "size_bytes": 152880,
+      "sha256": "d475f8c2ae70dbf6c736a6b65c951ef8350e37df58c8b7dc7fd8320216e0a1e3"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0142.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0142.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0142.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0142.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "433898b4b8f3b1aa76c47a2676e09e26c69f1b93766256cd666a223216e1cb22"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0142.rd3",
+      "category": "malags",
+      "size_bytes": 169104,
+      "sha256": "37fe0774b560464e122c5c472c09c9e386a89707f44df6ab193cd5c1384a10d1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0143.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0143.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0143.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0143.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "0404f875e46ee44b0415120219e2cc8a9466b76933fdae6c4db835c543a87696"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0143.rd3",
+      "category": "malags",
+      "size_bytes": 128544,
+      "sha256": "80edb50c864f893cd617a68f1dc673d00e91db31370025bc51745ba63c0a62ee"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0144.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0144.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0144.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0144.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "eb1297534e7358e4c0d85c71f8278803a2bf0ace549d4c2165bf78d4a619b928"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0144.rd3",
+      "category": "malags",
+      "size_bytes": 112320,
+      "sha256": "f213a4a0c1f589c116d974de876e620788b0e3c6f20002f6736cc0e455cf754c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0145.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0145.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0145.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0145.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "c977035ce6b9585ed0a5ffb1e29c00de8fb1f6c93a58e89ab9e89fe76c27df9f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0145.rd3",
+      "category": "malags",
+      "size_bytes": 114816,
+      "sha256": "9cf85805f4f5585f4179d6aa5ff546773ad6ee668cb2d038290b38993765e347"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0146.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0146.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0146.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0146.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "afab02c985525daca8d2167a3170dc63be0edd889d9b823011e1d0ed5fdecea1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0146.rd3",
+      "category": "malags",
+      "size_bytes": 121680,
+      "sha256": "0fe9e89ccb38c502d9b9a24bbd689ac7555ae1f29101ea4332ea1347e4be800c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0147.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0147.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0147.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0147.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "369baacafa9b3164772cfa5d7ff413cf2c335151aa755fbcf52f639ef201be87"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0147.rd3",
+      "category": "malags",
+      "size_bytes": 132288,
+      "sha256": "3f993bf367bceccb212c6f0a8c96e1df5cebc9178221fc815e4acf674a5d6cab"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0148.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0148.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0148.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0148.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "2179ef9f0bb568592a608c1e0e817d042944047b551a120dce0eb256cec6104a"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0148.rd3",
+      "category": "malags",
+      "size_bytes": 136032,
+      "sha256": "2f34a30a31af5320e194e28bcd0dc3accc0c8a3bcaa8b8a2de72e1dc97b16ad1"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0149.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0149.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0149.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0149.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "b26103ed6e87ae92d2d5272a325b033d1148db702d2090ce9b9d528c58ba84c2"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0149.rd3",
+      "category": "malags",
+      "size_bytes": 129792,
+      "sha256": "6ab0ec1ec281cf52d234f72a9970f6ff84b978a0c0d1e080528d04e35d28186c"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0150.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0150.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0150.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0150.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "50e9b92f5762c5d2d8c6fcc0bafaa7df80fdb396605ee59939c71d2693cdc6ef"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0150.rd3",
+      "category": "malags",
+      "size_bytes": 116688,
+      "sha256": "899144e08f9428cae26c322b03b84994f2b6ae33b330d524410a1833dff599f8"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0151.add",
+      "category": "malags",
+      "size_bytes": 385,
+      "sha256": "25f0e57629364d22f5f0e16823e2f8fa514cbca8e4182bbc13788ff7309e8576"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0151.cor",
+      "category": "malags",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0151.mrk",
+      "category": "malags",
+      "size_bytes": 20,
+      "sha256": "f5e5f972e07065898a4889c50f6e9930d020bceea733911c5e1ba2f0d50785e0"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0151.rad",
+      "category": "malags",
+      "size_bytes": 842,
+      "sha256": "7da02b0c2ad25eab627b783e5a7a6ed57a58e849d08cd2f9e6fc47695903ff1f"
+    },
+    {
+      "relative_path": "real_data/raw/malags/2D_0151.rd3",
+      "category": "malags",
+      "size_bytes": 134784,
+      "sha256": "c54f83b3cf3fbf3b359b071297e59a86bfdf88b6fb2cbe05f79aa3db25368838"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1515296,
+      "sha256": "66d4c4ad1d7716b668d668c4002f4de2fb0818c98d4cdc0eefd430492962b05a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gps",
+      "category": "cartscan",
+      "size_bytes": 1080,
+      "sha256": "b5e50e3690c0e7d9f1b4d89e55c36ef947f346279085564aeef759617ab02772"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1502768,
+      "sha256": "33fe19cbe7a798fc1c23ab284d248df076b1129e2dd08a61d4822b3fbda13931"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gps",
+      "category": "cartscan",
+      "size_bytes": 900,
+      "sha256": "c6a3da24d7140616c27a224820d2c6f7a993f6d22446a83caa5bf41d5b37fedd"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gpr2",
+      "category": "cartscan",
+      "size_bytes": 3584,
+      "sha256": "4341bf080a0eb53069f116d81314cf694603e67669254dc37cace5e009b8f126"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gps",
+      "category": "cartscan",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.gps",
+      "category": "cartscan",
+      "size_bytes": 480,
+      "sha256": "52725718136677ad2012702261bf32a71337cfe5685948162e8ae8568586e882"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.gps",
+      "category": "cartscan",
+      "size_bytes": 420,
+      "sha256": "2af403ca82cc0544f0d5084182c7266c93dc58f96054250aa24f1f4f0987bc9f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "9fad10d36a90b7abc376b1dbd0f5d495d5d75fe2eed5c081a30ea9dd22a0de41"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.gps",
+      "category": "cartscan",
+      "size_bytes": 60,
+      "sha256": "7c417a177f3a9b3ed4901db96359f740fe88a7cab00106850881d0fc96f69890"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gpr2",
+      "category": "cartscan",
+      "size_bytes": 527672,
+      "sha256": "47826f429d238a05a42d4308e319dd804f33748c2933dce9fb74e4c091b7b0dc"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "2605b414b34b68c631a6b38a6a0e0c5aa9aa81f82bd963445cb900fbc53ff88c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "5ba8e064cc0ee90aca289579be8ac320b37f5f2c9b730f6c5bd994d4cbf9de37"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.gps",
+      "category": "cartscan",
+      "size_bytes": 120,
+      "sha256": "b801407655afdb43b6655f2421d22b6a69be5df071f0d1004c2fdc8f17413fe5"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "85d82e4e24a8206e21123054fa457f2a11a2ed63efe0850ec43d46653d19c8ad"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0c0d8aaf3ab7edca66142341be98de254a183747793369de8b8b248cebe2fd12"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "b453e9cbc5b45418f14cb3536f836091ad17bec083a5f9976732c85a778fc36a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "ff11c86ef3521eece68134e18356fdaabac28ab6bb4eb4a6ef542c75bf5592f0"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "cf0ffdb4d3a596b5b0d5386b217e32807b346c14c4c242d5b2bc84c371a1c1b9"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "b34fe7d0f7223273346710bf65a4e8cc699742fff1e32851ebe12104f0aff22a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0e2333cdcb6630bc3c90d8a1f0dc3906eba37e4d703998e296e77e58dfbef317"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "3f5cda73cf9e2dd609ba9751f59d13ca933d20f4dd4939bc2b929eefcd894379"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "4dc0a93677b7e98fb7b606c0d221deec8bde04c16955f1e4e2a982f3ff4112ca"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "6d9385eaa737138d2086c46f094470d96d3c3f924ef4f476851815bb8846d09a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "96da0194e7c79d6485c2b8d0fbb2cb3f5a5787fccf338d6c57daf77098cf5b3e"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "9d0bd1baaaeabc256975b50757536465f9f847751bec3e83c3b034c718b3318d"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "fc0ed7e7885736449c94cf51c75433aedc36aee35b185c8dc3b5cc85549a6424"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "7f5ea706c4ccb41cf1c9dca5dfa7ae8876b94ad94bcc96f0f04d073cbe86ae55"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "c38c9762b755e62f4881c62c2f916056e7a0d065a7f7909b3aa9a07611bfaa0f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "f92924eef60430fb2239d006eebaffcac7c9b7b3c7bb7b707a764ea865a91acf"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_001/h_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_001/h_001.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "087c9985d4b346fc421c384aa1adf019a2cd9cac8f7fddddb87cf278781ed9de"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_002/h_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_002/h_002.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "c1e91a52262825ec688765dfbec3105dc89aca8135ee2a4bb1c27a044a8572a7"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_003/h_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_003/h_003.gps",
+      "category": "cartscan",
+      "size_bytes": 120,
+      "sha256": "6477ddc4ae7176c088242f0e435e9b8b13589f5d6090b9984ba939659aac2b74"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_004/h_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_004/h_004.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "64df4143fff83376a6e2fe82e630f6d5b8dacc640fcf93d1cfcda30fe796ca5f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_005/h_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_005/h_005.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "f73ae9ede690bd858a97e4087cc8bf1362fd9883ac7042f4ee2ef2684a2e8461"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_006/h_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_006/h_006.gps",
+      "category": "cartscan",
+      "size_bytes": 359,
+      "sha256": "e7da54781d9d00749c617b3d244296aa75a40e7615b2e93bc991d0bc7760aef6"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_007/h_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_007/h_007.gps",
+      "category": "cartscan",
+      "size_bytes": 360,
+      "sha256": "0000b50dfa26f8c6d18759c68b20248a6c01ce297050133aaf99b9d48bc534be"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_008/h_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_008/h_008.gps",
+      "category": "cartscan",
+      "size_bytes": 417,
+      "sha256": "067ed9b9737499079f7d1aa6604f4508234a4779e22daa02d70733c6b0053c29"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_009/h_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_009/h_009.gps",
+      "category": "cartscan",
+      "size_bytes": 413,
+      "sha256": "e3bd4cf421910aa1c3f4c31366fa3d317de853ebfc971c01b35b21de62322496"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_010/h_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_010/h_010.gps",
+      "category": "cartscan",
+      "size_bytes": 295,
+      "sha256": "9e5bfd4f5b91ddb1876f09ece184e2fbe88a0ecf0dff88a43d0ffeb363929f14"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gpr2",
+      "category": "cartscan",
+      "size_bytes": 306344,
+      "sha256": "e675509eeb8d62edea8fd98b232a97594457a650a43f027c86f94236d88489ef"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gps",
+      "category": "cartscan",
+      "size_bytes": 354,
+      "sha256": "3cc8bc89563987a97c1ec05d0e476b7aa442630d93a567bb3cf88a3ca3e32779"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1377536,
+      "sha256": "d5b281d6edda92526f9eec2986c5f77a55112dd8dd0797d5518df2401f53002c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gps",
+      "category": "cartscan",
+      "size_bytes": 1283,
+      "sha256": "f0336aa244d3104167f898646b0c1411c4ad7ae4b4e518d7e29ac6daa488be5c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_001/v_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_001/v_001.gps",
+      "category": "cartscan",
+      "size_bytes": 649,
+      "sha256": "f8f0df4c0abaaff2bfd8446aba6df3a8bac72bbba87690faea7355cd5fec5286"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_002/v_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_002/v_002.gps",
+      "category": "cartscan",
+      "size_bytes": 356,
+      "sha256": "0fd76d7f5986d2a7f65696f40fb4c44428e7b1852b24e996273809147cb12426"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_003/v_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_003/v_003.gps",
+      "category": "cartscan",
+      "size_bytes": 359,
+      "sha256": "59f1951a7f844d442b4def7d1b1cd46b4fe0be0367cef480967399107e6719e3"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_004/v_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_004/v_004.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "53c932db1b68b18d6f00bce52852c8a52bf62eab3f221fa316239409b1b10b82"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_005/v_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_005/v_005.gps",
+      "category": "cartscan",
+      "size_bytes": 420,
+      "sha256": "3f15cca1dfdaeefd6c93e0b9e52ed2631d88ae7cbebb9e7f6a4b50bd5bb3847b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_006/v_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_006/v_006.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "aaae374cce1178bd3fafb6f337c0730804a4decb81904ed4416390b22b517a06"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_007/v_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_007/v_007.gps",
+      "category": "cartscan",
+      "size_bytes": 360,
+      "sha256": "4cbcf7fd919566bf1e389dfeb2c9b1584c4e24865ac9d1f8464cd0ff73c1466b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_008/v_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_008/v_008.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "4679bfb7c0253a4543f321b8d47a2cccc811a17faa4a953cc4f1066cf6829729"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_009/v_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_009/v_009.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "006bd208b87ace7a7f577ec07526a58c4a40d30212d8f626eb8749a2545778e8"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_010/v_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_010/v_010.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0501995d8b5a61a83bf1da9317316027d5a3e62bcbd7dffec4dbe543435ac092"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_011/v_011.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_011/v_011.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "26688db621ff14f20f3d4d3d82c7ec74d56af6d3c79d4615d94f93031c680249"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_012/v_012.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_012/v_012.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "20a0cd8b70a2ef1ad0b6882ee203de5fe19df9e3df4a412da73904a49ca25bbf"
+    }
+  ]
+}

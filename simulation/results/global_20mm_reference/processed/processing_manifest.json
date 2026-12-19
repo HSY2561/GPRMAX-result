@@ -1,0 +1,207 @@
+{
+  "source_results": "simulation/results/global_20mm_reference",
+  "processing_order": "raw -> dewow(1.5 ns) -> Butterworth(0.25-2.60 GHz) -> median background removal -> quadratic time gain",
+  "band_GHz": [
+    0.25,
+    2.6
+  ],
+  "fft_peak_GHz": 5.08044038977288,
+  "lines": [
+    {
+      "line_no": 1,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 2,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 3,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 4,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 5,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 6,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 7,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 8,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 9,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 10,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 11,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 12,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 13,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 14,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 15,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 16,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 17,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 18,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 19,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    },
+    {
+      "line_no": 20,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "trace_no": 88,
+            "distance_m": 1.7400000095367432,
+            "time_ns": 2.230769157409668,
+            "score": 4.360191021611429
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 21,
+      "samples": 261,
+      "traces": 151,
+      "hyperbola": {
+        "candidate_count": 0,
+        "candidates": []
+      }
+    }
+  ]
+}

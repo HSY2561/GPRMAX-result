@@ -1,0 +1,15 @@
+{
+  "source_step": "C:\\Users\\user\\Desktop\\\u96f6\u4ef61.STEP",
+  "voxel_grid_origin_cad_m": [
+    -0.012,
+    -0.036000000000000004,
+    -0.004
+  ],
+  "voxel_size_m": [
+    0.002,
+    0.002,
+    0.002
+  ],
+  "coordinate_translation": "model_position = geometry_import_p1 + local_position_m",
+  "markers": []
+}

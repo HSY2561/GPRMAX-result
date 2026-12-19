@@ -1,0 +1,731 @@
+{
+  "source_results": "simulation/results/global_10mm_fixed520",
+  "processing_order": "raw -> dewow(1.5 ns) -> Butterworth(0.25-2.60 GHz) -> median background removal -> quadratic time gain",
+  "band_GHz": [
+    0.25,
+    2.6
+  ],
+  "fft_peak_GHz": 3.9923072273703557,
+  "lines": [
+    {
+      "line_no": 1,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 74,
+            "distance_m": 0.7299999594688416,
+            "time_ns": 1.5,
+            "score": 4.198952308809127
+          },
+          {
+            "trace_no": 126,
+            "distance_m": 1.25,
+            "time_ns": 1.5384615659713745,
+            "score": 4.236209743036855
+          },
+          {
+            "trace_no": 174,
+            "distance_m": 1.7300000190734863,
+            "time_ns": 1.5,
+            "score": 4.390910062656067
+          },
+          {
+            "trace_no": 224,
+            "distance_m": 2.2300000190734863,
+            "time_ns": 1.5,
+            "score": 4.558024817046195
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 2,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 9,
+            "distance_m": 0.07999999821186066,
+            "time_ns": 0.807692289352417,
+            "score": 20.165235882999287
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 9.807692527770996,
+            "score": 15.730988419795677
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 9.807692527770996,
+            "score": 16.725585460078857
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 20.011349755545755
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 3,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 22.017406515178966
+          },
+          {
+            "trace_no": 130,
+            "distance_m": 1.2899999618530273,
+            "time_ns": 1.2307692766189575,
+            "score": 18.27826791861195
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.807692289352417,
+            "score": 17.77269418917736
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 21.793224720505545
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 4,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.86266106953864
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.923076868057251,
+            "score": 17.90887435845133
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.923076868057251,
+            "score": 17.89999080349468
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 5,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 5,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.642861383466958
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.082254170263464
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.826923131942749,
+            "score": 18.08280585734281
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.661133857730793
+          },
+          {
+            "trace_no": 283,
+            "distance_m": 2.819999933242798,
+            "time_ns": 0.807692289352417,
+            "score": 22.63146194456372
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 6,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.657717539701157
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.09377123612677
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 0.807692289352417,
+            "score": 18.08522939772634
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.651119323287308
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 7,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.647279452477502
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.08777705826946
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.9038461446762085,
+            "score": 18.084193998239435
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.656970235476635
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 8,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.86380463153489
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.865384578704834,
+            "score": 17.89249021730662
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.884615421295166,
+            "score": 17.89956477305314
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 9,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.874246041859564
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.884615421295166,
+            "score": 17.89544445035294
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.884615421295166,
+            "score": 17.898098952066643
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 10,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.6493420802019
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.08871212941235
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.884615421295166,
+            "score": 18.082047280592917
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.654140701142314
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 11,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.65537413652215
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.092365935992852
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 0.807692289352417,
+            "score": 18.08721846771443
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.653469970480707
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 12,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 5,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 22.63946745738616
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.080492712462725
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.826923131942749,
+            "score": 18.0825579196197
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.65156990001599
+          },
+          {
+            "trace_no": 283,
+            "distance_m": 2.819999933242798,
+            "time_ns": 0.807692289352417,
+            "score": 22.642382112604103
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 13,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.857178584808814
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.923076868057251,
+            "score": 17.891679848212803
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.923076868057251,
+            "score": 17.8934879439496
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 21.86550540759125
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 14,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.844245170908046
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.923076868057251,
+            "score": 17.87924596848849
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.923076868057251,
+            "score": 17.88005338893067
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 21.85182224941942
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 15,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 5,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 22.587055986796933
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.826923131942749,
+            "score": 18.064907191549615
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.826923131942749,
+            "score": 18.066576770260895
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 22.586828710080688
+          },
+          {
+            "trace_no": 283,
+            "distance_m": 2.819999933242798,
+            "time_ns": 0.807692289352417,
+            "score": 22.57990760703642
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 16,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 22.642353101729363
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.079823383035794
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.826923131942749,
+            "score": 18.079132331310273
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.63831478798621
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 17,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 5,
+        "candidates": [
+          {
+            "trace_no": 15,
+            "distance_m": 0.14000000059604645,
+            "time_ns": 0.807692289352417,
+            "score": 22.645707392319185
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 0.807692289352417,
+            "score": 18.082735027522357
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.884615421295166,
+            "score": 18.078691328139747
+          },
+          {
+            "trace_no": 265,
+            "distance_m": 2.6399998664855957,
+            "time_ns": 0.807692289352417,
+            "score": 22.663604074067443
+          },
+          {
+            "trace_no": 283,
+            "distance_m": 2.819999933242798,
+            "time_ns": 0.807692289352417,
+            "score": 22.63344047199117
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 18,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 21.84486531097783
+          },
+          {
+            "trace_no": 181,
+            "distance_m": 1.7999999523162842,
+            "time_ns": 1.884615421295166,
+            "score": 17.893926440777985
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 1.884615421295166,
+            "score": 17.884412421233154
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.807692289352417,
+            "score": 21.85116956569303
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 19,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.8269230723381042,
+            "score": 21.979355795079172
+          },
+          {
+            "trace_no": 126,
+            "distance_m": 1.25,
+            "time_ns": 1.2692307233810425,
+            "score": 17.472990432356823
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 0.8653846383094788,
+            "score": 17.683765040280125
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.8269230723381042,
+            "score": 21.43411823525713
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 20,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 16,
+            "distance_m": 0.14999999105930328,
+            "time_ns": 0.807692289352417,
+            "score": 19.677214080072538
+          },
+          {
+            "trace_no": 189,
+            "distance_m": 1.8799999952316284,
+            "time_ns": 0.807692289352417,
+            "score": 16.116898340906033
+          },
+          {
+            "trace_no": 231,
+            "distance_m": 2.299999952316284,
+            "time_ns": 0.9038461446762085,
+            "score": 16.85846968471391
+          },
+          {
+            "trace_no": 266,
+            "distance_m": 2.6499998569488525,
+            "time_ns": 0.8846153616905212,
+            "score": 19.6299126913866
+          }
+        ]
+      }
+    },
+    {
+      "line_no": 21,
+      "samples": 521,
+      "traces": 301,
+      "hyperbola": {
+        "candidate_count": 4,
+        "candidates": [
+          {
+            "trace_no": 18,
+            "distance_m": 0.17000000178813934,
+            "time_ns": 1.923076868057251,
+            "score": 5.095584587749003
+          },
+          {
+            "trace_no": 79,
+            "distance_m": 0.7799999713897705,
+            "time_ns": 9.461538314819336,
+            "score": 4.957688796579887
+          },
+          {
+            "trace_no": 180,
+            "distance_m": 1.7899999618530273,
+            "time_ns": 9.692307472229004,
+            "score": 4.442918861439982
+          },
+          {
+            "trace_no": 230,
+            "distance_m": 2.2899999618530273,
+            "time_ns": 9.692307472229004,
+            "score": 4.878942245726459
+          }
+        ]
+      }
+    }
+  ]
+}

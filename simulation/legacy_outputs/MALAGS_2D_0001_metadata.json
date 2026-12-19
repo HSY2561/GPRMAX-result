@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\user\\Desktop\\探地雷达\\MALAGS\\2D_0001.rad",
+  "samples": 312,
+  "traces": 449,
+  "timewindow_ns": 7.18894,
+  "sample_interval_ps": 23.115562700964627,
+  "distance_interval_m": 0.0039473684,
+  "distance_length_m": 1.7684210432,
+  "antenna_header": "1.2 GHz shielded=0",
+  "antenna_separation_m": 0.08,
+  "stacks": 1,
+  "material_header": "Concrete=4",
+  "time_zero_explicit": false,
+  "fft_peak_GHz": 0.6932836216430182
+}

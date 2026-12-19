@@ -1,0 +1,17 @@
+{
+  "source_model": "C:\\Users\\user\\Desktop\\东至南模型\\东至南模型.pvsm",
+  "grid_m": 0.01,
+  "trace_spacing_m": 0.005,
+  "line_spacing_m": 0.1,
+  "line_count": 21,
+  "traces_per_line": 601,
+  "scan_length_m": 3.0,
+  "tx_rx_spacing_m": 0.046,
+  "antenna_z_m": 0.57,
+  "housing_m": [
+    0.1,
+    0.1,
+    0.01
+  ],
+  "time_window_ns": 10
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "dataset_id": "dongzhi_nan_gprmax_2026",
+  "model_id": "dongzhi_nan_latest_045m",
+  "gprmax_version": "4.0.1",
+  "random_seed": null,
+  "materials": "docs/materials_database.json",
+  "geometry_labels": "docs/geometry_labels.json",
+  "scenarios": [
+    {
+      "scenario_id": "global_10mm_fixed520",
+      "source_type": "simulation",
+      "grid_m": 0.01,
+      "line_count": 21,
+      "traces_per_line": 301,
+      "trace_spacing_m": 0.01,
+      "line_spacing_m": 0.1,
+      "time_window_ns": 10.0,
+      "polarization": "x",
+      "tx_start_xyz_m": [3.1, 0.1, 0.51],
+      "rx_start_xyz_m": [3.054, 0.1, 0.51],
+      "nominal_tx_rx_spacing_m": 0.046,
+      "domain_m": [3.3, 2.3, 0.7],
+      "origin_m": [0.1, 0.1, 0.1],
+      "inputs": "simulation/raster_scan/global_10mm_fixed520/",
+      "results": "simulation/results/global_10mm_fixed520/"
+    },
+    {
+      "scenario_id": "global_20mm_reference",
+      "source_type": "simulation",
+      "grid_m": 0.02,
+      "line_count": 21,
+      "time_window_ns": 10.0,
+      "nominal_tx_rx_spacing_m": 0.046,
+      "inputs": "simulation/raster_scan/global_20mm_reference/",
+      "results": "simulation/results/global_20mm_reference/"
+    },
+    {
+      "scenario_id": "line003_5mm_housing",
+      "source_type": "simulation",
+      "grid_m": 0.005,
+      "line_id": 3,
+      "traces_per_line": 601,
+      "trace_spacing_m": 0.005,
+      "time_window_ns": 10.0,
+      "nominal_tx_rx_spacing_m": 0.046,
+      "housing_m": [0.1, 0.1, 0.01],
+      "housing_material": {"relative_permittivity": 2.5, "electric_conductivity_s_per_m": 0.01},
+      "inputs": "simulation/raster_scan/line003_5mm_housing/",
+      "results": "simulation/results/line003_5mm_housing/"
+    },
+    {
+      "scenario_id": "vertical_lines",
+      "source_type": "simulation",
+      "line_count": 30,
+      "axis": "Y",
+      "line_length_m": 2.0,
+      "x_start_m": 1.25,
+      "x_spacing_m": 0.05,
+      "slab_m": [3.0, 2.0, 0.45],
+      "z_bounds_m": [-0.025, 0.425],
+      "inputs": "simulation/raster_scan/vertical_lines/",
+      "results": "simulation/results/竖向测线/"
+    }
+  ],
+  "measurement": {
+    "raw_cartscan": "real_data/raw/cartscan/",
+    "raw_malags": "real_data/raw/malags/",
+    "gps_coordinates_and_timestamps": "real_data/processed/cartscan_gps_records.csv",
+    "velocity_mps": null,
+    "robot_pose": null,
+    "raw_only_proprietary_gpr2": true,
+    "measured_void_geometry": {"status": "missing", "source": null},
+    "synthetic_defect_geometry": "model/paraview/foam_defects_metadata.json"
+  }
+}

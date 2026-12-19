@@ -1,0 +1,33 @@
+{
+  "grid": "global_20mm_reference",
+  "line_count_expected": 21,
+  "traces_per_line": 151,
+  "trace_spacing_m": 0.02,
+  "time_window_ns": 10.0,
+  "completed_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "completed_line_count": 21,
+  "axis_convention": "distance horizontal; time vertical, increasing downward",
+  "raw_trace_h5_policy": "deleted after successful line aggregation"
+}

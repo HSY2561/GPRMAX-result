@@ -1,0 +1,26 @@
+{
+  "schema": "gprMax-material-database",
+  "schema_version": 1,
+  "database": {
+    "id": "materials",
+    "name": "STEPtoVoxel material assignments",
+    "version": "1.0.0",
+    "description": "Material order is fixed by /material_keys in geometry.h5."
+  },
+  "materials": {
+    "material_000_steel": {
+      "name": "steel",
+      "model": "constant",
+      "base": {
+        "relative_permittivity": 1.0,
+        "electric_conductivity_s_per_m": 1000000.0,
+        "relative_permeability": 1.0,
+        "magnetic_conductivity_s_per_m": 0.0
+      },
+      "metadata": {
+        "original_id": "steel",
+        "source": "STEPtoVoxel material assignment CSV"
+      }
+    }
+  }
+}

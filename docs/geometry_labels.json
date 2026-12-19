@@ -1,0 +1,24 @@
+{
+  "coordinate_system": {"X": "3 m length", "Y": "2 m face width", "Z": "thickness"},
+  "slab": {"length_m": 3.0, "width_m": 2.0, "thickness_m": 0.45, "z_min_m": -0.025, "z_max_m": 0.425},
+  "base_reinforcement": {
+    "face_A": {"x_direction_count": 4, "y_direction_count": 6, "diameter_mm": 20, "z_transverse_m": 0.38, "z_longitudinal_m": 0.36},
+    "face_B": {"x_direction_count": 4, "y_direction_count": 6, "diameter_mm": 20, "z_transverse_m": 0.04, "z_longitudinal_m": 0.06}
+  },
+  "additional_reinforcement": {
+    "source": "model/paraview/additional_rebars_metadata.json",
+    "total_bars": 12,
+    "length_m": 1.8,
+    "cells": [1, 2, 6, 7, 11, 12]
+  },
+  "edge_reinforcement": {
+    "source": "model/paraview/edge_rebars_metadata.json",
+    "total_bars": 2,
+    "diameter_mm": 22,
+    "length_m": 1.8,
+    "x_centres_m": [0.125, 2.875]
+  },
+  "foam_defects": {"source": "model/paraview/foam_defects_metadata.json", "objects": 26},
+  "foam_plates": {"source": "model/paraview/foam_plates_metadata.json", "objects": 3},
+  "paraview_audit": "simulation/model_audit.json"
+}
