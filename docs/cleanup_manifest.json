@@ -50,7 +50,7 @@
   "retained_as_canonical": {
     "current_model": "model/",
     "production_10mm": "simulation/raster_scan/global_10mm_fixed520/",
-    "full_trace_5mm_source": "simulation/results/latest_dynamic_21line/",
+    "full_trace_5mm_inputs": "simulation/raster_scan/latest_dynamic_21line/",
     "vertical_scan": "simulation/results/竖向测线/",
     "cleared_figures": "clear_result/",
     "raw_measurements": "real_data/raw/",

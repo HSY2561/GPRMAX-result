@@ -7,7 +7,7 @@
 - gprMax：本机环境为 4.0.1；运行环境和输入文件见 `docs/experiment_manifest.json`。
 - 10 mm 生产栅格：21 条水平测线、每线 301 道、10 mm 道间距、100 mm 线间距、10 ns 时间窗、X 极化；输入模板在 `simulation/raster_scan/global_10mm_fixed520/`。
 - 5 mm、20 mm 参考、5 mm housing 线和 30 条竖向 Y 向测线均保留在 `simulation/raster_scan/` 和 `simulation/results/`。已删除未修复的旧 `global_10mm` 输入，避免把两套 10 mm 结果误认为同一实验。
-- `simulation/results/latest_dynamic_21line/` 保留 21 条线的 601 道数值场，作为派生清晰化结果的原始数值源；`clear_result/` 只存当前清晰化图像和诊断图，不冒充原始场数据。
+- `simulation/raster_scan/latest_dynamic_21line/` 保留 21 条线的 601 道输入分块；对应的原始数值场不在当前仓库树中，`clear_result/` 只存当前清晰化图像和诊断图，不冒充原始场数据。
 - 仿真输出包括 `.in`、`.h5`、`.out`、`.npz`、B-scan 图像、坐标 CSV、超曲线候选和处理清单；完整索引与 SHA256 在 `docs/data_inventory.json`。
 - 当前运行没有使用随机数；`simulation/metadata/random_seeds.json` 明确记录 `seed=null`。
 
