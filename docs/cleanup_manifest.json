@@ -1,0 +1,59 @@
+{
+  "scope": "synchronized working tree and GitHub main branch",
+  "policy": "Keep source inputs, numeric gprMax fields, current model geometry, current derived figures, and raw measured files. Remove stale, partial, packaging-only, and byte-identical copies.",
+  "removed": [
+    {
+      "path": "archives/",
+      "reason": "Split ZIP packaging duplicated files already published in their source directories."
+    },
+    {
+      "path": "simulation/raster_scan/global_10mm/",
+      "reason": "Unraised pre-repair input; superseded by the documented global_10mm_fixed520 production scan."
+    },
+    {
+      "path": "simulation/results/latest_dynamic_21line/paper_grayscale/",
+      "reason": "Previous grayscale rendering chain; current derived images are under clear_result/."
+    },
+    {
+      "path": "simulation/results/竖向测线/paper_grayscale/",
+      "reason": "Previous vertical grayscale rendering chain; current derived images are under clear_result/vertical/."
+    },
+    {
+      "path": "simulation/results/latest_dynamic_preview/",
+      "reason": "Single-line partial preview with no complete manifest or result set."
+    },
+    {
+      "path": "model/paraview/东至南模型.pvsm",
+      "reason": "Byte-identical duplicate of the root model entry point model/东至南模型.pvsm."
+    },
+    {
+      "path": "model/paraview/reinforcement_only_preview.png",
+      "reason": "Byte-identical duplicate of the model preview kept at the root model entry point."
+    },
+    {
+      "path": "model/paraview/test_pyvista_preview.png",
+      "reason": "Temporary test preview, not a simulation result."
+    },
+    {
+      "path": "simulation/legacy_outputs/solidworks_concrete_void_full1.h5",
+      "reason": "Byte-identical duplicate of solidworks_concrete_void_full.h5."
+    },
+    {
+      "path": "progress_latest.json",
+      "reason": "Stale pointer to the removed paper_grayscale output."
+    },
+    {
+      "path": "tools/__pycache__/",
+      "reason": "Generated Python bytecode, not source or result data."
+    }
+  ],
+  "retained_as_canonical": {
+    "current_model": "model/",
+    "production_10mm": "simulation/raster_scan/global_10mm_fixed520/",
+    "full_trace_5mm_source": "simulation/results/latest_dynamic_21line/",
+    "vertical_scan": "simulation/results/竖向测线/",
+    "cleared_figures": "clear_result/",
+    "raw_measurements": "real_data/raw/",
+    "historical_examples": "simulation/legacy_outputs/"
+  }
+}

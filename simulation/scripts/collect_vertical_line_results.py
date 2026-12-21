@@ -25,7 +25,7 @@ def collect_line(n:int):
     target=OUT/f'line_{n:02d}_components.npz'
     if not target.exists():
         np.savez_compressed(target,**arrays,time_ns=t,scan_distance_m=dist,dt_s=dt)
-    # Original fields remain untouched. Render via render_paper_radargrams.py.
+    # Original fields remain untouched. Current display products live under clear_result/vertical.
     return True
 
 def main():
@@ -39,6 +39,6 @@ def main():
                 existing.append(int(p.stem.split('_')[1]))
             except (IndexError, ValueError):
                 pass
-    manifest={'line_count':N,'completed_lines':sorted(set(existing) | set(done)),'trace_spacing_m':.005,'line_length_m':2.0,'time_window_ns':TW,'processing':'raw fields retained; latest figures and provenance in ../paper_grayscale'}
+    manifest={'line_count':N,'completed_lines':sorted(set(existing) | set(done)),'trace_spacing_m':.005,'line_length_m':2.0,'time_window_ns':TW,'processing':'raw fields retained; current cleared figures are in clear_result/vertical'}
     (OUT/'radar_manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8'); print(json.dumps(manifest,ensure_ascii=False,indent=2))
 if __name__=='__main__': main()

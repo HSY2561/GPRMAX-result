@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T13:13:54.254766+00:00",
+  "generated_utc": "2026-12-21T13:07:23.983258+00:00",
   "gprmax": {
     "version": "4.0.1",
     "seed": null,
@@ -325,741 +325,6 @@
         ],
         "#geometry_objects_read": [
           "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_5mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_001/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 001 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.100 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.100 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_002/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 002 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.200 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.200 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_003/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 003 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.300 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.300 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_004/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 004 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.400 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.400 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_005/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 005 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.500 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.500 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_006/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 006 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.600 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.600 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_007/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 007 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.700 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.700 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_008/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 008 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.800 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.800 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_009/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 009 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 0.900 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 0.900 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_010/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 010 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.000 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.000 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_011/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 011 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.100 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.100 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_012/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 012 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.200 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.200 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_013/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 013 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.300 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.300 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_014/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 014 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.400 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.400 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_015/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 015 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.500 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.500 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_016/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 016 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.600 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.600 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_017/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 017 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.700 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.700 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_018/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 018 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.800 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.800 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_019/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 019 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 1.900 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 1.900 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_020/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 020 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 2.000 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 2.000 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
-        ]
-      }
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_021/input.in",
-      "directives": {
-        "#title": [
-          "#title: Dongzhi-Nan global raster line 021 (10mm, right-to-left)"
-        ],
-        "#domain": [
-          "#domain: 3.300 2.300 0.700"
-        ],
-        "#dx_dy_dz": [
-          "#dx_dy_dz: 0.010 0.010 0.010"
-        ],
-        "#time_window": [
-          "#time_window: 10e-9"
-        ],
-        "#waveform": [
-          "#waveform: ricker 1 2.5e9 radar_pulse"
-        ],
-        "#hertzian_dipole": [
-          "#hertzian_dipole: x 3.100 2.100 0.500 radar_pulse"
-        ],
-        "#rx": [
-          "#rx: 3.054 2.100 0.500"
-        ],
-        "#src_steps": [
-          "#src_steps: -0.010 0 0"
-        ],
-        "#rx_steps": [
-          "#rx_steps: -0.010 0 0"
-        ],
-        "#geometry_objects_read": [
-          "#geometry_objects_read: 0.100 0.100 0.100 simulation/geometry_10mm/geometry.h5 materials y"
         ]
       }
     },
@@ -8250,12 +7515,6 @@
       "sha256": "d0ab3f066b696a74cf4124d8927d6350b1b74845079f0045784406b9dedee2cc"
     },
     {
-      "relative_path": "simulation/legacy_outputs/solidworks_concrete_void_full1.h5",
-      "category": "simulation",
-      "size_bytes": 34712,
-      "sha256": "8cfd860819c0cdc0ba60428563789bf1db39331508607811c3e545681ae62882"
-    },
-    {
       "relative_path": "simulation/legacy_outputs/solidworks_concrete_void_full10.h5",
       "category": "simulation",
       "size_bytes": 34712,
@@ -8346,6 +7605,12 @@
       "sha256": "cc2e69eb34fbb9d355ab13c5a10832c575620be8ebbac202c169a3e0b371b885"
     },
     {
+      "relative_path": "simulation/metadata/experiment_manifest.json",
+      "category": "simulation",
+      "size_bytes": 2571,
+      "sha256": "909e8111be424b83aac8b987848d5dac60d373614066ea4dc5dbce4583cf1423"
+    },
+    {
       "relative_path": "simulation/metadata/random_seeds.json",
       "category": "simulation",
       "size_bytes": 379,
@@ -8376,172 +7641,10 @@
       "sha256": "e2ae8aee611743f56d42c268ac460826c7eb51ed1dac21e48a2f04961b3896e4"
     },
     {
-      "relative_path": "simulation/raster_scan/global_10mm/raster_manifest.json",
-      "category": "simulation",
-      "size_bytes": 1287,
-      "sha256": "bfc93af65ab5d28595c01a101928abb744211b8f5800c0a164a75aa5a4387592"
-    },
-    {
       "relative_path": "simulation/raster_scan/global_10mm_fixed520/raster_manifest.json",
       "category": "simulation",
       "size_bytes": 749,
       "sha256": "f00dd90197cc95da3c5ceb5d8e4d5f00a00dfc6ccd81e79a0d5a70bac1f60554"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_20mm_reference/raster_manifest.json",
-      "category": "simulation",
-      "size_bytes": 769,
-      "sha256": "7f78185805d365d6859646ccc6409582352f59862132b011cfa60d4a32368caf"
-    },
-    {
-      "relative_path": "simulation/raster_scan/latest_dynamic_21line/raster_manifest.json",
-      "category": "simulation",
-      "size_bytes": 368,
-      "sha256": "ecb15a2ae2669c29abd1fbe179765653049ea6e99f0d4f0b6bd1b25c9ab0c1c1"
-    },
-    {
-      "relative_path": "simulation/raster_scan/line003_5mm_housing/input.in",
-      "category": "simulation",
-      "size_bytes": 510,
-      "sha256": "3d360ebd1d0729e0f4010a88b8a46ece044bec3062f867a794a7cd28b44edc30"
-    },
-    {
-      "relative_path": "simulation/raster_scan/line003_5mm_housing/scan_manifest.json",
-      "category": "simulation",
-      "size_bytes": 725,
-      "sha256": "2f25a992fe562766bfe7d690181b7d3109486549f992ad86299dc94db3591f04"
-    },
-    {
-      "relative_path": "simulation/raster_scan/vertical_lines/raster_manifest.json",
-      "category": "simulation",
-      "size_bytes": 9567,
-      "sha256": "6875e9bc8c872c23e9bb8101665a98d74c3985ffc5c28e5465e7f6b044e089e4"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_001/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "609d05c7ea5926249d44e75102df290c671891725287965daaee9b409fde6243"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_002/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "a3ee953cd79c357f6e2b9a0eb55b4b7acf193f0320fcdb723e65cdaec170d2ac"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_003/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "9b35e9ff53c4955ebada990369a80f75152ce5353428cc90aa18400c69cd59dc"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_004/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "2e32b60a6f25919b3b8b837fe1f1c2205dde1a66e6d6a347ab620cdd048c8c08"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_005/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "2b5eefc5232e792d6c0365e807e3aba7f7027b595e0b3f02ec079cca424fb7c4"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_006/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "333f7d23fed899ce250e61c68170b3074e10764fcb7b109be731fed34f152d10"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_007/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "79a70d68a0975349e678dcf3c75658ad05b9604e7eb7f46f4ba3ea465730ff7b"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_008/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "93b869005841a40bea6deabb4c342d0beb8d9129cc6071cdcc52cbe8c32963b6"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_009/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "a652cf832162f9edd66747d737a2cd61cda2feb34f881eea77844220bf2f19f5"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_010/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "022fdce67b6cfc2a43528ea1badf76db4ea38998746be5a5673731d9b4a4f717"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_011/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "ab9f9db71770f7ad1ee22e03f7443da9fd53dbf9bd542feb68ebb0c4a3bc895e"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_012/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "5e763144e3d27f890446350981c9c77d339e8f036adfb8363185359bb225d3d2"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_013/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "49b271cbd5ca9387c1d7604bf45ca168f8e61547e760f6781b731dd531899e4c"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_014/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "259f4842fec284241f5e28d09061a7bae5e60583da4a075433a3848e862ee6da"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_015/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "6ad6d6ee92d47f1d216512a2cda27462a7d212e2cf5d7748a4b6db9437d60e5e"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_016/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "ba9e9928a7ea3b80ff5fef05d3757950fd7445e06001c39ccbdff68451d33fa2"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_017/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "159b80baa8f4c2cec090cccc39c4d655cb4138cd184a11da94e358ea8ce960d9"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_018/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "ba63555e48cdc1a7af72d13209a4b0cce5faa3e28fbe1544fc3fa5cbb890630a"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_019/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "6b674719bb7e7380e1db3108624ca23253ffdccaca9896866ebfb7c1a5b9a6dd"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_020/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "6b0b807420f011157256b648405edcc0006e487bdef654e8dc88f3ef673cf4df"
-    },
-    {
-      "relative_path": "simulation/raster_scan/global_10mm/line_021/input.in",
-      "category": "simulation",
-      "size_bytes": 402,
-      "sha256": "877437c53e8b5080bb6cdf4959c4151e056ee250b29f5320e54d58320936217a"
     },
     {
       "relative_path": "simulation/raster_scan/global_10mm_fixed520/line_001/input.in",
@@ -8670,6 +7773,12 @@
       "sha256": "1a844e68a95a56c80e0326c613c7cb6810ca2976dbd455b9d85577eccea9104a"
     },
     {
+      "relative_path": "simulation/raster_scan/global_20mm_reference/raster_manifest.json",
+      "category": "simulation",
+      "size_bytes": 769,
+      "sha256": "7f78185805d365d6859646ccc6409582352f59862132b011cfa60d4a32368caf"
+    },
+    {
       "relative_path": "simulation/raster_scan/global_20mm_reference/line_001/input.in",
       "category": "simulation",
       "size_bytes": 392,
@@ -8794,6 +7903,12 @@
       "category": "simulation",
       "size_bytes": 392,
       "sha256": "b55f4ec9c305d244eb80673a6dcd13e9d614a2d0bb2f34d11fce44e5361426ef"
+    },
+    {
+      "relative_path": "simulation/raster_scan/latest_dynamic_21line/raster_manifest.json",
+      "category": "simulation",
+      "size_bytes": 368,
+      "sha256": "ecb15a2ae2669c29abd1fbe179765653049ea6e99f0d4f0b6bd1b25c9ab0c1c1"
     },
     {
       "relative_path": "simulation/raster_scan/latest_dynamic_21line/line_001/chunk_000/input.in",
@@ -9690,6 +8805,24 @@
       "sha256": "eabc07e332ba12256e94b0c9ba35f6ae0281372da8cb55ac7c1862ccc7a0cfa1"
     },
     {
+      "relative_path": "simulation/raster_scan/line003_5mm_housing/input.in",
+      "category": "simulation",
+      "size_bytes": 510,
+      "sha256": "3d360ebd1d0729e0f4010a88b8a46ece044bec3062f867a794a7cd28b44edc30"
+    },
+    {
+      "relative_path": "simulation/raster_scan/line003_5mm_housing/scan_manifest.json",
+      "category": "simulation",
+      "size_bytes": 725,
+      "sha256": "2f25a992fe562766bfe7d690181b7d3109486549f992ad86299dc94db3591f04"
+    },
+    {
+      "relative_path": "simulation/raster_scan/vertical_lines/raster_manifest.json",
+      "category": "simulation",
+      "size_bytes": 9567,
+      "sha256": "6875e9bc8c872c23e9bb8101665a98d74c3985ffc5c28e5465e7f6b044e089e4"
+    },
+    {
       "relative_path": "simulation/raster_scan/vertical_lines/line_01/input.in",
       "category": "simulation",
       "size_bytes": 781,
@@ -10252,594 +9385,6 @@
       "category": "simulation",
       "size_bytes": 542,
       "sha256": "9b6d8dc9de5ecd2a99631871ae41a7909ed60125efacaa589bec756a8ab2d434"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_001_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 188296,
-      "sha256": "8dba3d7f129f6cad797d145978c0a2ed8d7d8052f6927e820eadfe5db73a030f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_001_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 121582,
-      "sha256": "77f2ae64f1dc7066a6c44e3beb816db21dd9301fd5a0770116d22fb232134eb7"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_001_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "d244535569038595ae22ec9e6ace75474e3853b6fdbb0deddec7526171427315"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_002_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 198800,
-      "sha256": "a9c5dba097e18017af8099ee49c96f40badf5e7385e1ea454652f739cd34627c"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_002_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 125812,
-      "sha256": "df7c123770a03f769cb3a83c55d31a66f54d2015819fcfdea6b3f6a6d3e3b205"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_002_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "891dba7aae234c4017105b5449e3fcea66ec7acaa0ea866747c74d25e95ab139"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_003_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 193750,
-      "sha256": "e3180905526da6cb0842b94b5f3fe0b293d66380a2c8cacb380aa406f1b29b2f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_003_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 127831,
-      "sha256": "a5a32a220a289db53bbc730fdd2a7839ee57d1ea5d34d44037657a70380ec59c"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_003_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "becb36916848d440524fbba7ceb1c9e9fcb433a898ff1e30873078e8862f0cd4"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_004_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 191192,
-      "sha256": "a313767c99dc5a815ab20ba0a93f38c5ac3f2a63e07f5a69c88f092885951784"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_004_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 130000,
-      "sha256": "66f0b2da765eb499bdc99d4ca5bcef5ab4109a3d4ed018002c1ca8f9e4176465"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_004_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "7767d2b880f6a3bfb2a527d6518ce97646341d496790d46bd95a11ef48d74e5f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_005_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 195119,
-      "sha256": "36fe0422dfece4e0df4d1ae81438dfe4645352f873439448c354090c1a7d7b3b"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_005_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 130734,
-      "sha256": "bd0cdc11d54da7e8bd90dfa37cbad4f285d28b8d28a62886c82f60779ece8bd5"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_005_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "9b2f32c0c4b614c35cfe52199dbe023eff0312ce4c948c40b28643cf2014a170"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_006_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 192264,
-      "sha256": "73fbda4cbb1f00bc0b9461e70c3a49e0e1c3c54d9556eb28114a0e4ee1093e71"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_006_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 129263,
-      "sha256": "51cb4d232cc33737adf7b54b7958000231ba851b741c30ff13f8709a4f67f2e6"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_006_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "a689c00b3703c2116bffaee22a13deaa71688f736851a6ad7e2fb01165ffbec1"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_007_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194676,
-      "sha256": "929be9a816fb79ab452c27e6607518f85ec87233b9e2fff5ba317142dca78726"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_007_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 126848,
-      "sha256": "3afa114a7509bf2cbd3887e63eddd5d8b5b5a8c7b405e1ac48f55a6b6d02486b"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_007_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "51f2fb7a79812491e3dba804726856f7c837c21ba65c27985195314819afa2b8"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_008_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 195046,
-      "sha256": "4f7957c84da000dd0dcfc1ecb8ea628c973ad5a7499a6a6b8dce5000a8bb7e2c"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_008_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 124590,
-      "sha256": "e8699f065c244234e6027d0a2d9b5ae7ebf404804c5c7610c2118743a06d5c89"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_008_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "bb295c698ce46c5fc8146c8bcde1eef3777fdb6338db38cb9d7fb837367ad2bb"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_009_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194480,
-      "sha256": "0f2e174b17fbd336a85bd88c03cae2e6b2d1464acceaaf373fa03ca060d9fa94"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_009_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 125754,
-      "sha256": "967ee7bcf689cade8fc7dcd85e85feeac71d845c29772bd6e9a5dc4b0c257d47"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_009_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6425,
-      "sha256": "fd35ef4545638f4801d776049444816c425c9c377670729afc065456cbe063d3"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_010_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194732,
-      "sha256": "0a24a5d1731d3c860150d31bb60b2edd715dd71ad6edb7655780010ddf08098f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_010_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 128438,
-      "sha256": "55669310b914a50975beaa6f7ca5a6c38e6cac1aad51920e889d5fa591eaa14b"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_010_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "668c0d3d768986fba8c85c6fcb4b968efb3726ff17cfe154caeb116c6643341b"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_011_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 192099,
-      "sha256": "94707e611bee8e43adcf5c0d60ff21fcc2ea028e75446aa3e29d2383230b058d"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_011_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 130711,
-      "sha256": "a070d3762ffa90409709598cca0b1e0122b67da09c9f9b082170efa0d28091d8"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_011_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "0aca31da31e9b6148ea1b596839e39ced34172480d1e00e3f3fd705c13a8991a"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_012_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194495,
-      "sha256": "1d61a085841e018fd6f05cd4ad6772d3ffb68616f3f6ea77113abb52506e61a8"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_012_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 131537,
-      "sha256": "0fea4d9d98067755b982bcda39badf939a75b76e4867c91d022c6584bd1932f5"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_012_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "47aa34765dbb0b65d90ca36507903c893b8491cf952e2ef4257405d88bc67710"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_013_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194637,
-      "sha256": "f82f1d74b142ec69e97913845cbed6eaca664d02f1593b566667f4a0428317af"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_013_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 131313,
-      "sha256": "493612f9e2a208d2bfb9a1f29a493517da8a2829a8df3d7a07bedd4777fd83a1"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_013_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "4a36a031b1b8df84c8dd4e4f0a7db74a07399a31baf586c809d9de06f9ad4550"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_014_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194598,
-      "sha256": "33595c011a7963a99b748c15487c3cb09230ec436253564cd2b9a191a22b741d"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_014_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 131470,
-      "sha256": "f8994430f4e444d53bfa2904082bcc92543223cce0b28e02ddb6e681bf3d7a02"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_014_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "0b7658afe5bb1c2aca21746acec77fec2c5567e7723f3f8b25f92a5d5e990f29"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_015_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194797,
-      "sha256": "2c479d7dbffa6684f00d3ccc74d3c20f88c78780b6f45dac675b1ebaf33d9596"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_015_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 131762,
-      "sha256": "3cde6c03bd69bd5b4894e3f54acfc2441ee59daaea5c35a774e89c3fd8af75b2"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_015_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "936468193c9ad3127afa4d01fb3236adff942694d17d1e6ecdaf27125a35756f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_016_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 192448,
-      "sha256": "41a24938c86c799a96689320492ffd643fc149db421548a518bdc0e47e59567d"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_016_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 131603,
-      "sha256": "2ac1f3f0b5527b0fa0d6129b6028a01df968e94131a1b3cb9ab0ecbb63d4a91f"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_016_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "205d919a455366b86edc1fe41e52ebd6cfcb78ca93bda8b4e5b8edf80bbece5d"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_017_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 194802,
-      "sha256": "b1764f6b7dc3fe0a22d04de784e846fa6c8ee7c7ff73249bb4b8de5ad7921f73"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_017_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 129929,
-      "sha256": "a270a04771daaca7186a804e9a43119455294b819bef1ac5230320bb293457cd"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_017_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "def3ecc93a72642d8eb7e0a6fde579b97554b1f49f1471c1601a06d28adf7673"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_018_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 190553,
-      "sha256": "18daf94e4592c429f58c4507c5318115ea5c77ddc3340f3a6a024785d1cc4777"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_018_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 127593,
-      "sha256": "760496d35482a91044bb1772d9ab1334bf6fa52cb0b8a193e237e9a0ac86d90a"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_018_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "a6e0a80296de9b0afdd55f6c20fabcba5005f9c893270b468377e4e7c1926961"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_019_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 193503,
-      "sha256": "5c0236e382616612e3c910d2371739281c34261e136c66e5b5cc62fdf14b2e46"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_019_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 124944,
-      "sha256": "37e417576e2ec83d9a9991be532df7597b5c3481367c872479ced284b8929368"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_019_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "d4737fcec832e90c443e59ec2702ebefadca9f8487bf90c50869674089ecb740"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_020_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 200627,
-      "sha256": "dc3a71b934e26aef262a2b7a0710204c687ed1daacd1d151243139f6d83bbbce"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_020_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 122385,
-      "sha256": "88008f3a05f29d8e040fb29a8b6cedbce99bf31e2cfc59aeb8a390a8848da434"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_020_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "115460bef17c62a23c41da085057ca5d01c0853e3c51d18b17065a285bc5ed59"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_021_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 186339,
-      "sha256": "338482909e0a489f55b3a18aa82e037f4da63b22a05aad7eb42ea095fb542def"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_021_Ex.npz",
-      "category": "simulation",
-      "size_bytes": 121126,
-      "sha256": "beb8f4c04d3ec267e511d7486ff35dd0ff30678a54791f901505b06e5d1444a1"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/line_021_trace_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 6576,
-      "sha256": "daa1748410c19a8d94914f6d33dc0c844a44c19219283aa65ddd42e6a07ff84c"
-    },
-    {
-      "relative_path": "simulation/results/global_20mm_reference/results_manifest.json",
-      "category": "simulation",
-      "size_bytes": 543,
-      "sha256": "a356c1cea3460a0afe898292b16bd29e8240a73e322bb34bd7addf25db9a930e"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/geometry_manifest.json",
-      "category": "simulation",
-      "size_bytes": 13746,
-      "sha256": "1542e61fa2039cba1547c187aa6f2a7cb84dc216c2af9738c626f9a27d3d4907"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_01_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 103646,
-      "sha256": "aa59831cf8094fc1785f7e6c95ef351b7a368abcd4ab39d6f33df5d0b53da0f0"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_02_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 111312,
-      "sha256": "406226f95d4d86a4107ddaf2164ef8a133f2a1c502d3cfc03266fcf74a7c4f44"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_03_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 111419,
-      "sha256": "ccf9d8c27360dabdfee9878bc5a4eb84efeabdc2e0b40ea7a439e74276e9b592"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_04_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109580,
-      "sha256": "62fb4cec77da0d30e40fb7da4997a972e8fb514b21a626bc8e42acc80035fd07"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_05_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 111342,
-      "sha256": "87e55c10b1d6d7f1f06475a8be6fd7b23d239867343aeb4f77182f9c2d4ced26"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_06_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 113403,
-      "sha256": "402d32249927e7196cefacf63d1a2391574f30a94d4e33c4a5bfba14214914dd"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_07_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 112265,
-      "sha256": "c46e09cb7de6f742a2f687262e7bef0510163befac92e2dee40d5beb050a1581"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_08_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109901,
-      "sha256": "1c031ac97eb1b001da1791cdebbfad14eb7f5ccf4b0da4416db2e8fd26de53f1"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_09_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109939,
-      "sha256": "9905a56820f2cea16990802c4d7ab9e9d64ea130811729ee5eab5bcdc1bd1f9f"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_10_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 112480,
-      "sha256": "4a7874321ca9fb8093ea92b9d28ef2367fadc494190d446ce40b0b2f002fb43f"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_11_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 111982,
-      "sha256": "dcee69102dcc6873200393878db57bfd311bf8f846c207fe63cab366eedccc5c"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_12_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 112512,
-      "sha256": "f374f78a39995ed8dca0d74aa750afe43651d8ab6c9239c7246b340d0fc41cdf"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_13_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109691,
-      "sha256": "3b271d4fbc3c20463d38b3207ad5a33421c277176503ef55af5ca5455fd4f700"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_14_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109491,
-      "sha256": "857439dab225ee13d4c09ffedbfdde5854ddf654ee4ae8e10845b596e8144ca1"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_15_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 115099,
-      "sha256": "0d3914c4644ea6b035db6f502f8ce676bb8432ec84efb02e2bc4ab9fe3074a2e"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_16_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109738,
-      "sha256": "be5c6ba6d4e8285378b2448de3ea8b8517f694796be1408c194949227ae094a4"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_17_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 114500,
-      "sha256": "8826e3ca13c938f78f0b47b23aec26a34cef0d54b1d565dd7e0dbe85f02d70bc"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_18_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 109741,
-      "sha256": "fcef3f795b82fbcf9684c86146cd210567489a777c6bb3079faec5a403d26edf"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_19_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 115428,
-      "sha256": "517f0755e68eb9e6b0c63159e9f912d04c315c5fc70683a6b8e1aa80a7c5a2fd"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_20_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 115756,
-      "sha256": "b86d5d15f603442e0b61ed8afd0842fb9d56713efb7320019259f25885af0872"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_21_geometry_section_latest.jpg",
-      "category": "simulation",
-      "size_bytes": 103805,
-      "sha256": "253d2cc5eed74fafd83341127e4be7bb9fd8667136b8baddcc492975a585a9d7"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_3d_overview/latest_model_3d_21_slices.png",
-      "category": "simulation",
-      "size_bytes": 858190,
-      "sha256": "590a758f3b8a7f9898b621b14490cd92e4430b61c0f7b0358081c50d76f23a66"
-    },
-    {
-      "relative_path": "simulation/results/latest_model_3d_overview/overview_manifest.json",
-      "category": "simulation",
-      "size_bytes": 779,
-      "sha256": "8903dc8bd2af4a2f8912ca0056dc5306d828fb10071224a980d8dfb15581c28f"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_components.npz",
-      "category": "simulation",
-      "size_bytes": 8782338,
-      "sha256": "36741c13d7a162b58c5a32903987adc132dea848f07451d606af2c2620567bbe"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Esynthetic.jpg",
-      "category": "simulation",
-      "size_bytes": 182114,
-      "sha256": "d45f5ce6e4670a4cf800f9b65ee9e905bc8165f40713930e6c4afb1b8ac4ea1e"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 248820,
-      "sha256": "6bf9c754cfb3120994549014ca423bdb27ff3506d980b4c20fc691e69cadb408"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 275408,
-      "sha256": "71fcfd14e2056b07ace9954208b400813470b944c12cb2d597946358049ea6e1"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 226166,
-      "sha256": "4daeec3dd2dfe6e0f9c58d2a3a05f808c9a59564ebdd3c68ce0db2b27c906ca2"
-    },
-    {
-      "relative_path": "simulation/results/line003_5mm_housing/results_manifest.json",
-      "category": "simulation",
-      "size_bytes": 536,
-      "sha256": "12a83b9ff5eefb40b74ee33e33c91d8cf2a88621cb2db06b5df485c00af3eae6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/geometry_manifest.json",
-      "category": "simulation",
-      "size_bytes": 16687,
-      "sha256": "e4b5afeca991cc01474b350c76a1b066879d75c67cccb72c70ffc0668b320394"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/line_coordinates.csv",
-      "category": "simulation",
-      "size_bytes": 856,
-      "sha256": "94a62d883643acb5e36c1d74cab90603c0ea123eea2eea65af08edef9037c845"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/overview_3d_vertical_lines.png",
-      "category": "simulation",
-      "size_bytes": 930868,
-      "sha256": "1660cad34a8b421492d8b6cd3d87b0e41dffa0ba34921393abfc650c25836bcb"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/overview_3d_vertical_manifest.json",
-      "category": "simulation",
-      "size_bytes": 1209,
-      "sha256": "122f03646a0a5117828485f2c1dbe560a03daa74245f80b83166008927b9b414"
     },
     {
       "relative_path": "simulation/results/global_10mm_fixed520/processed/fft_spectrum.jpg",
@@ -12624,6 +11169,390 @@
       "sha256": "23671077fc9f5101e07beaca1c2894a91d4ade0e66ee7808da184832e5cc7aa5"
     },
     {
+      "relative_path": "simulation/results/global_20mm_reference/line_001_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 188296,
+      "sha256": "8dba3d7f129f6cad797d145978c0a2ed8d7d8052f6927e820eadfe5db73a030f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_001_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 121582,
+      "sha256": "77f2ae64f1dc7066a6c44e3beb816db21dd9301fd5a0770116d22fb232134eb7"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_001_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "d244535569038595ae22ec9e6ace75474e3853b6fdbb0deddec7526171427315"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_002_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 198800,
+      "sha256": "a9c5dba097e18017af8099ee49c96f40badf5e7385e1ea454652f739cd34627c"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_002_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 125812,
+      "sha256": "df7c123770a03f769cb3a83c55d31a66f54d2015819fcfdea6b3f6a6d3e3b205"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_002_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "891dba7aae234c4017105b5449e3fcea66ec7acaa0ea866747c74d25e95ab139"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_003_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 193750,
+      "sha256": "e3180905526da6cb0842b94b5f3fe0b293d66380a2c8cacb380aa406f1b29b2f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_003_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 127831,
+      "sha256": "a5a32a220a289db53bbc730fdd2a7839ee57d1ea5d34d44037657a70380ec59c"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_003_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "becb36916848d440524fbba7ceb1c9e9fcb433a898ff1e30873078e8862f0cd4"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_004_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 191192,
+      "sha256": "a313767c99dc5a815ab20ba0a93f38c5ac3f2a63e07f5a69c88f092885951784"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_004_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 130000,
+      "sha256": "66f0b2da765eb499bdc99d4ca5bcef5ab4109a3d4ed018002c1ca8f9e4176465"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_004_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "7767d2b880f6a3bfb2a527d6518ce97646341d496790d46bd95a11ef48d74e5f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_005_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 195119,
+      "sha256": "36fe0422dfece4e0df4d1ae81438dfe4645352f873439448c354090c1a7d7b3b"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_005_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 130734,
+      "sha256": "bd0cdc11d54da7e8bd90dfa37cbad4f285d28b8d28a62886c82f60779ece8bd5"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_005_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "9b2f32c0c4b614c35cfe52199dbe023eff0312ce4c948c40b28643cf2014a170"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_006_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 192264,
+      "sha256": "73fbda4cbb1f00bc0b9461e70c3a49e0e1c3c54d9556eb28114a0e4ee1093e71"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_006_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 129263,
+      "sha256": "51cb4d232cc33737adf7b54b7958000231ba851b741c30ff13f8709a4f67f2e6"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_006_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "a689c00b3703c2116bffaee22a13deaa71688f736851a6ad7e2fb01165ffbec1"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_007_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194676,
+      "sha256": "929be9a816fb79ab452c27e6607518f85ec87233b9e2fff5ba317142dca78726"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_007_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 126848,
+      "sha256": "3afa114a7509bf2cbd3887e63eddd5d8b5b5a8c7b405e1ac48f55a6b6d02486b"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_007_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "51f2fb7a79812491e3dba804726856f7c837c21ba65c27985195314819afa2b8"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_008_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 195046,
+      "sha256": "4f7957c84da000dd0dcfc1ecb8ea628c973ad5a7499a6a6b8dce5000a8bb7e2c"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_008_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 124590,
+      "sha256": "e8699f065c244234e6027d0a2d9b5ae7ebf404804c5c7610c2118743a06d5c89"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_008_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "bb295c698ce46c5fc8146c8bcde1eef3777fdb6338db38cb9d7fb837367ad2bb"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_009_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194480,
+      "sha256": "0f2e174b17fbd336a85bd88c03cae2e6b2d1464acceaaf373fa03ca060d9fa94"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_009_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 125754,
+      "sha256": "967ee7bcf689cade8fc7dcd85e85feeac71d845c29772bd6e9a5dc4b0c257d47"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_009_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6425,
+      "sha256": "fd35ef4545638f4801d776049444816c425c9c377670729afc065456cbe063d3"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_010_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194732,
+      "sha256": "0a24a5d1731d3c860150d31bb60b2edd715dd71ad6edb7655780010ddf08098f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_010_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 128438,
+      "sha256": "55669310b914a50975beaa6f7ca5a6c38e6cac1aad51920e889d5fa591eaa14b"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_010_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "668c0d3d768986fba8c85c6fcb4b968efb3726ff17cfe154caeb116c6643341b"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_011_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 192099,
+      "sha256": "94707e611bee8e43adcf5c0d60ff21fcc2ea028e75446aa3e29d2383230b058d"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_011_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 130711,
+      "sha256": "a070d3762ffa90409709598cca0b1e0122b67da09c9f9b082170efa0d28091d8"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_011_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "0aca31da31e9b6148ea1b596839e39ced34172480d1e00e3f3fd705c13a8991a"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_012_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194495,
+      "sha256": "1d61a085841e018fd6f05cd4ad6772d3ffb68616f3f6ea77113abb52506e61a8"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_012_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 131537,
+      "sha256": "0fea4d9d98067755b982bcda39badf939a75b76e4867c91d022c6584bd1932f5"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_012_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "47aa34765dbb0b65d90ca36507903c893b8491cf952e2ef4257405d88bc67710"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_013_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194637,
+      "sha256": "f82f1d74b142ec69e97913845cbed6eaca664d02f1593b566667f4a0428317af"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_013_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 131313,
+      "sha256": "493612f9e2a208d2bfb9a1f29a493517da8a2829a8df3d7a07bedd4777fd83a1"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_013_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "4a36a031b1b8df84c8dd4e4f0a7db74a07399a31baf586c809d9de06f9ad4550"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_014_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194598,
+      "sha256": "33595c011a7963a99b748c15487c3cb09230ec436253564cd2b9a191a22b741d"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_014_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 131470,
+      "sha256": "f8994430f4e444d53bfa2904082bcc92543223cce0b28e02ddb6e681bf3d7a02"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_014_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "0b7658afe5bb1c2aca21746acec77fec2c5567e7723f3f8b25f92a5d5e990f29"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_015_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194797,
+      "sha256": "2c479d7dbffa6684f00d3ccc74d3c20f88c78780b6f45dac675b1ebaf33d9596"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_015_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 131762,
+      "sha256": "3cde6c03bd69bd5b4894e3f54acfc2441ee59daaea5c35a774e89c3fd8af75b2"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_015_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "936468193c9ad3127afa4d01fb3236adff942694d17d1e6ecdaf27125a35756f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_016_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 192448,
+      "sha256": "41a24938c86c799a96689320492ffd643fc149db421548a518bdc0e47e59567d"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_016_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 131603,
+      "sha256": "2ac1f3f0b5527b0fa0d6129b6028a01df968e94131a1b3cb9ab0ecbb63d4a91f"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_016_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "205d919a455366b86edc1fe41e52ebd6cfcb78ca93bda8b4e5b8edf80bbece5d"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_017_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 194802,
+      "sha256": "b1764f6b7dc3fe0a22d04de784e846fa6c8ee7c7ff73249bb4b8de5ad7921f73"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_017_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 129929,
+      "sha256": "a270a04771daaca7186a804e9a43119455294b819bef1ac5230320bb293457cd"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_017_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "def3ecc93a72642d8eb7e0a6fde579b97554b1f49f1471c1601a06d28adf7673"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_018_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 190553,
+      "sha256": "18daf94e4592c429f58c4507c5318115ea5c77ddc3340f3a6a024785d1cc4777"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_018_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 127593,
+      "sha256": "760496d35482a91044bb1772d9ab1334bf6fa52cb0b8a193e237e9a0ac86d90a"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_018_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "a6e0a80296de9b0afdd55f6c20fabcba5005f9c893270b468377e4e7c1926961"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_019_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 193503,
+      "sha256": "5c0236e382616612e3c910d2371739281c34261e136c66e5b5cc62fdf14b2e46"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_019_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 124944,
+      "sha256": "37e417576e2ec83d9a9991be532df7597b5c3481367c872479ced284b8929368"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_019_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "d4737fcec832e90c443e59ec2702ebefadca9f8487bf90c50869674089ecb740"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_020_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 200627,
+      "sha256": "dc3a71b934e26aef262a2b7a0710204c687ed1daacd1d151243139f6d83bbbce"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_020_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 122385,
+      "sha256": "88008f3a05f29d8e040fb29a8b6cedbce99bf31e2cfc59aeb8a390a8848da434"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_020_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "115460bef17c62a23c41da085057ca5d01c0853e3c51d18b17065a285bc5ed59"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_021_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 186339,
+      "sha256": "338482909e0a489f55b3a18aa82e037f4da63b22a05aad7eb42ea095fb542def"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_021_Ex.npz",
+      "category": "simulation",
+      "size_bytes": 121126,
+      "sha256": "beb8f4c04d3ec267e511d7486ff35dd0ff30678a54791f901505b06e5d1444a1"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/line_021_trace_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 6576,
+      "sha256": "daa1748410c19a8d94914f6d33dc0c844a44c19219283aa65ddd42e6a07ff84c"
+    },
+    {
+      "relative_path": "simulation/results/global_20mm_reference/results_manifest.json",
+      "category": "simulation",
+      "size_bytes": 543,
+      "sha256": "a356c1cea3460a0afe898292b16bd29e8240a73e322bb34bd7addf25db9a930e"
+    },
+    {
       "relative_path": "simulation/results/global_20mm_reference/processed/fft_spectrum.jpg",
       "category": "simulation",
       "size_bytes": 145576,
@@ -14406,28 +13335,208 @@
       "sha256": "f41e226d31efe37a05c003bf3a6b9c0738b8cff5f3ea0005ee422ba0bbc27d7d"
     },
     {
-      "relative_path": "simulation/results/latest_dynamic_preview/line_001/line_001_components.npz",
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/geometry_manifest.json",
       "category": "simulation",
-      "size_bytes": 4156958,
-      "sha256": "24b5919bdd75a8f9a7d921f02bf9d80bb482f8205656b284f955576da07ed2e4"
+      "size_bytes": 13746,
+      "sha256": "1542e61fa2039cba1547c187aa6f2a7cb84dc216c2af9738c626f9a27d3d4907"
     },
     {
-      "relative_path": "simulation/results/latest_dynamic_preview/line_001/line_001_trace_coordinates.csv",
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_01_geometry_section_latest.jpg",
       "category": "simulation",
-      "size_bytes": 24565,
-      "sha256": "ab7c95f00fa83826f237e436a7f1165771bae9fe851a6c3ba923e4530d08b9c6"
+      "size_bytes": 103646,
+      "sha256": "aa59831cf8094fc1785f7e6c95ef351b7a368abcd4ab39d6f33df5d0b53da0f0"
     },
     {
-      "relative_path": "simulation/results/latest_dynamic_preview/line_001/synthetic_amplitude.npz",
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_02_geometry_section_latest.jpg",
       "category": "simulation",
-      "size_bytes": 5857189,
-      "sha256": "8e41637a7ea877279893a23d98c36a924878671336a68c743a07dbcfcfc00afc"
+      "size_bytes": 111312,
+      "sha256": "406226f95d4d86a4107ddaf2164ef8a133f2a1c502d3cfc03266fcf74a7c4f44"
     },
     {
-      "relative_path": "simulation/results/latest_dynamic_preview/line_001/synthetic_amplitude_late_gain_5_8ns.jpg",
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_03_geometry_section_latest.jpg",
       "category": "simulation",
-      "size_bytes": 307940,
-      "sha256": "bcd6996d926e12de2c58e7db752fadaa99f72f4824866c7798d58472f75cf72e"
+      "size_bytes": 111419,
+      "sha256": "ccf9d8c27360dabdfee9878bc5a4eb84efeabdc2e0b40ea7a439e74276e9b592"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_04_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109580,
+      "sha256": "62fb4cec77da0d30e40fb7da4997a972e8fb514b21a626bc8e42acc80035fd07"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_05_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 111342,
+      "sha256": "87e55c10b1d6d7f1f06475a8be6fd7b23d239867343aeb4f77182f9c2d4ced26"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_06_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 113403,
+      "sha256": "402d32249927e7196cefacf63d1a2391574f30a94d4e33c4a5bfba14214914dd"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_07_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 112265,
+      "sha256": "c46e09cb7de6f742a2f687262e7bef0510163befac92e2dee40d5beb050a1581"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_08_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109901,
+      "sha256": "1c031ac97eb1b001da1791cdebbfad14eb7f5ccf4b0da4416db2e8fd26de53f1"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_09_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109939,
+      "sha256": "9905a56820f2cea16990802c4d7ab9e9d64ea130811729ee5eab5bcdc1bd1f9f"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_10_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 112480,
+      "sha256": "4a7874321ca9fb8093ea92b9d28ef2367fadc494190d446ce40b0b2f002fb43f"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_11_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 111982,
+      "sha256": "dcee69102dcc6873200393878db57bfd311bf8f846c207fe63cab366eedccc5c"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_12_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 112512,
+      "sha256": "f374f78a39995ed8dca0d74aa750afe43651d8ab6c9239c7246b340d0fc41cdf"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_13_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109691,
+      "sha256": "3b271d4fbc3c20463d38b3207ad5a33421c277176503ef55af5ca5455fd4f700"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_14_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109491,
+      "sha256": "857439dab225ee13d4c09ffedbfdde5854ddf654ee4ae8e10845b596e8144ca1"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_15_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 115099,
+      "sha256": "0d3914c4644ea6b035db6f502f8ce676bb8432ec84efb02e2bc4ab9fe3074a2e"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_16_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109738,
+      "sha256": "be5c6ba6d4e8285378b2448de3ea8b8517f694796be1408c194949227ae094a4"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_17_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 114500,
+      "sha256": "8826e3ca13c938f78f0b47b23aec26a34cef0d54b1d565dd7e0dbe85f02d70bc"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_18_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 109741,
+      "sha256": "fcef3f795b82fbcf9684c86146cd210567489a777c6bb3079faec5a403d26edf"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_19_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 115428,
+      "sha256": "517f0755e68eb9e6b0c63159e9f912d04c315c5fc70683a6b8e1aa80a7c5a2fd"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_20_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 115756,
+      "sha256": "b86d5d15f603442e0b61ed8afd0842fb9d56713efb7320019259f25885af0872"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_21_geometry_sections/line_21_geometry_section_latest.jpg",
+      "category": "simulation",
+      "size_bytes": 103805,
+      "sha256": "253d2cc5eed74fafd83341127e4be7bb9fd8667136b8baddcc492975a585a9d7"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_3d_overview/latest_model_3d_21_slices.png",
+      "category": "simulation",
+      "size_bytes": 858190,
+      "sha256": "590a758f3b8a7f9898b621b14490cd92e4430b61c0f7b0358081c50d76f23a66"
+    },
+    {
+      "relative_path": "simulation/results/latest_model_3d_overview/overview_manifest.json",
+      "category": "simulation",
+      "size_bytes": 779,
+      "sha256": "8903dc8bd2af4a2f8912ca0056dc5306d828fb10071224a980d8dfb15581c28f"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_components.npz",
+      "category": "simulation",
+      "size_bytes": 8782338,
+      "sha256": "36741c13d7a162b58c5a32903987adc132dea848f07451d606af2c2620567bbe"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Esynthetic.jpg",
+      "category": "simulation",
+      "size_bytes": 182114,
+      "sha256": "d45f5ce6e4670a4cf800f9b65ee9e905bc8165f40713930e6c4afb1b8ac4ea1e"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ex.jpg",
+      "category": "simulation",
+      "size_bytes": 248820,
+      "sha256": "6bf9c754cfb3120994549014ca423bdb27ff3506d980b4c20fc691e69cadb408"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ey.jpg",
+      "category": "simulation",
+      "size_bytes": 275408,
+      "sha256": "71fcfd14e2056b07ace9954208b400813470b944c12cb2d597946358049ea6e1"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/line003_5mm_housing_Ez.jpg",
+      "category": "simulation",
+      "size_bytes": 226166,
+      "sha256": "4daeec3dd2dfe6e0f9c58d2a3a05f808c9a59564ebdd3c68ce0db2b27c906ca2"
+    },
+    {
+      "relative_path": "simulation/results/line003_5mm_housing/results_manifest.json",
+      "category": "simulation",
+      "size_bytes": 536,
+      "sha256": "12a83b9ff5eefb40b74ee33e33c91d8cf2a88621cb2db06b5df485c00af3eae6"
+    },
+    {
+      "relative_path": "simulation/results/竖向测线/geometry_manifest.json",
+      "category": "simulation",
+      "size_bytes": 16687,
+      "sha256": "e4b5afeca991cc01474b350c76a1b066879d75c67cccb72c70ffc0668b320394"
+    },
+    {
+      "relative_path": "simulation/results/竖向测线/line_coordinates.csv",
+      "category": "simulation",
+      "size_bytes": 856,
+      "sha256": "94a62d883643acb5e36c1d74cab90603c0ea123eea2eea65af08edef9037c845"
+    },
+    {
+      "relative_path": "simulation/results/竖向测线/overview_3d_vertical_lines.png",
+      "category": "simulation",
+      "size_bytes": 930868,
+      "sha256": "1660cad34a8b421492d8b6cd3d87b0e41dffa0ba34921393abfc650c25836bcb"
+    },
+    {
+      "relative_path": "simulation/results/竖向测线/overview_3d_vertical_manifest.json",
+      "category": "simulation",
+      "size_bytes": 1209,
+      "sha256": "122f03646a0a5117828485f2c1dbe560a03daa74245f80b83166008927b9b414"
     },
     {
       "relative_path": "simulation/results/竖向测线/c_scan/cscan_manifest.json",
@@ -14652,36 +13761,6 @@
       "sha256": "8618e83a2e4fbf4d05a52d53f7cd9c2559b5516e2a54b8539a0fa224717c15cb"
     },
     {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/geometry_snapshot.json",
-      "category": "simulation",
-      "size_bytes": 10983,
-      "sha256": "312a83840b41b109a79f99949e74bd8ecbace81b8558a52dffb42600896d4d05"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/overview_30_lines.jpg",
-      "category": "simulation",
-      "size_bytes": 6550597,
-      "sha256": "18dfc5715626c34ec8c478b387d28797c80bac9329d24c7d0a67b0e37691ddd7"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/processing_manifest.json",
-      "category": "simulation",
-      "size_bytes": 16246,
-      "sha256": "7d5542316cad9664abd040b6f0ea68c123c20b968b108290a79680d32095784c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/qa_report.json",
-      "category": "simulation",
-      "size_bytes": 1695,
-      "sha256": "d0985c8f525c842f09494a5c1bae40e23220919dc4402b3287efd51512a36acd"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/V18_preview.png",
-      "category": "simulation",
-      "size_bytes": 675257,
-      "sha256": "9af63ac96e178bb65a6823effd3dba6a22dace053279275fde6229655a4d4474"
-    },
-    {
       "relative_path": "simulation/results/竖向测线/radar_profiles/line_01_components.npz",
       "category": "simulation",
       "size_bytes": 1516109,
@@ -14868,1086 +13947,6 @@
       "sha256": "5455b67b2142e9643fe355f37d278c58a5cfa9f99439651f3477971fcd7d27ff"
     },
     {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V01_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1106500,
-      "sha256": "a6010c554b38ac3cca0e293eb9b64d30e2fc1f2e13ceaa79afa153f249529e4a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V02_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1097240,
-      "sha256": "648d2f33259faffe241e8fb7bb7fb1bfa1747e8368bcffb19733002ed5b21805"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V03_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1068850,
-      "sha256": "c47ff70789bf8b50a2d19285fd79f7ddaed2f0ddc4d66d35f75ff63cbfd14bf7"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V04_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1075328,
-      "sha256": "99ffc411fcd25a094c7ea2374d6274de1113379c5cfc81c336f1b8d37f39fd23"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V05_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1074897,
-      "sha256": "a1cb3cea2802f00330f16d0b88fb434e685750a7e90e228b1f9b392e079baca9"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V06_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1052270,
-      "sha256": "4ba2b888faea2f6a2997356a436f28cd918eb5bed98618b5b2405efcac4f4bd0"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V07_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1096920,
-      "sha256": "82e1356276d9752cc299f7f7facf6ea1b37c1b13252059b0532140efb489f4b9"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V08_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1099289,
-      "sha256": "2ccc90960c98b39e115b8845f7f35362b458adb81a6546899a1f0cedb0977dfc"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V09_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1081788,
-      "sha256": "5b32f72e34fdca40f466316272288205d2692ed738663f3f928091197d1a776a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V10_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1087918,
-      "sha256": "9623c03a15022dda8d6c342b67fe580a3ef5795402a75b6c60a6e9a7ed5b8389"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V11_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1065341,
-      "sha256": "a2c3ad1ec204ce9e331c6d3273780d9344cd09b04da575cdf4bcac64b4db7f8f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V12_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1086009,
-      "sha256": "d1a0a00585eaa2b8bb862fb43494acd8443148a9fa9d55d3edfbed1dcc54743e"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V13_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1084183,
-      "sha256": "be8bb665bec22c888875b43d8d5452f72d31310be4db007a9e04d3f01531bcc3"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V14_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1065674,
-      "sha256": "53a88ef4669b31690368cbee21118f668ee4145be217d64318435aa1cf255403"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V15_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1067040,
-      "sha256": "4a4675ae703182eb34e067982aa5d08f6de31a882814a766819c00f7ac34d031"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V16_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1049027,
-      "sha256": "6c0e718e2d487c0c96c761784a12e3d309454cab363903eff7874712f00e41b6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V17_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1077473,
-      "sha256": "266f324cacaac097d81b863de37dac7710e07c9169cf624738838f19b6a5dbfd"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V18_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1074666,
-      "sha256": "69b8aa416df723d7a4faa89092f6c8ac866c64b0101da982b81c2382953a98c6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V19_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1078198,
-      "sha256": "1bc3ff64904b9509687f36ce5564d6de7c37e4e6a395ad4ec84b6214dd105b4f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V20_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1088120,
-      "sha256": "06eaacd0a6179e710a7cfcca81a187fff973e82486690e621420957fa3976dca"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V21_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1066845,
-      "sha256": "4fc4930631565f2c7afe8360196d4ba1bd99c0cb9ec1b14a11cbc1da640e5fb1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V22_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1081321,
-      "sha256": "0ba14a7e95861e821fcba7956f7ce1c8d801c55d4c6c1efdb17ad20cb35f1ccf"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V23_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1071075,
-      "sha256": "704e020679284c98f2585a01b4ce6aaaa91e42fbc0c46c187e1234a04ee91be6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V24_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1066510,
-      "sha256": "e8fa2ced1d3d2fa60dffd3708f20420eae7593e1827099e59b6b43683a100c45"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V25_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1068279,
-      "sha256": "2595106d57670673da8c49ffbaca11b1e6500703f4c1455cf16a057d65c44af6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V26_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1049414,
-      "sha256": "066b296fdfbcdcf570995ad7034414aae0399c5d8eb3a328a1c2c644a714ad46"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V27_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1078087,
-      "sha256": "016a19485defa6d43ebe726915206a030b0013b13df964924f1ab8233be8c8f6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V28_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1080394,
-      "sha256": "fbe19ae6efdbf76267ab9aa1e7957a699b32da3c3d553f5070222f5f0be9c98b"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V29_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1093845,
-      "sha256": "16ff7f4ed777ed84e3833584fc1a794cfab3108e2d54c80a77a3bfbd71bf4ffa"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/comparison/V30_grayscale.jpg",
-      "category": "simulation",
-      "size_bytes": 1141104,
-      "sha256": "1744971508cea6b53676d84fb9d644dda9f184bbd41823e5e1991f7393840d26"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V01_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 277209,
-      "sha256": "6dcbb356c10d9646b5eafcbacdf1bfda11a054cff40dfd938157d440607d874d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V01_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 195469,
-      "sha256": "6dcc99c602e0f9de3de9437b80890c7923d2a70fe1e958f6ef4b627a2e3950a1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V01_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 226162,
-      "sha256": "19ef26d5dc99d81167bfa2e9f6cadfc27b4486ba06ddce38ae39bb7c3261f577"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V01_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 221587,
-      "sha256": "7138ced2d13c6c4fb6fc9a5a8d6cbfd958b635667f3fa569cb718369e62dc879"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V01_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 209413,
-      "sha256": "2c99f46a34daa914b901b35071936a8328aef4a8321260e65e3328d3215f5777"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V02_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 252584,
-      "sha256": "708610fa8b020e5292f5b0d7490b6528519a6b7b111d1d913f1295078a191174"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V02_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 180190,
-      "sha256": "0093e558d81c4d4ee4f7f9a8d8fc389140e845120e60b31e3dd147b748be1b6d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V02_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 207779,
-      "sha256": "ed4af1bab073375d44e079bf3c0fe896ae9ceda31594082cb6305a86cfce9d05"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V02_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 247488,
-      "sha256": "6be7975ff27d21d6855368eeceb56b1b084b5e8fb4853673e4b42d4b566970cd"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V02_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 240643,
-      "sha256": "b427a48d221473335d4b0fee3d526b19184007aad75a55ec82975c3f9987fcaa"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V03_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 261955,
-      "sha256": "51e60aa177f564d74515769ae2fa4c9bac0d20c8b411fcf98d29746fdcce174e"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V03_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173624,
-      "sha256": "9284c4df8bfe8efad847d6a0d279ee293326b1a73fe105c58e2f6899824bf5d8"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V03_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 216648,
-      "sha256": "0d3972ae0ee1b26c07344e02bd246de706df89207251fb547ce51b1c4078c21c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V03_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 229181,
-      "sha256": "e57fe38d22a021d90e871efeafcd6e9418b6414325478e70fb55200a3bcf298f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V03_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 217830,
-      "sha256": "35249d42b76f1fdeaa2e533263bdaa99a7a4c5b5adfc591f3c1389c112a19315"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V04_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 273238,
-      "sha256": "37781b8df3c2cfc1e071d68179f8c28535ad87e010f526c33b9d2f560ab033ed"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V04_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 175298,
-      "sha256": "6228de5a3c3ee1101d8bae7da15598d4b4eba409b34458c9b7ef9552ec29a246"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V04_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 224061,
-      "sha256": "c7d579b48584687d9432e68f8771ff9fabc5000e235dbfc3d8799f7d1d3f4595"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V04_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 215127,
-      "sha256": "da14ddf9ba15b90d7ac8725d26ef1b9b20b335ccb37a373c5026d310ad42b263"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V04_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 214801,
-      "sha256": "6d3b5ef59b34274864d7e6546545dbbec8941b6fa29f1f996f46ea152c725305"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V05_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 269471,
-      "sha256": "0f3b35a29c4db1646f237e256b3da6e37227adee4a56235a7bf93bd393b4d4f1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V05_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173805,
-      "sha256": "24b5422d3bb8907a308bab76fb8888ff6e18b401606f28fc56c73c1419927e56"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V05_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 221657,
-      "sha256": "8f2da90af4fe343894bb8d1e3c45872aedc6932552e69534f47290bdd313aed9"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V05_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 218281,
-      "sha256": "7fcbb3f2b92602877f5f1a54abd659de2f8af6dc0682836f9207c8aee8920603"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V05_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 218149,
-      "sha256": "7e76cf0d4f6c008ca68ce03bbb439e8d2015c2d9a69d6075cf28d96a1b8a4c7b"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V06_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 268651,
-      "sha256": "d7e6b9f907bdccbedb21a2a1df254d3e28d54890b90885c9b73c39dde0ad7003"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V06_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173267,
-      "sha256": "0513a607691c020965060420a25f473be25ca8752676d65ce42a6b53d0100b90"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V06_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 220420,
-      "sha256": "7f1aac8ebadb39f3c5b19feb21d0a4c09fc9613358cad02bafaa9b7b3579b530"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V06_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 210733,
-      "sha256": "1a98af6b418c6ab6269f3e237b71df76e8a248e00a0e5e44348b5ade8641f3cc"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V06_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 208149,
-      "sha256": "3e65eae9b139e43d2bab3623ba221a110e35ae2a0d7e589fd200e1e956981710"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V07_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 274759,
-      "sha256": "5e442cd5012de415e26fc9c89efc7c31ee4bff0739d393e363165a0afe6bb0c1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V07_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 175760,
-      "sha256": "dd1fa02275d90b12d35fb06b3bb5e058a7561a7e4d6509dfae5eccbc5b2397c8"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V07_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 226362,
-      "sha256": "e1d8019b8be60cc6bedadf8959e76b2fd22ae8caf45a0e47cf8cc4be363e7993"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V07_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 224449,
-      "sha256": "ddb7fcdffb56c1e624f6e8834e192fc3405f48227d86d3e5f705edea37976853"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V07_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 221879,
-      "sha256": "4b45ab2c7fe472c2bc4868537c7709793525486dbf00da24dc88f304f6065621"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V08_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 278557,
-      "sha256": "446755fb00ee9f8be309ba7b1dbd4e3207827ef718586b96d433ce877767b617"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V08_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 177362,
-      "sha256": "a6fc4e4e47c221760ddeebb83d018069e94bb74dd199f0e52c8990717fea11ce"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V08_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 228755,
-      "sha256": "106f7da33095fb2d9c27a4605129be00ce7f37d1fc40ac9a3cc89f2e9494c367"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V08_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 221716,
-      "sha256": "b304154b4ba69d004902742842a777c734e62b42b0e20538a7c2294c11f843d6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V08_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 218838,
-      "sha256": "c52c50ce56a44dd95756b696acf1f0bc0e232f42c2a26f4003385c1090ad8d23"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V09_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 261245,
-      "sha256": "23fdf6c011c3adb518d94d8340bbbe6f45aec684d9b931b5b93a4a91c307d002"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V09_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174624,
-      "sha256": "adc074fa465682087f859e5374c3c66801d6058a55c3f685d1112430c536ebd0"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V09_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 215851,
-      "sha256": "f46fbdd71b24bb3a1a351a12de066582c6893206246d759ca06070113535c6dd"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V09_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 231609,
-      "sha256": "42ebfda321b3be52cb2db5b367a9c40fbcf5e52565d58d5cb7bca85a44b2f27a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V09_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 222441,
-      "sha256": "dd01408f15447465bfac21d534dfa6b830d438d5ea280efdb2502b1fa2472918"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V10_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 251026,
-      "sha256": "6565550bc9481e33eae1c9ee91470a25cf8070f117ac9dfa59a362380515b84c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V10_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 180877,
-      "sha256": "2aff46b5c029d29a223c5c1ab890ea547f2c19205507486953fd218f90b9da5f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V10_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 206579,
-      "sha256": "7f88bd5c04d004c6bd075e0c45d6870013fd3b14caa14fd8868d13dfe4ae6151"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V10_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 244945,
-      "sha256": "e4f01d02f5e0c7ba174fd68ec75f9eaa2bd6c46a9d96dc07bd011987f015a500"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V10_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 234406,
-      "sha256": "196f03e1868f9d629c81512a921e781c4306527d0c7f9ab6b7564aae0fe945b3"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V11_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 270691,
-      "sha256": "901ff2116182b0e292d94ea5d0abc8fc7243444e731ca89e2d230dfc75b7385c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V11_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 193773,
-      "sha256": "d6f3bb3e37aaa9cd3d17b0d45a5652ff435847f9ff971eba7215aefc50d33a98"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V11_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 221492,
-      "sha256": "e1e8e1a12ea6df26d4e1ae66d689f60979d3ca33ff6d367545ca486ca4891531"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V11_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 204252,
-      "sha256": "a8f51a5a5d4fa9f0ed0198bf7a069d8aaf946be92e6e263f57c0a92ecaba3659"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V11_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 197557,
-      "sha256": "823cee661d4850348f58dfacc24bc9a309be50a6c92ea64efe5ec247ada2ac89"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V12_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 250489,
-      "sha256": "c8527f0c69d41c2461a845c3e462c1248b45d73efd30e975360c1920e8daa3b6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V12_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174971,
-      "sha256": "fa808f13e9f8fa1b9a013278f2d243d538a37ed232a8f46f77003dc1621a1bca"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V12_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 207546,
-      "sha256": "a74afb531a9f04a00915baa9e0388f4ba145d44d2b10d1dc5702ecaf48c912c5"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V12_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 245266,
-      "sha256": "b68fad1f7b042364904ef9d4f733e7ee85e2ae84c60956439771b2f40e24b311"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V12_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 235966,
-      "sha256": "7882d4e7ce5505be0f15e0c2bef008a645d5551152664d21ebb58b66dd19f204"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V13_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 264263,
-      "sha256": "2986b00412d45c65f47f083a75cea5e8010ba758d3d854bf7acc7f5243081430"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V13_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174624,
-      "sha256": "5dce74e1efc95739d81e904326af8fbf7718aeb90bce51589b1c8e4b27f6a89f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V13_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 218717,
-      "sha256": "3c9a2ce1c334a86209a772a423632864a185ed267e9a149fa7c38967120a4142"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V13_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 231618,
-      "sha256": "eaff0ddae53b57b967ac050f67732cee27d6c8d775ade399dace2de6f2c1af19"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V13_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 218249,
-      "sha256": "15a474df85eb441ac7abdbb48dc73574f9d083225253a28718f5b534ecde5663"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V14_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 263640,
-      "sha256": "2d7ea62ec5f9b491f4449debc563aa1d20b992401c6b9ed7a06450a12134f7d9"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V14_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173072,
-      "sha256": "2661e2db9118222be73b1c447672cb303d5530a6fe73d2eef24cf8faa50e1f77"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V14_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 218241,
-      "sha256": "fdc3b26513d91aa33906f1954ffb872f492f088bea0e4f33a1445150ab9b9264"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V14_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 221013,
-      "sha256": "d1a437a0a4c6dbc33a9b58342d740b50d761fe90a45d308cfac485338d864db2"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V14_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 212363,
-      "sha256": "f721a287b5b2f4cd3892bc739a52d9b92fe931539c8e274ee47b9fb873ddec7f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V15_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 265351,
-      "sha256": "2cf524058be3c6811249e7c57e8d50034c08ebce8163f8ea7b9cf0930b1ca40c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V15_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 172541,
-      "sha256": "7873a7b339318e521c934ded3a2e9d678ee4b558095c483ba08afe707f6033c4"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V15_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 219572,
-      "sha256": "93bd22f170b93be79261a961ef1bc7e55ebd24db58d103092b40da64d693d940"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V15_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 221863,
-      "sha256": "93688f83e77db92796d3b1870f0b16b9746b018c6a254a734ff5afb08ca5035b"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V15_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 212373,
-      "sha256": "1aadaea7f8a10872c890cf4920acd38c8292ee0bd47e8aa049eb24cd7d5ae801"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V16_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 267723,
-      "sha256": "b4e1a0eb8713cb785073109efaa022b41a8f68fe54ebff30136ee1f6d29e4913"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V16_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 172976,
-      "sha256": "031752974f9af54cbe66bd4edf0ab2f40a8bfd0d1aaca513eb7d4930e01ac72a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V16_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 219683,
-      "sha256": "60526fbea06bbc8e90f5f848b191444b1812b6c5485997add8564931aefe2534"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V16_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 212555,
-      "sha256": "bf053aaadbce3d8b0264d50ea82933b6741a7b4cc00d8fae8de6d037c57cc04d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V16_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 200079,
-      "sha256": "931eed07c738133466975486e751b0c2882ba2ab6a31a5545c501667accc1fc7"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V17_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 265577,
-      "sha256": "ceffc33db09d7f346e4421460683c1dd043f070781f97e146f618c8abefc613d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V17_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 172502,
-      "sha256": "4972fa7ccc2cdaf2fec257a0e68dd4b4980b1752720754b635deb693c3891ada"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V17_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 219542,
-      "sha256": "120d110733a54351d48d626f3bf516901b639a05be5f713293a48db6cf9c296a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V17_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 225958,
-      "sha256": "1bb0209de7c8d233d561aee3c85206bd07fc48b420d1d9b91c5c88bfb957b372"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V17_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 217816,
-      "sha256": "8acfb4a7243bb3e9a75bcb3c3f064f5331276929a11cddffdde8d4e8de4b8cb1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V18_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 263786,
-      "sha256": "c4feaeb247c2fa4f4420f9956fe5296226f82d63e10a85ee1dc577e2abe63c6e"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V18_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174040,
-      "sha256": "d5a06d0ac60e1a583c2874ef5b362f664145065e201c3a6c49f92b68260ab7e0"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V18_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 217694,
-      "sha256": "3ee7473008ee28749b3276f0b1a5a8edd8ce9c0d38c6bd20d6f6d377ad27861f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V18_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 225813,
-      "sha256": "08d793046b1423482a1666dac0794275605ab51a9539ea817c2675900b0d67c6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V18_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 216140,
-      "sha256": "9abdc42ee16f5973b0b0f637aca138a1daa4a8b82332314967d2e6ce5913860c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V19_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 257896,
-      "sha256": "00872420c0b827374d17418ab30abdf86d59e4b84dff083bca21106d67beec63"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V19_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173857,
-      "sha256": "116382a3d4ef983e3fc36fbec73ece769c304d2c6a629fab606a2328143af793"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V19_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 213368,
-      "sha256": "2f1300ec3f263ca9a3ec7e10df64501faac113be8f1a9fef86883d27bfd08378"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V19_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 236264,
-      "sha256": "f7f02b67b2d7462c4efc407f7b44ac605a3339bc7cb630036731894e55df8858"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V19_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 220761,
-      "sha256": "7be39a6aaa3fe76a42d4c3e4ed3a8beadef48d6e64208af6dedecb4771b86835"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V20_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 248308,
-      "sha256": "65547f2e0a5fc64e0d82a69ed39e37bd0035c21953c948f0022ed89885e05286"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V20_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 180528,
-      "sha256": "cd938910f6fd31b43229c6051d60313161658c2a0abff51f9585d9a645899481"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V20_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 205642,
-      "sha256": "acd2ce450a5d1b7bd3295bddcdfab34309682818f0c628d570931870870559d7"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V20_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 247645,
-      "sha256": "50b0199fc1d6bf0acd8d7623d956acb575b0b522f2f17ecbdb9b3076b17b96f1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V20_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 236620,
-      "sha256": "20903a445f98a804ef4a3346af3e25cb2031bda6df98176a608b7a555c86a031"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V21_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 271169,
-      "sha256": "c1379c0fb8f975571f44f49e7ab0b06246083bbb9ae3dd75c9d9940e5d8969ae"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V21_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 195281,
-      "sha256": "64dede3db4e70fba08aa47514848c5b076e0c0d58d1b167e776c5fa7623c0a31"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V21_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 222180,
-      "sha256": "bb61ee72d4c6826c25c5fba92d1f3ac5cd54e85ccd3d7e73ebe06d859d3588ef"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V21_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 207906,
-      "sha256": "105c11baad10b1168be8dc751f0247af227e992965bf735d6bd40ad12515d160"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V21_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 191745,
-      "sha256": "8ca513c378969ab4e651164e0ec5046076b4e761a77aa75496c0e18857430a95"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V22_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 249242,
-      "sha256": "0e742f2135769f63fa35d03cfdc0a6242f4918ec7da0c6b0b41fb498a22e62e6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V22_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 175256,
-      "sha256": "6bb9238432118b5563aff2e6d35213d5bf0b497ae82d2d63aec88bc828c17be1"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V22_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 205925,
-      "sha256": "44d4d68ac34b58f55aed527d36ab29eb1ddb3e37a21473c02570e2e118023d45"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V22_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 245993,
-      "sha256": "068dd4ce426732c516e936755db2920149f68187ca396ed783bdfe048ae33acd"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V22_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 236005,
-      "sha256": "f9f17db7465996658c0f6fcdea7887e4667c3fb56bda1aeb1de792206caf8503"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V23_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 262195,
-      "sha256": "1e31db482a239932e88263dd68f5d1df7957d9f183731e50d6793a3f38110060"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V23_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174663,
-      "sha256": "73b67b42ee9884910105c4a52bb2604432a8fae879d8c7717f54c69d78c7c461"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V23_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 216273,
-      "sha256": "db1f9af09d9e851c7b9fb928913717b93734bcc81339f586157ace1b00701809"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V23_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 229687,
-      "sha256": "62158ed1a7e909f1ccbd119fbd7d8be961bb4823870db56b1b3ba99f58d03d6d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V23_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 213856,
-      "sha256": "0db0b3610a03c76a2a961b9bcc035b440237729facdc0576c137756dbc919edf"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V24_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 263896,
-      "sha256": "ce66164680fe95d860a9d2feb3f85eb69feffcce0b89cfd3b91f1a79f290b17f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V24_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173681,
-      "sha256": "1e1f69121c66fc7cd481da146d5475a79606e6f2253954afcbce37108fd42e5c"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V24_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 218228,
-      "sha256": "e227a9af81ed4db2617012a14f3198ce234f75563ef98c0ce036cad9b08d2a34"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V24_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 222118,
-      "sha256": "c7ad313cbddd6e59e5729e237803eb80941861c6177325ac49ad170c2a831a67"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V24_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 213637,
-      "sha256": "6670936bd53e33f664c6dea20dbbe997b6ca27dbddde81217d68daa302d03a9b"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V25_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 265587,
-      "sha256": "2f47493af3dd3a4820c8c109f83a49d031f44fc718f01601ecc7751cd3179587"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V25_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 172488,
-      "sha256": "6438676f06878bcd0124b4132843c545820edaa69e8d593d79885da5c036412a"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V25_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 219592,
-      "sha256": "3dfb64f48d396b885bd6d54d110f7302bc9c6a3ad4959d0d270b886d9cdfb387"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V25_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 224151,
-      "sha256": "9c479bfacc6a1ba8564ccdb15064f0df1e44b2920fe7896a31d009845f24c1e5"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V25_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 212904,
-      "sha256": "b061a31de1525fc0ee1edcd84710b7a490c4b63a5e2f20ec7a7588181461ede6"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V26_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 269402,
-      "sha256": "79fd5993eedc6e4f80166e52a62baeacb4d71013e2dadde685e69a99c06b9f7f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V26_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173415,
-      "sha256": "c5b91474ba40a08bc9d430c221869a64723113c29f46ab2155f2aa0dfaca6394"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V26_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 220795,
-      "sha256": "320437f419969cb0cfe7079a7cba5187619aa285c04ccc288f9b1ff88331f755"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V26_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 212265,
-      "sha256": "be223b9705d2dc51188c5e564115498e1dc1158b3320c522d928e04420e467bb"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V26_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 199320,
-      "sha256": "47f7736db3cdadae0835e27d4b1215d72ff531a6302be42feb358ab1b4f3fc95"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V27_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 266515,
-      "sha256": "a8fce456365065ea7c232d1353424aebbda2be1b4fce49d36ad9177633e8c9bf"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V27_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 173333,
-      "sha256": "18264591c8b418709915df0f0271f732cc95a0243edc5d8f2e128a7684586409"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V27_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 220062,
-      "sha256": "b5b280385f2318f188e517e648a3b23ec7a5aa06741de386c0bc3a30979875d8"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V27_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 227475,
-      "sha256": "45dc463034254bbbb5e4965f3f20d9a10a3932fae9c0050511cd88c7644dd3b4"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V27_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 216153,
-      "sha256": "a2e71728697d2c5c594995b9c40f31c1a0e38a7025e952160c6ae92efa66d2cb"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V28_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 265689,
-      "sha256": "853ad77987797077c5ec97c9858a86365e8eae6396dc4ec5bcc5f7ccce90528e"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V28_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 174290,
-      "sha256": "a70197615830cd82898a0dd0e22bd6765817f50383ea2fa2fa0a9a80f701557d"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V28_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 219909,
-      "sha256": "f3fada0da1f0f9bda814952c128bc5f5985328e2b2625830c87c038461424e47"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V28_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 226657,
-      "sha256": "003e1c8fc8ba3d34299cd3b20a7336fa6dc111da2816e403a374de1c0a4d2c40"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V28_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 217070,
-      "sha256": "5bdc3ab4b49f45707285bbfa3f910345d208602cec8f852b00a08753a88a11f7"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V29_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 262234,
-      "sha256": "ff48b954b93b4879d9f84093211e17678cf1f47821ae8ed8f94f9db28a706c7f"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V29_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 175061,
-      "sha256": "cde71bdd883edd413b6af4b1d4ea358142f3fe7e7a1b7bbaa6f2e57758c1a4f2"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V29_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 216811,
-      "sha256": "aa919a219d2dcb920cb2832dcb61ecff57197a8df427fd6b38362143eaa67806"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V29_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 242792,
-      "sha256": "1a46e4b8577f179b97eeead4cab31c6844e3f33f8fc4844faf554ac90a5cade3"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V29_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 223097,
-      "sha256": "1d7791c1ed99904212add667d8a4d760b67b8a9b8e3b8520a76cf3588674fd06"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V30_Esynthetic_processed.jpg",
-      "category": "simulation",
-      "size_bytes": 258285,
-      "sha256": "f0830048678ec343c76b81f3c7694377e12b53eff3d2528f9592c0c84de02383"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V30_Esynthetic_reference.jpg",
-      "category": "simulation",
-      "size_bytes": 185675,
-      "sha256": "be25fc2ff78a98f53d71e04e6b4b43888c4ec03815798031d0fbf8a556ff07ba"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V30_Ex.jpg",
-      "category": "simulation",
-      "size_bytes": 212992,
-      "sha256": "37e69711db8f831210697bc959f8cd608d51c1633d46a072bef7a791c60b6280"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V30_Ey.jpg",
-      "category": "simulation",
-      "size_bytes": 266809,
-      "sha256": "b59537dddab3e47a996b1377bb5bbaa86dbc44ac2560fc591585f544012eee2b"
-    },
-    {
-      "relative_path": "simulation/results/竖向测线/paper_grayscale/individual/V30_Ez.jpg",
-      "category": "simulation",
-      "size_bytes": 250184,
-      "sha256": "1b887459e7612b0c58189944bfa2324b42dc6cf53f885028a32fd10e19252485"
-    },
-    {
       "relative_path": "simulation/legacy_outputs/concrete_void_complete_preview.png",
       "category": "legacy_output",
       "size_bytes": 106257,
@@ -16006,12 +14005,6 @@
       "category": "legacy_output",
       "size_bytes": 537,
       "sha256": "d0ab3f066b696a74cf4124d8927d6350b1b74845079f0045784406b9dedee2cc"
-    },
-    {
-      "relative_path": "simulation/legacy_outputs/solidworks_concrete_void_full1.h5",
-      "category": "legacy_output",
-      "size_bytes": 34712,
-      "sha256": "8cfd860819c0cdc0ba60428563789bf1db39331508607811c3e545681ae62882"
     },
     {
       "relative_path": "simulation/legacy_outputs/solidworks_concrete_void_full10.h5",

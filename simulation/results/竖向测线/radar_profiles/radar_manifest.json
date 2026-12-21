@@ -35,6 +35,6 @@
   "trace_spacing_m": 0.005,
   "line_length_m": 2.0,
   "time_window_ns": 10.0,
-  "processing": "raw field arrays retained byte-identical; paper_grayscale/ contains latest images and processing provenance",
-  "figures": "../paper_grayscale"
+  "processing": "raw field arrays retained byte-identical; current cleared figures and processing provenance are in clear_result/vertical/",
+  "figures": "../../../../clear_result/vertical"
 }

@@ -2,7 +2,7 @@
 
 Pipeline order: dewow -> Butterworth bandpass -> background removal ->
 moderate time gain.  The script keeps the raw numbered NPZ files unchanged and
-writes processed matrices and radargrams under results/global_10mm/processed.
+writes processed matrices and radargrams under results/global_10mm_fixed520/processed.
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from scipy.signal import butter, sosfiltfilt
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RESULTS = ROOT / "simulation" / "results" / "global_10mm"
+RESULTS = ROOT / "simulation" / "results" / "global_10mm_fixed520"
 OUT = RESULTS / "processed"
 TIME_WINDOW_NS = 10.0
 REFERENCE_BAND_GHZ = (0.25, 2.60)
@@ -27,7 +27,7 @@ GAIN_END = 2.5  # gain at 10 ns; moderate quadratic gain
 def load_current() -> np.ndarray:
     paths = sorted(RESULTS.glob("line_*_Ex.npz"))
     if not paths:
-        raise SystemExit("no completed global_10mm NPZ results found")
+        raise SystemExit("no completed global_10mm_fixed520 NPZ results found")
     return np.concatenate([np.load(p)["Ex"].astype(np.float64) for p in paths], axis=0)
 
 

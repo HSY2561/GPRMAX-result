@@ -1,6 +1,642 @@
 {
-  "generated_utc": "2026-12-18T13:13:54.254766+00:00",
+  "generated_utc": "2026-12-21T13:07:23.983258+00:00",
   "files": [
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1515296,
+      "sha256": "66d4c4ad1d7716b668d668c4002f4de2fb0818c98d4cdc0eefd430492962b05a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gps",
+      "category": "cartscan",
+      "size_bytes": 1080,
+      "sha256": "b5e50e3690c0e7d9f1b4d89e55c36ef947f346279085564aeef759617ab02772"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1502768,
+      "sha256": "33fe19cbe7a798fc1c23ab284d248df076b1129e2dd08a61d4822b3fbda13931"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gps",
+      "category": "cartscan",
+      "size_bytes": 900,
+      "sha256": "c6a3da24d7140616c27a224820d2c6f7a993f6d22446a83caa5bf41d5b37fedd"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gpr2",
+      "category": "cartscan",
+      "size_bytes": 3584,
+      "sha256": "4341bf080a0eb53069f116d81314cf694603e67669254dc37cace5e009b8f126"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gps",
+      "category": "cartscan",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.gps",
+      "category": "cartscan",
+      "size_bytes": 480,
+      "sha256": "52725718136677ad2012702261bf32a71337cfe5685948162e8ae8568586e882"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.gps",
+      "category": "cartscan",
+      "size_bytes": 420,
+      "sha256": "2af403ca82cc0544f0d5084182c7266c93dc58f96054250aa24f1f4f0987bc9f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "9fad10d36a90b7abc376b1dbd0f5d495d5d75fe2eed5c081a30ea9dd22a0de41"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.gps",
+      "category": "cartscan",
+      "size_bytes": 60,
+      "sha256": "7c417a177f3a9b3ed4901db96359f740fe88a7cab00106850881d0fc96f69890"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gpr2",
+      "category": "cartscan",
+      "size_bytes": 527672,
+      "sha256": "47826f429d238a05a42d4308e319dd804f33748c2933dce9fb74e4c091b7b0dc"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "2605b414b34b68c631a6b38a6a0e0c5aa9aa81f82bd963445cb900fbc53ff88c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "5ba8e064cc0ee90aca289579be8ac320b37f5f2c9b730f6c5bd994d4cbf9de37"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.gps",
+      "category": "cartscan",
+      "size_bytes": 120,
+      "sha256": "b801407655afdb43b6655f2421d22b6a69be5df071f0d1004c2fdc8f17413fe5"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "85d82e4e24a8206e21123054fa457f2a11a2ed63efe0850ec43d46653d19c8ad"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0c0d8aaf3ab7edca66142341be98de254a183747793369de8b8b248cebe2fd12"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "b453e9cbc5b45418f14cb3536f836091ad17bec083a5f9976732c85a778fc36a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "ff11c86ef3521eece68134e18356fdaabac28ab6bb4eb4a6ef542c75bf5592f0"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "cf0ffdb4d3a596b5b0d5386b217e32807b346c14c4c242d5b2bc84c371a1c1b9"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "b34fe7d0f7223273346710bf65a4e8cc699742fff1e32851ebe12104f0aff22a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0e2333cdcb6630bc3c90d8a1f0dc3906eba37e4d703998e296e77e58dfbef317"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "3f5cda73cf9e2dd609ba9751f59d13ca933d20f4dd4939bc2b929eefcd894379"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "4dc0a93677b7e98fb7b606c0d221deec8bde04c16955f1e4e2a982f3ff4112ca"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "6d9385eaa737138d2086c46f094470d96d3c3f924ef4f476851815bb8846d09a"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "96da0194e7c79d6485c2b8d0fbb2cb3f5a5787fccf338d6c57daf77098cf5b3e"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "9d0bd1baaaeabc256975b50757536465f9f847751bec3e83c3b034c718b3318d"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "fc0ed7e7885736449c94cf51c75433aedc36aee35b185c8dc3b5cc85549a6424"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "7f5ea706c4ccb41cf1c9dca5dfa7ae8876b94ad94bcc96f0f04d073cbe86ae55"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "c38c9762b755e62f4881c62c2f916056e7a0d065a7f7909b3aa9a07611bfaa0f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "f92924eef60430fb2239d006eebaffcac7c9b7b3c7bb7b707a764ea865a91acf"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_001/h_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_001/h_001.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "087c9985d4b346fc421c384aa1adf019a2cd9cac8f7fddddb87cf278781ed9de"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_002/h_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_002/h_002.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "c1e91a52262825ec688765dfbec3105dc89aca8135ee2a4bb1c27a044a8572a7"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_003/h_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_003/h_003.gps",
+      "category": "cartscan",
+      "size_bytes": 120,
+      "sha256": "6477ddc4ae7176c088242f0e435e9b8b13589f5d6090b9984ba939659aac2b74"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_004/h_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_004/h_004.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "64df4143fff83376a6e2fe82e630f6d5b8dacc640fcf93d1cfcda30fe796ca5f"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_005/h_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_005/h_005.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "f73ae9ede690bd858a97e4087cc8bf1362fd9883ac7042f4ee2ef2684a2e8461"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_006/h_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_006/h_006.gps",
+      "category": "cartscan",
+      "size_bytes": 359,
+      "sha256": "e7da54781d9d00749c617b3d244296aa75a40e7615b2e93bc991d0bc7760aef6"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_007/h_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_007/h_007.gps",
+      "category": "cartscan",
+      "size_bytes": 360,
+      "sha256": "0000b50dfa26f8c6d18759c68b20248a6c01ce297050133aaf99b9d48bc534be"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_008/h_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_008/h_008.gps",
+      "category": "cartscan",
+      "size_bytes": 417,
+      "sha256": "067ed9b9737499079f7d1aa6604f4508234a4779e22daa02d70733c6b0053c29"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_009/h_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_009/h_009.gps",
+      "category": "cartscan",
+      "size_bytes": 413,
+      "sha256": "e3bd4cf421910aa1c3f4c31366fa3d317de853ebfc971c01b35b21de62322496"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_010/h_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/h_010/h_010.gps",
+      "category": "cartscan",
+      "size_bytes": 295,
+      "sha256": "9e5bfd4f5b91ddb1876f09ece184e2fbe88a0ecf0dff88a43d0ffeb363929f14"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gpr2",
+      "category": "cartscan",
+      "size_bytes": 306344,
+      "sha256": "e675509eeb8d62edea8fd98b232a97594457a650a43f027c86f94236d88489ef"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gps",
+      "category": "cartscan",
+      "size_bytes": 354,
+      "sha256": "3cc8bc89563987a97c1ec05d0e476b7aa442630d93a567bb3cf88a3ca3e32779"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gpr2",
+      "category": "cartscan",
+      "size_bytes": 1377536,
+      "sha256": "d5b281d6edda92526f9eec2986c5f77a55112dd8dd0797d5518df2401f53002c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gps",
+      "category": "cartscan",
+      "size_bytes": 1283,
+      "sha256": "f0336aa244d3104167f898646b0c1411c4ad7ae4b4e518d7e29ac6daa488be5c"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_001/v_001.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_001/v_001.gps",
+      "category": "cartscan",
+      "size_bytes": 649,
+      "sha256": "f8f0df4c0abaaff2bfd8446aba6df3a8bac72bbba87690faea7355cd5fec5286"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_002/v_002.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_002/v_002.gps",
+      "category": "cartscan",
+      "size_bytes": 356,
+      "sha256": "0fd76d7f5986d2a7f65696f40fb4c44428e7b1852b24e996273809147cb12426"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_003/v_003.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_003/v_003.gps",
+      "category": "cartscan",
+      "size_bytes": 359,
+      "sha256": "59f1951a7f844d442b4def7d1b1cd46b4fe0be0367cef480967399107e6719e3"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_004/v_004.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_004/v_004.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "53c932db1b68b18d6f00bce52852c8a52bf62eab3f221fa316239409b1b10b82"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_005/v_005.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_005/v_005.gps",
+      "category": "cartscan",
+      "size_bytes": 420,
+      "sha256": "3f15cca1dfdaeefd6c93e0b9e52ed2631d88ae7cbebb9e7f6a4b50bd5bb3847b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_006/v_006.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_006/v_006.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "aaae374cce1178bd3fafb6f337c0730804a4decb81904ed4416390b22b517a06"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_007/v_007.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_007/v_007.gps",
+      "category": "cartscan",
+      "size_bytes": 360,
+      "sha256": "4cbcf7fd919566bf1e389dfeb2c9b1584c4e24865ac9d1f8464cd0ff73c1466b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_008/v_008.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_008/v_008.gps",
+      "category": "cartscan",
+      "size_bytes": 180,
+      "sha256": "4679bfb7c0253a4543f321b8d47a2cccc811a17faa4a953cc4f1066cf6829729"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_009/v_009.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_009/v_009.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "006bd208b87ace7a7f577ec07526a58c4a40d30212d8f626eb8749a2545778e8"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_010/v_010.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_010/v_010.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "0501995d8b5a61a83bf1da9317316027d5a3e62bcbd7dffec4dbe543435ac092"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_011/v_011.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_011/v_011.gps",
+      "category": "cartscan",
+      "size_bytes": 300,
+      "sha256": "26688db621ff14f20f3d4d3d82c7ec74d56af6d3c79d4615d94f93031c680249"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_012/v_012.1.gp",
+      "category": "cartscan",
+      "size_bytes": 149,
+      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
+    },
+    {
+      "relative_path": "real_data/raw/cartscan/v_012/v_012.gps",
+      "category": "cartscan",
+      "size_bytes": 240,
+      "sha256": "20a0cd8b70a2ef1ad0b6882ee203de5fe19df9e3df4a412da73904a49ca25bbf"
+    },
     {
       "relative_path": "real_data/raw/malags/2D_0001.add",
       "category": "malags",
@@ -4548,642 +5184,6 @@
       "category": "malags",
       "size_bytes": 134784,
       "sha256": "c54f83b3cf3fbf3b359b071297e59a86bfdf88b6fb2cbe05f79aa3db25368838"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gpr2",
-      "category": "cartscan",
-      "size_bytes": 1515296,
-      "sha256": "66d4c4ad1d7716b668d668c4002f4de2fb0818c98d4cdc0eefd430492962b05a"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.55.48/10.09.2026_09.55.48.gps",
-      "category": "cartscan",
-      "size_bytes": 1080,
-      "sha256": "b5e50e3690c0e7d9f1b4d89e55c36ef947f346279085564aeef759617ab02772"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gpr2",
-      "category": "cartscan",
-      "size_bytes": 1502768,
-      "sha256": "33fe19cbe7a798fc1c23ab284d248df076b1129e2dd08a61d4822b3fbda13931"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_09.56.42/10.09.2026_09.56.42.gps",
-      "category": "cartscan",
-      "size_bytes": 900,
-      "sha256": "c6a3da24d7140616c27a224820d2c6f7a993f6d22446a83caa5bf41d5b37fedd"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gpr2",
-      "category": "cartscan",
-      "size_bytes": 3584,
-      "sha256": "4341bf080a0eb53069f116d81314cf694603e67669254dc37cace5e009b8f126"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/10.09.2026_10.02.24/10.09.2026_10.02.24.gps",
-      "category": "cartscan",
-      "size_bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_001/1h_001.gps",
-      "category": "cartscan",
-      "size_bytes": 480,
-      "sha256": "52725718136677ad2012702261bf32a71337cfe5685948162e8ae8568586e882"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_002/1h_002.gps",
-      "category": "cartscan",
-      "size_bytes": 420,
-      "sha256": "2af403ca82cc0544f0d5084182c7266c93dc58f96054250aa24f1f4f0987bc9f"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_003/1h_003.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "9fad10d36a90b7abc376b1dbd0f5d495d5d75fe2eed5c081a30ea9dd22a0de41"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_004/1h_004.gps",
-      "category": "cartscan",
-      "size_bytes": 60,
-      "sha256": "7c417a177f3a9b3ed4901db96359f740fe88a7cab00106850881d0fc96f69890"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gpr2",
-      "category": "cartscan",
-      "size_bytes": 527672,
-      "sha256": "47826f429d238a05a42d4308e319dd804f33748c2933dce9fb74e4c091b7b0dc"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_005/1h_005.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "2605b414b34b68c631a6b38a6a0e0c5aa9aa81f82bd963445cb900fbc53ff88c"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_006/1h_006.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "5ba8e064cc0ee90aca289579be8ac320b37f5f2c9b730f6c5bd994d4cbf9de37"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_007/1h_007.gps",
-      "category": "cartscan",
-      "size_bytes": 120,
-      "sha256": "b801407655afdb43b6655f2421d22b6a69be5df071f0d1004c2fdc8f17413fe5"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_008/1h_008.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "85d82e4e24a8206e21123054fa457f2a11a2ed63efe0850ec43d46653d19c8ad"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_009/1h_009.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "0c0d8aaf3ab7edca66142341be98de254a183747793369de8b8b248cebe2fd12"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_010/1h_010.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "b453e9cbc5b45418f14cb3536f836091ad17bec083a5f9976732c85a778fc36a"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_011/1h_011.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "ff11c86ef3521eece68134e18356fdaabac28ab6bb4eb4a6ef542c75bf5592f0"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_012/1h_012.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "cf0ffdb4d3a596b5b0d5386b217e32807b346c14c4c242d5b2bc84c371a1c1b9"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1h_013/1h_013.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "b34fe7d0f7223273346710bf65a4e8cc699742fff1e32851ebe12104f0aff22a"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_001/1v_001.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "0e2333cdcb6630bc3c90d8a1f0dc3906eba37e4d703998e296e77e58dfbef317"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_002/1v_002.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "3f5cda73cf9e2dd609ba9751f59d13ca933d20f4dd4939bc2b929eefcd894379"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_003/1v_003.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "4dc0a93677b7e98fb7b606c0d221deec8bde04c16955f1e4e2a982f3ff4112ca"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_004/1v_004.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "6d9385eaa737138d2086c46f094470d96d3c3f924ef4f476851815bb8846d09a"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_005/1v_005.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "96da0194e7c79d6485c2b8d0fbb2cb3f5a5787fccf338d6c57daf77098cf5b3e"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_006/1v_006.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "9d0bd1baaaeabc256975b50757536465f9f847751bec3e83c3b034c718b3318d"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_007/1v_007.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "fc0ed7e7885736449c94cf51c75433aedc36aee35b185c8dc3b5cc85549a6424"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_008/1v_008.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "7f5ea706c4ccb41cf1c9dca5dfa7ae8876b94ad94bcc96f0f04d073cbe86ae55"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_009/1v_009.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "c38c9762b755e62f4881c62c2f916056e7a0d065a7f7909b3aa9a07611bfaa0f"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/1v_010/1v_010.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "f92924eef60430fb2239d006eebaffcac7c9b7b3c7bb7b707a764ea865a91acf"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_001/h_001.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_001/h_001.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "087c9985d4b346fc421c384aa1adf019a2cd9cac8f7fddddb87cf278781ed9de"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_002/h_002.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_002/h_002.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "c1e91a52262825ec688765dfbec3105dc89aca8135ee2a4bb1c27a044a8572a7"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_003/h_003.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_003/h_003.gps",
-      "category": "cartscan",
-      "size_bytes": 120,
-      "sha256": "6477ddc4ae7176c088242f0e435e9b8b13589f5d6090b9984ba939659aac2b74"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_004/h_004.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_004/h_004.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "64df4143fff83376a6e2fe82e630f6d5b8dacc640fcf93d1cfcda30fe796ca5f"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_005/h_005.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_005/h_005.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "f73ae9ede690bd858a97e4087cc8bf1362fd9883ac7042f4ee2ef2684a2e8461"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_006/h_006.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_006/h_006.gps",
-      "category": "cartscan",
-      "size_bytes": 359,
-      "sha256": "e7da54781d9d00749c617b3d244296aa75a40e7615b2e93bc991d0bc7760aef6"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_007/h_007.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_007/h_007.gps",
-      "category": "cartscan",
-      "size_bytes": 360,
-      "sha256": "0000b50dfa26f8c6d18759c68b20248a6c01ce297050133aaf99b9d48bc534be"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_008/h_008.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_008/h_008.gps",
-      "category": "cartscan",
-      "size_bytes": 417,
-      "sha256": "067ed9b9737499079f7d1aa6604f4508234a4779e22daa02d70733c6b0053c29"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_009/h_009.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_009/h_009.gps",
-      "category": "cartscan",
-      "size_bytes": 413,
-      "sha256": "e3bd4cf421910aa1c3f4c31366fa3d317de853ebfc971c01b35b21de62322496"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_010/h_010.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/h_010/h_010.gps",
-      "category": "cartscan",
-      "size_bytes": 295,
-      "sha256": "9e5bfd4f5b91ddb1876f09ece184e2fbe88a0ecf0dff88a43d0ffeb363929f14"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gpr2",
-      "category": "cartscan",
-      "size_bytes": 306344,
-      "sha256": "e675509eeb8d62edea8fd98b232a97594457a650a43f027c86f94236d88489ef"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_001/p00_001.gps",
-      "category": "cartscan",
-      "size_bytes": 354,
-      "sha256": "3cc8bc89563987a97c1ec05d0e476b7aa442630d93a567bb3cf88a3ca3e32779"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gpr2",
-      "category": "cartscan",
-      "size_bytes": 1377536,
-      "sha256": "d5b281d6edda92526f9eec2986c5f77a55112dd8dd0797d5518df2401f53002c"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/p00_002/p00_002.gps",
-      "category": "cartscan",
-      "size_bytes": 1283,
-      "sha256": "f0336aa244d3104167f898646b0c1411c4ad7ae4b4e518d7e29ac6daa488be5c"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_001/v_001.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_001/v_001.gps",
-      "category": "cartscan",
-      "size_bytes": 649,
-      "sha256": "f8f0df4c0abaaff2bfd8446aba6df3a8bac72bbba87690faea7355cd5fec5286"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_002/v_002.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_002/v_002.gps",
-      "category": "cartscan",
-      "size_bytes": 356,
-      "sha256": "0fd76d7f5986d2a7f65696f40fb4c44428e7b1852b24e996273809147cb12426"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_003/v_003.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_003/v_003.gps",
-      "category": "cartscan",
-      "size_bytes": 359,
-      "sha256": "59f1951a7f844d442b4def7d1b1cd46b4fe0be0367cef480967399107e6719e3"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_004/v_004.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_004/v_004.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "53c932db1b68b18d6f00bce52852c8a52bf62eab3f221fa316239409b1b10b82"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_005/v_005.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_005/v_005.gps",
-      "category": "cartscan",
-      "size_bytes": 420,
-      "sha256": "3f15cca1dfdaeefd6c93e0b9e52ed2631d88ae7cbebb9e7f6a4b50bd5bb3847b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_006/v_006.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_006/v_006.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "aaae374cce1178bd3fafb6f337c0730804a4decb81904ed4416390b22b517a06"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_007/v_007.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_007/v_007.gps",
-      "category": "cartscan",
-      "size_bytes": 360,
-      "sha256": "4cbcf7fd919566bf1e389dfeb2c9b1584c4e24865ac9d1f8464cd0ff73c1466b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_008/v_008.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_008/v_008.gps",
-      "category": "cartscan",
-      "size_bytes": 180,
-      "sha256": "4679bfb7c0253a4543f321b8d47a2cccc811a17faa4a953cc4f1066cf6829729"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_009/v_009.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_009/v_009.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "006bd208b87ace7a7f577ec07526a58c4a40d30212d8f626eb8749a2545778e8"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_010/v_010.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_010/v_010.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "0501995d8b5a61a83bf1da9317316027d5a3e62bcbd7dffec4dbe543435ac092"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_011/v_011.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_011/v_011.gps",
-      "category": "cartscan",
-      "size_bytes": 300,
-      "sha256": "26688db621ff14f20f3d4d3d82c7ec74d56af6d3c79d4615d94f93031c680249"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_012/v_012.1.gp",
-      "category": "cartscan",
-      "size_bytes": 149,
-      "sha256": "14da4895c8a3c8f69d988929c51ba02c9d80bc4b761076a2288f7c5c78daad2b"
-    },
-    {
-      "relative_path": "real_data/raw/cartscan/v_012/v_012.gps",
-      "category": "cartscan",
-      "size_bytes": 240,
-      "sha256": "20a0cd8b70a2ef1ad0b6882ee203de5fe19df9e3df4a412da73904a49ca25bbf"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Cleared B-scans — current results (2026-12-11)
 
-按论文《栗木功 2026 · 现代隧道技术》的图像处理链重跑后的**最新结果**，覆盖水平 21 线与竖向 30 线，共 51 条测线。旧版 `paper_grayscale` 图仍保留在仓库中作为对照，但不再是当前结果。
+按论文《栗木功 2026 · 现代隧道技术》的图像处理链重跑后的**当前派生结果**，覆盖水平 21 线与竖向 30 线，共 51 条测线。旧版 `paper_grayscale` 图已从仓库清理；本目录是当前推荐查看的图像结果。
 
 ## 处理链
 
@@ -36,4 +36,4 @@
 
 ## 复现
 
-`clear_pipeline.py` 中的源路径为本机绝对路径：水平线 NPZ 在 `C:/gprmax_latest/results/line_NNN_components.npz`（未随仓库发布），竖向线 NPZ 在 `simulation/results/竖向测线/radar_profiles/`。复现时按实际位置调整 `HORIZONTAL` / `VERTICAL`，并使用带 numpy / scipy / PyWavelets / Pillow / matplotlib 的 Python 环境。源文件 SHA256 与各步参数见两组 `manifest.json`。
+`clear_pipeline.py` 中的水平线源路径为本机绝对路径 `C:/gprmax_latest/results/line_NNN_components.npz`，该源数组未随仓库发布；竖向线 NPZ 在 `simulation/results/竖向测线/radar_profiles/`。因此本目录用于查看和引用当前派生图，不宣称水平线可以仅凭仓库独立重算。复现时按实际位置调整 `HORIZONTAL` / `VERTICAL`，并使用带 numpy / scipy / PyWavelets / Pillow / matplotlib 的 Python 环境。源文件 SHA256 与各步参数见两组 `manifest.json`。

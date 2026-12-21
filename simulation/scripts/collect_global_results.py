@@ -18,8 +18,8 @@ import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[2]
-GRID = ROOT / "simulation" / "raster_scan" / "global_10mm"
-OUT = ROOT / "simulation" / "results" / "global_10mm"
+GRID = ROOT / "simulation" / "raster_scan" / "global_10mm_fixed520"
+OUT = ROOT / "simulation" / "results" / "global_10mm_fixed520"
 NTRACES = 301
 NLINES = 21
 

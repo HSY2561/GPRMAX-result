@@ -1,6 +1,7 @@
 # Global scan repair plan and validation
 
-The original 10 mm result is retained under `simulation/results/global_10mm/`.
+The obsolete unraised 10 mm input was removed from the synchronized tree. The
+current production result is `simulation/results/global_10mm_fixed520/`.
 The internal Y=0.500 m line was used for the repair acceptance test because it
 contained the repeated low-amplitude columns.
 
